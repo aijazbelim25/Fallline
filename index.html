@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f2f3ef">
+  <meta name="theme-color" content="#FAFAFA">
   <meta name="description" content="FALLLINE — an inspectable biped recovery replay and counterfactual co-design laboratory.">
   <title>FALLLINE / Biped recovery lab</title>
   <link rel="stylesheet" href="./assets/app.css">
@@ -32,7 +32,6 @@
   <main id="main" class="folio" tabindex="-1">
     <section class="case-band" aria-labelledby="case-heading">
       <div class="case-copy">
-        <p class="eyebrow">Guided comparison <span aria-hidden="true">·</span> deterministic local run</p>
         <h1 id="case-heading">Same push. Can a gear change recover balance?</h1>
         <p id="case-description" class="case-description">A 23.2 N·s forward push hits the center of mass at t = 0 s. Plate A (12:1 baseline) fails to certify a one-step recovery; Plate B (15:1 gear ratio) completes a 0.33 s step and settles.</p>
         <div id="divergence-bar" class="divergence-bar">
@@ -62,7 +61,6 @@
       <div class="specimen-column">
         <div class="specimen-head">
           <div>
-            <p class="eyebrow">Specimen plate <span class="plate-index" aria-hidden="true">01</span></p>
             <h2>Registered recovery view</h2>
           </div>
           <div class="view-tools" role="group" aria-label="Specimen view tools">
@@ -101,7 +99,6 @@
       <aside class="evidence-margin" aria-labelledby="evidence-heading">
         <div class="margin-heading">
           <div>
-            <p class="eyebrow">Evidence margin <span class="plate-index" aria-hidden="true">02</span></p>
             <h2 id="evidence-heading">What the run reports</h2>
           </div>
           <span id="run-status" class="result-mark result-mark-pending">Pending</span>
@@ -175,7 +172,7 @@
 
     <section class="time-gutter" aria-labelledby="time-heading">
       <div class="time-heading-row">
-        <div><p class="eyebrow">Shared time gutter</p><h2 id="time-heading">Evidence needle</h2></div>
+        <div><h2 id="time-heading">Evidence needle</h2></div>
         <div class="time-meta"><span id="time-event-label">No event selected</span><span class="mono" id="time-end-label">End —</span><div class="event-nav"><button id="previous-event" class="button button-small" type="button">Previous event</button><button id="next-event" class="button button-small" type="button">Next event</button></div></div>
       </div>
       <div class="timeline-wrap">
@@ -199,11 +196,11 @@
 
     <section class="data-region" aria-label="Run data">
       <div class="data-panel">
-        <div class="panel-heading"><div><p class="eyebrow">Recorded samples</p><h2>Sample table</h2></div><span id="sample-count" class="micro-label">No run</span></div>
+        <div class="panel-heading"><div><h2>Sample table</h2></div><span id="sample-count" class="micro-label">No run</span></div>
         <div class="table-scroll"><table id="sample-table"><caption class="sr-only">Actual sample values for the selected run. Focus a sample row, then use Arrow Up or Arrow Down to move between samples; use Home or End to move to the first or last sample, and Enter or Space to seek.</caption><thead><tr><th scope="col">t (s)</th><th scope="col">x (m)</th><th scope="col">v (m/s)</th><th scope="col">phase</th><th scope="col">ankle moment (N·m)</th><th scope="col">motor demand (N·m)</th><th scope="col">available (N·m)</th><th scope="col">friction margin (dimensionless)</th><th scope="col">reach margin (m)</th><th scope="col">capture margin (m)</th></tr></thead><tbody><tr><td colspan="10" class="empty-cell">Compute a run to inspect actual samples.</td></tr></tbody></table></div>
       </div>
       <div class="data-panel event-panel">
-        <div class="panel-heading"><div><p class="eyebrow">Model ledger</p><h2>Limits & provenance</h2></div></div>
+        <div class="panel-heading"><div><h2>Limits & provenance</h2></div></div>
         <dl class="provenance-list"><div><dt>Run</dt><dd id="provenance-run">—</dd></div><div><dt>Model</dt><dd id="provenance-model">—</dd></div><div><dt>Policy</dt><dd id="provenance-policy">—</dd></div><div><dt>Search</dt><dd id="provenance-search">—</dd></div><div><dt>Certificate</dt><dd id="provenance-certificate">—</dd></div><div><dt>Limits</dt><dd>Finite screen · no hardware claim</dd></div></dl>
         <details class="model-details-block"><summary>Declared boundaries</summary><p>Sagittal one-step recovery screen. The visual leg pose is a schematic explanation, not joint-level rigid-body dynamics. Missing channels stay unavailable; this folio does not infer knee or hip torque, a full 3D support polygon, thermal load, or hardware safety.</p></details>
       </div>
@@ -212,7 +209,6 @@
     <section class="heatmap-section" aria-labelledby="heatmap-heading">
       <div class="heatmap-header">
         <div>
-          <p class="eyebrow">Parameter sweep <span aria-hidden="true">·</span> 23.2 N·s challenge</p>
           <h2 id="heatmap-heading">Gear ratio × reaction delay map</h2>
           <p class="heatmap-subtitle">99 deterministic runs (<span class="mono">fallline-rom-1.0.1</span>). Select any cell to open its recorded run in Plate B.</p>
         </div>

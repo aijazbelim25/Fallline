@@ -799,26 +799,28 @@ function createRobot(color = '#18292c', trial = false) {
     const footLink = new THREE.Group(); group.add(footLink);
     parts.push({ side, z, thigh, shin, knee: kneeJoint, ankle: ankleJoint, foot, footLink });
   }
-  const com = sphere(.025, new THREE.MeshBasicMaterial({ color: trial ? '#7ed5d0' : '#d6c58e' }), [0, 0, .19]);
-  const cop = sphere(.017, new THREE.MeshBasicMaterial({ color: '#b23b31' }), [0, -.7, .16]);
-  const icp = sphere(.019, new THREE.MeshBasicMaterial({ color: '#e8b954' }), [0, -.7, .18]);
+  const com = sphere(.025, new THREE.MeshBasicMaterial({ color: trial ? '#34D399' : '#FAFAFA' }), [0, 0, .19]);
+  const cop = sphere(.017, new THREE.MeshBasicMaterial({ color: '#D92626' }), [0, -.7, .16]);
+  const icp = sphere(.019, new THREE.MeshBasicMaterial({ color: '#FBBF24' }), [0, -.7, .18]);
   icp.scale.set(1.25, .45, 1.25);
   const impulseArrow = new THREE.Group();
-  const arrowMat = new THREE.MeshBasicMaterial({ color: '#d86f5d' });
+  const arrowMat = new THREE.MeshBasicMaterial({ color: '#D92626' });
   const arrowShaft = new THREE.Mesh(new THREE.CylinderGeometry(.011, .011, .28, 12), arrowMat);
   arrowShaft.rotation.z = Math.PI / 2; arrowShaft.position.set(-.18, 0, .2);
   const arrowCone = new THREE.Mesh(new THREE.ConeGeometry(.028, .07, 14), arrowMat);
   arrowCone.rotation.z = -Math.PI / 2; arrowCone.position.set(-.03, 0, .2);
   impulseArrow.add(arrowShaft, arrowCone);
   group.add(impulseArrow);
-  const support = box([1, .012, .25], new THREE.MeshBasicMaterial({ color: trial ? '#7ed5d0' : '#a9b6ac', transparent: true, opacity: .68 }), [0, -.7, 0]);
-  const trace = (color, opacity = .45) => new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color, transparent: true, opacity }));
-  const comTrace = trace(trial ? '#7ed5d0' : '#d8d1c1', .58);
-  const copTrace = trace('#d7796d', .58);
+  const grfMat = new THREE.LineBasicMaterial({ color: trial ? '#34D399' : '#FAFAFA', transparent: true, opacity: .88 });
+  const grfRibbon = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0, 0, 0), new THREE.Vector3(0, .5, 0)]), grfMat);
+  const support = box([1, .012, .25], new THREE.MeshBasicMaterial({ color: trial ? '#34D399' : '#A1A1AA', transparent: true, opacity: .72 }), [0, -.7, 0]);
+  const trace = (color, opacity = .55) => new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color, transparent: true, opacity }));
+  const comTrace = trace(trial ? '#34D399' : '#E4E4E7', .72);
+  const copTrace = trace('#D92626', .75);
   const root = new THREE.Group(); root.add(group);
-  const traceGroup = new THREE.Group(); traceGroup.add(comTrace, copTrace); root.add(traceGroup);
+  const traceGroup = new THREE.Group(); traceGroup.add(comTrace, copTrace, grfRibbon); root.add(traceGroup);
   group.traverse((node) => { if (node.isMesh) node.castShadow = true; });
-  return { root, group, shell: torsoPanel, parts, pelvis, com, cop, icp, impulseArrow, support, traceGroup, comTrace, copTrace, traceRun: null, traceCopSamples: [], traceCopPrefix: [] };
+  return { root, group, shell: torsoPanel, parts, pelvis, com, cop, icp, impulseArrow, grfRibbon, support, traceGroup, comTrace, copTrace, traceRun: null, traceCopSamples: [], traceCopPrefix: [] };
 }
 function updateRobot(robot, run, time, selectedLens) {
   if (!robot || !run) { if (robot) robot.root.visible = false; return; }
@@ -868,6 +870,20 @@ function updateRobot(robot, run, time, selectedLens) {
     const dir = imp >= 0 ? 1 : -1;
     robot.impulseArrow.scale.set(dir * Math.min(1.4, Math.max(0.55, Math.abs(imp) / 23.2)), 1, 1);
   }
+  if (robot.grfRibbon) {
+    const copX = Number.isFinite(sample.cop) ? sample.cop : stance;
+    const fx = Number.isFinite(sample.fx) ? sample.fx : 0;
+    const fz = Number.isFinite(sample.fz) ? sample.fz : (config.mass * 9.81);
+    const scale = 0.72 / Math.max(1, config.mass * 9.81);
+    const tipX = copX + fx * scale;
+    const tipY = Math.max(0.05, fz * scale);
+    robot.grfRibbon.geometry.setFromPoints([
+      new THREE.Vector3(copX, 0.015, 0.17),
+      new THREE.Vector3(tipX, tipY, 0.17),
+    ]);
+    const fm = Number.isFinite(sample.frictionMargin) ? sample.frictionMargin : 1;
+    robot.grfRibbon.material.color.set(fm < 0.08 ? '#D92626' : (robot === ui.robotB ? '#34D399' : '#FAFAFA'));
+  }
   if (robot.traceRun !== run) {
     const traceSamples = (run.samples ?? []).filter((candidate) => Number.isFinite(candidate.x));
     robot.traceCopSamples = (run.samples ?? []).filter((candidate) => Number.isFinite(candidate.cop));
@@ -883,9 +899,9 @@ function updateRobot(robot, run, time, selectedLens) {
   robot.comTrace.geometry.setDrawRange(0, Math.max(0, traceIndex + 1));
   const copCount = robot.traceCopPrefix[traceIndex] ?? 0;
   robot.copTrace.geometry.setDrawRange(0, copCount);
-  const highlight = selectedLens === 'torque' ? '#9da8a3' : robot === ui.robotB ? '#466d6e' : '#596462';
+  const highlight = selectedLens === 'torque' ? '#A1A1AA' : robot === ui.robotB ? '#0B7A53' : '#3F3F46';
   robot.pelvis.material.color.set(highlight);
-  robot.shell.material.color.set(selectedLens === 'torque' ? '#e8d8cd' : robot === ui.robotB ? '#b7e7df' : '#f1eadb');
+  robot.shell.material.color.set(selectedLens === 'torque' ? '#FDECEC' : robot === ui.robotB ? '#A7F3D0' : '#F4F4F6');
 }
 function sceneRunBounds() {
   if (ui.sceneBounds?.baseline === ui.baseline && ui.sceneBounds?.trial === ui.trial) return ui.sceneBounds;
@@ -920,14 +936,69 @@ function enableFallback(reason) {
 function setupRenderer() {
   const canvas = el('robot-canvas');
   ui.scene = new THREE.Scene();
-  ui.scene.background = new THREE.Color('#111c22');
+  ui.scene.background = new THREE.Color('#0D0D0F');
   ui.camera = new THREE.OrthographicCamera(-2, 2, 2, -2, .01, 100);
   ui.camera.position.set(0, 1.1, 6); ui.camera.lookAt(0, 1.0, 0);
-  ui.scene.add(new THREE.HemisphereLight('#dce8e0', '#26343a', 1.7));
-  const key = new THREE.DirectionalLight('#fff2d8', 2.8); key.position.set(-3, 5, 5); key.castShadow = true; ui.scene.add(key);
-  const fill = new THREE.DirectionalLight('#7ed5d0', .65); fill.position.set(4, 2, -3); ui.scene.add(fill);
-  const ground = new THREE.Mesh(new THREE.PlaneGeometry(30, 2), new THREE.MeshStandardMaterial({ color: '#26343a', roughness: .94, metalness: .02 }));
-  ground.rotation.x = -Math.PI / 2; ground.position.y = -.02; ground.receiveShadow = true; ui.scene.add(ground);
+  ui.scene.add(new THREE.HemisphereLight('#FAFAFA', '#18181B', 1.8));
+  const key = new THREE.DirectionalLight('#FFFFFF', 2.6); key.position.set(-3, 5, 5); key.castShadow = true; ui.scene.add(key);
+  const fill = new THREE.DirectionalLight('#34D399', .55); fill.position.set(4, 2, -3); ui.scene.add(fill);
+  ui.groundUniforms = {
+    uTime: { value: 0 },
+    uImpulse: { value: 23.2 },
+    uCopX: { value: 0 },
+    uFrictionMargin: { value: 0.65 },
+    uIsCaptured: { value: 0 },
+  };
+  const groundMat = new THREE.ShaderMaterial({
+    uniforms: ui.groundUniforms,
+    vertexShader: `
+      varying vec3 vWorldPos;
+      void main() {
+        vec4 worldPos = modelMatrix * vec4(position, 1.0);
+        vWorldPos = worldPos.xyz;
+        gl_Position = projectionMatrix * viewMatrix * worldPos;
+      }
+    `,
+    fragmentShader: `
+      uniform float uTime;
+      uniform float uImpulse;
+      uniform float uCopX;
+      uniform float uFrictionMargin;
+      uniform float uIsCaptured;
+      varying vec3 vWorldPos;
+      void main() {
+        vec3 base = vec3(0.051, 0.051, 0.059); // #0D0D0F
+        float gxMajor = 1.0 - smoothstep(0.0, 0.014, abs(fract(vWorldPos.x * 4.0 + 0.5) - 0.5) * 0.25);
+        float gzMajor = 1.0 - smoothstep(0.0, 0.014, abs(fract(vWorldPos.z * 4.0 + 0.5) - 0.5) * 0.25);
+        float grid = max(gxMajor, gzMajor) * 0.22;
+        vec3 gridCol = vec3(0.24, 0.24, 0.28);
+
+        // Friction margin proximity tint around active CoP
+        float distCop = abs(vWorldPos.x - uCopX);
+        float prox = exp(-distCop * 2.8);
+        float slipStress = clamp(1.0 - uFrictionMargin / 0.35, 0.0, 1.0);
+        vec3 statusCol = mix(vec3(0.043, 0.478, 0.325), vec3(0.851, 0.149, 0.149), slipStress);
+        if (uIsCaptured > 0.5 && slipStress < 0.35) statusCol = vec3(0.204, 0.827, 0.600);
+        gridCol = mix(gridCol, statusCol, prox * (0.35 + 0.65 * slipStress));
+
+        // Impulse shockwave ring expanding from x=0 during t in [0, 0.45]
+        float wave = 0.0;
+        if (uTime >= 0.0 && uTime <= 0.45 && abs(uImpulse) > 0.1) {
+          float radius = uTime * 3.8;
+          float d = length(vec2(vWorldPos.x, vWorldPos.z));
+          float ring = exp(-pow((d - radius) * 9.0, 2.0));
+          float fade = 1.0 - smoothstep(0.12, 0.45, uTime);
+          wave = ring * fade * 0.85;
+        }
+
+        float edgeFade = exp(-abs(vWorldPos.z) * 0.9) * exp(-abs(vWorldPos.x) * 0.12);
+        vec3 col = base + gridCol * grid * edgeFade + vec3(0.851, 0.149, 0.149) * wave * edgeFade;
+        gl_FragColor = vec4(col, 1.0);
+      }
+    `,
+  });
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(30, 3.2), groundMat);
+  ground.rotation.x = -Math.PI / 2; ground.position.y = -.004; ui.scene.add(ground);
   const lineMat = new THREE.LineBasicMaterial({ color: '#7f9791', transparent: true, opacity: .82 });
   const groundLine = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-15, 0, 0), new THREE.Vector3(15, 0, 0)]), lineMat);
   ui.scene.add(groundLine);
@@ -995,6 +1066,15 @@ function fitCamera(viewWidth, viewHeight) {
   ui.camera.lookAt(centerX, centerY, 0);
   ui.camera.updateProjectionMatrix();
 }
+function syncGroundShader(run, time) {
+  if (!ui.groundUniforms || !run) return;
+  const sample = sampleFor(run, time);
+  ui.groundUniforms.uTime.value = time;
+  ui.groundUniforms.uImpulse.value = run.config?.impulse ?? 0;
+  ui.groundUniforms.uCopX.value = Number.isFinite(sample?.cop) ? sample.cop : (sample?.stanceFoot ?? 0);
+  ui.groundUniforms.uFrictionMargin.value = Number.isFinite(sample?.frictionMargin) ? sample.frictionMargin : 0.65;
+  ui.groundUniforms.uIsCaptured.value = run.certificate ? 1 : 0;
+}
 function drawScene() {
   if (!ui.baseline || !ui.replay) {
     const canvas = el('robot-canvas');
@@ -1013,11 +1093,15 @@ function drawScene() {
     if (comparison) {
       const half = Math.floor(width / 2);
       fitCamera(half, height); ui.robotA.root.visible = true; ui.robotB.root.visible = false;
+      syncGroundShader(ui.baseline, ui.replay.currentTime);
       ui.renderer.setViewport(0, 0, half, height); ui.renderer.setScissor(0, 0, half, height); ui.renderer.render(ui.scene, ui.camera);
       ui.robotA.root.visible = false; ui.robotB.root.visible = true;
+      syncGroundShader(ui.trial, ui.replay.currentTime);
       fitCamera(width - half, height); ui.renderer.setViewport(half, 0, width - half, height); ui.renderer.setScissor(half, 0, width - half, height); ui.renderer.render(ui.scene, ui.camera);
     } else {
+      const activeRun = ui.replay.activeView === 'b' && ui.trial ? ui.trial : ui.baseline;
       fitCamera(width, height); ui.robotA.root.visible = ui.replay.activeView !== 'b' || !ui.trial; ui.robotB.root.visible = ui.replay.activeView === 'b' && Boolean(ui.trial);
+      syncGroundShader(activeRun, ui.replay.currentTime);
       ui.renderer.setViewport(0, 0, width, height); ui.renderer.setScissor(0, 0, width, height); ui.renderer.render(ui.scene, ui.camera);
     }
     ui.renderer.setScissorTest(false);
@@ -1355,9 +1439,11 @@ function renderHeatmap() {
   corner.textContent = 'gear \\ ms';
   grid.appendChild(corner);
 
-  for (const l of delays) {
+  for (let cIdx = 0; cIdx < delays.length; cIdx++) {
+    const l = delays[cIdx];
     const col = document.createElement('div');
     col.className = 'hm-col-head';
+    col.dataset.col = String(cIdx);
     col.setAttribute('role', 'columnheader');
     col.textContent = `${Math.round(l * 1000)} ms`;
     grid.appendChild(col);
@@ -1366,9 +1452,16 @@ function renderHeatmap() {
   const byKey = new Map(challengeHeatmap.cells.map((c) => [`${c.gearRatio}:${c.latency}`, c]));
   let selectedCell = null;
 
+  const setCrosshair = (row, col) => {
+    for (const node of grid.querySelectorAll('.is-crosshair')) node.classList.remove('is-crosshair');
+    if (row === null || col === null) return;
+    for (const node of grid.querySelectorAll(`[data-row="${row}"], [data-col="${col}"]`)) node.classList.add('is-crosshair');
+  };
+
   gears.forEach((g, rIdx) => {
     const rowHead = document.createElement('div');
     rowHead.className = 'hm-row-head';
+    rowHead.dataset.row = String(rIdx);
     rowHead.setAttribute('role', 'rowheader');
     rowHead.textContent = `${g}:1`;
     grid.appendChild(rowHead);
@@ -1401,6 +1494,10 @@ function renderHeatmap() {
       sub.textContent = Number.isFinite(cell.base.plan?.capacity) ? `${fmt(cell.base.plan.capacity, 1)}` : '—';
       btn.append(main, sub);
 
+      btn.addEventListener('pointerenter', () => setCrosshair(rIdx, cIdx));
+      btn.addEventListener('pointerleave', () => setCrosshair(null, null));
+      btn.addEventListener('focus', () => setCrosshair(rIdx, cIdx));
+      btn.addEventListener('blur', () => setCrosshair(null, null));
       btn.addEventListener('click', () => selectHeatmapCell(cell));
       btn.addEventListener('keydown', (event) => {
         let nr = rIdx, nc = cIdx;

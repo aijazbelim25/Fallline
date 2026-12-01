@@ -331,52 +331,54 @@ tbody tr.is-current { background: var(--trial-light); }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .001ms !important; animation-duration: .001ms !important; animation-iteration-count: 1 !important; }
 }
 
-/* FALLLINE instrument treatment: an evidence-led compare / inspect surface. */
+/* FALLLINE Swiss Kinetic Monograph / Pure-Ink Editorial Specimen */
 :root {
-  --paper: #ece9df;
-  --paper-deep: #e1e0d5;
-  --plate: #f8f7f1;
-  --plate-warm: #f2f0e8;
-  --ink: #13252b;
-  --muted: #586762;
-  --quiet: #7a847b;
-  --hairline: #c7cbc0;
-  --hairline-strong: #9ca9a0;
-  --boundary: #718078;
-  --stage: #111c22;
-  --stage-raised: #1a2a30;
-  --stage-ink: #edf2e8;
-  --stage-muted: #a8b8ae;
-  --acid: #d4ff6e;
-  --acid-soft: #e9f6bf;
-  --trial: #2d8784;
-  --trial-light: #d5e9e3;
-  --limit: #b54d3d;
-  --limit-light: #f0dcd4;
-  --model: #5c756e;
-  --shadow: rgba(19, 37, 43, .14);
-  --focus: #294d54;
+  --paper: #FAFAFA;
+  --paper-deep: #F2F2F4;
+  --plate: #FFFFFF;
+  --plate-warm: #F5F5F7;
+  --gutter: #F2F2F4;
+  --ink: #0D0D0F;
+  --muted: #52525B;
+  --quiet: #71717A;
+  --hairline: #E2E2E6;
+  --hairline-strong: #C4C4CC;
+  --boundary: #8E8E98;
+  --stage: #0D0D0F;
+  --stage-raised: #17171B;
+  --stage-ink: #FAFAFA;
+  --stage-muted: #A1A1AA;
+  --acid: #34D399;
+  --acid-soft: #E6F4EE;
+  --trial: #0B7A53;
+  --trial-light: #E6F4EE;
+  --limit: #D92626;
+  --limit-light: #FDECEC;
+  --model: #3F3F46;
+  --shadow: rgba(13, 13, 15, .10);
+  --focus: #0D0D0F;
   --radius: 2px;
-  --serif-space: -.018em;
+  --serif-space: -.035em;
 }
 html { background: var(--paper); }
-body { overflow-x: clip; background: var(--paper); }
-::selection { background: var(--acid); color: var(--ink); }
+body { overflow-x: clip; background: var(--paper); color: var(--ink); }
+::selection { background: var(--ink); color: var(--plate); }
 button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 .eyebrow, .micro-label, .field-label, legend, .unit { letter-spacing: .105em; }
 .eyebrow { margin-bottom: 7px; }
 .micro-label { letter-spacing: .075em; }
 .plate-index { display: inline-block; margin-left: 7px; color: var(--trial); font: 10px "IBM Plex Mono", monospace; letter-spacing: 0; vertical-align: 1px; }
 
-.masterbar { position: relative; min-height: 72px; padding: 0 clamp(16px, 3vw, 48px); background: var(--paper); }
-.masterbar::before { position: absolute; top: 0; right: clamp(16px, 3vw, 48px); left: clamp(16px, 3vw, 48px); height: 3px; background: var(--acid); content: ""; }
-.wordmark { font-size: 21px; letter-spacing: .12em; }
+.masterbar { position: relative; min-height: 72px; padding: 0 clamp(16px, 3vw, 48px); background: var(--paper); border-bottom-color: var(--hairline); }
+.masterbar::before { position: absolute; top: 0; right: clamp(16px, 3vw, 48px); left: clamp(16px, 3vw, 48px); height: 2px; background: var(--ink); content: ""; }
+.wordmark { font-size: 21px; letter-spacing: .14em; font-weight: 600; }
 .master-actions { gap: 7px; }
 .runtime-badge { gap: 8px; margin-right: 14px; }
 .status-dot { box-shadow: 0 0 0 3px var(--trial-light); }
-.button { padding: 9px 15px; transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease; }
+.button { padding: 9px 15px; transition: background-color .16s cubic-bezier(.2,.8,.2,1), color .16s cubic-bezier(.2,.8,.2,1), border-color .16s cubic-bezier(.2,.8,.2,1), transform .14s cubic-bezier(.2,.8,.2,1); }
+.button:active { transform: translateY(1px); }
 .button-small { min-height: 44px; padding: 8px 11px; font-size: 12px; }
-.button-primary:hover, .button-primary:focus-visible { border-color: #294a50; background: #294a50; }
+.button-primary:hover, .button-primary:focus-visible { border-color: #27272A; background: #27272A; }
 .text-button { min-height: 44px; padding: 8px 0; }
 .export-panel { top: calc(100% + 6px); width: 170px; padding: 5px; box-shadow: 0 10px 24px var(--shadow); }
 .menu-item { min-height: 40px; padding: 9px 10px; }
@@ -602,10 +604,12 @@ tbody tr:focus-visible { outline: 3px solid var(--acid); outline-offset: -3px; b
 .hm-corner { display: flex; align-items: end; justify-content: end; padding: 4px 6px; color: var(--muted); font: 600 10px/13px "IBM Plex Mono", monospace; text-transform: uppercase; }
 .hm-col-head, .hm-row-head { display: flex; align-items: center; justify-content: center; color: var(--muted); font: 600 11px/16px "IBM Plex Mono", monospace; padding: 4px; }
 .hm-row-head { justify-content: end; padding-right: 8px; }
-.hm-cell { position: relative; min-height: 40px; padding: 4px; border: 1px solid var(--hairline); border-radius: 2px; background: var(--plate); color: var(--ink); font: 500 11px/14px "IBM Plex Mono", monospace; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; transition: transform .1s ease, border-color .15s ease; }
-.hm-cell:hover, .hm-cell:focus-visible { border-color: var(--ink); z-index: 2; transform: translateY(-1px); }
-.hm-cell.is-ok { background: var(--trial-light); border-color: #88b9b8; color: var(--ink); }
-.hm-cell.is-fail { background: var(--limit-light); border-color: #d9a39d; color: var(--ink); }
+.hm-cell { position: relative; min-height: 40px; padding: 4px; border: 1px solid var(--hairline); border-radius: 2px; background: var(--plate); color: var(--ink); font: 500 11px/14px "IBM Plex Mono", monospace; font-variant-numeric: tabular-nums; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; transition: transform .14s cubic-bezier(.2,.8,.2,1), border-color .14s ease, background-color .14s ease; }
+.hm-cell:hover, .hm-cell:focus-visible { border-color: var(--ink); z-index: 2; transform: scale(1.04); }
+.hm-cell.is-crosshair { background-image: linear-gradient(rgba(13, 13, 15, .05), rgba(13, 13, 15, .05)); }
+.hm-col-head.is-crosshair, .hm-row-head.is-crosshair { color: var(--ink); background: var(--paper-deep); }
+.hm-cell.is-ok { background: var(--trial-light); border-color: #82C2AA; color: var(--ink); }
+.hm-cell.is-fail { background: var(--limit-light); border-color: #E8A6A6; color: var(--ink); }
 .hm-cell.is-boundary-marked { border-style: dashed; border-width: 2px; border-color: var(--ink); }
 .hm-cell.is-selected { box-shadow: 0 0 0 2px var(--ink); border-color: var(--ink); z-index: 3; }
 .hm-cell-tag { position: absolute; top: 2px; left: 2px; padding: 1px 4px; border-radius: 2px; font: 600 9px/11px "IBM Plex Mono", monospace; }
