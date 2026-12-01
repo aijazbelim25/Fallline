@@ -467,7 +467,7 @@ def exercise_integrated_chart(report: EngineReport, page: Any) -> None:
     page.locator('#trace-svg').focus()
     page.keyboard.press('End')
     actual = page.evaluate("window.__fallline.getState().time")
-    expected = page.evaluate("window.__fallline.getState().baseline.samples.at(-1).t")
+    expected = page.evaluate("(() => { const s = window.__fallline.getState(); return Math.max(s.baseline.samples.at(-1).t, s.trial?.samples?.at(-1)?.t ?? 0); })()")
     report.check("chart keyboard seeks an actual final recorded sample", abs(actual - expected) < 1e-9, f"actual={actual}, expected={expected}")
     page.keyboard.press('Home')
     report.check("chart Home seeks the first actual sample", page.evaluate("Math.abs(window.__fallline.getState().time-window.__fallline.getState().baseline.samples[0].t)<1e-9"))
