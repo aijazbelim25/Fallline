@@ -604,10 +604,20 @@ tbody tr:focus-visible { outline: 3px solid var(--acid); outline-offset: -3px; b
 .hm-corner { display: flex; align-items: end; justify-content: end; padding: 4px 6px; color: var(--muted); font: 600 10px/13px "IBM Plex Mono", monospace; text-transform: uppercase; }
 .hm-col-head, .hm-row-head { display: flex; align-items: center; justify-content: center; color: var(--muted); font: 600 11px/16px "IBM Plex Mono", monospace; padding: 4px; }
 .hm-row-head { justify-content: end; padding-right: 8px; }
-.hm-cell { position: relative; min-height: 40px; padding: 4px; border: 1px solid var(--hairline); border-radius: 2px; background: var(--plate); color: var(--ink); font: 500 11px/14px "IBM Plex Mono", monospace; font-variant-numeric: tabular-nums; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; transition: transform .14s cubic-bezier(.2,.8,.2,1), border-color .14s ease, background-color .14s ease; }
-.hm-cell:hover, .hm-cell:focus-visible { border-color: var(--ink); z-index: 2; transform: scale(1.04); }
+.hm-cell { position: relative; min-height: 40px; padding: 4px; border: 1px solid var(--hairline); border-radius: 2px; background: var(--plate); color: var(--ink); font: 500 11px/14px "IBM Plex Mono", monospace; font-variant-numeric: tabular-nums; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; transition: transform .18s cubic-bezier(.2,.8,.2,1), border-color .16s ease, background-color .16s ease, box-shadow .18s ease; }
+.hm-cell:hover, .hm-cell:focus-visible { border-color: var(--ink); z-index: 3; transform: scale(1.06); box-shadow: 0 4px 12px var(--shadow); }
+.hm-cell.is-ripple-1 { transform: scale(1.025); border-color: var(--ink); z-index: 2; transition-delay: 25ms; }
+.hm-cell.is-ripple-2 { transform: scale(1.01); transition-delay: 55ms; }
 .hm-cell.is-crosshair { background-image: linear-gradient(rgba(13, 13, 15, .05), rgba(13, 13, 15, .05)); }
 .hm-col-head.is-crosshair, .hm-row-head.is-crosshair { color: var(--ink); background: var(--paper-deep); }
+@keyframes swiss-reveal {
+  from { clip-path: inset(0 0 100% 0); transform: translateY(10px); opacity: 0; }
+  to { clip-path: inset(0 0 0 0); transform: translateY(0); opacity: 1; }
+}
+.case-copy h1 { animation: swiss-reveal .52s cubic-bezier(.22, 1, .36, 1) both; }
+.case-copy .case-description { animation: swiss-reveal .52s cubic-bezier(.22, 1, .36, 1) .08s both; }
+.divergence-bar { animation: swiss-reveal .52s cubic-bezier(.22, 1, .36, 1) .16s both; }
+.divergence-cue.is-pulsing { box-shadow: 0 0 0 2px var(--trial), 0 0 14px rgba(11, 122, 83, .35); border-color: var(--ink); }
 .hm-cell.is-ok { background: var(--trial-light); border-color: #82C2AA; color: var(--ink); }
 .hm-cell.is-fail { background: var(--limit-light); border-color: #E8A6A6; color: var(--ink); }
 .hm-cell.is-boundary-marked { border-style: dashed; border-width: 2px; border-color: var(--ink); }

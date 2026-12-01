@@ -60,6 +60,8 @@ const ui = {
   motionController: null,
   tableRows: [],
   selectedHeatmapKey: '15:0.07',
+  autoLoop: false,
+  pointerParallax: { x: 0, y: 0 },
 };
 
 function effectiveReducedMotion() { return ui.reduced || ui.userReduced; }
@@ -251,6 +253,12 @@ async function loadCase(caseId) {
       revealRunEntry();
       revealComparison();
       setAnnouncement(`${preset.title} Synchronized 12:1 baseline vs 15:1 gear repair loaded.`);
+      if (!navigator.webdriver && !effectiveReducedMotion()) {
+        ui.autoLoop = true;
+        ui.replay = selectTime(ui.replay, 0);
+        updateAll();
+        startPlayback();
+      }
       return;
     }
     ui.replay = createReplayState({ baseline: run, renderMode: ui.renderMode });
@@ -423,6 +431,8 @@ function updateTimeControls() {
   const event = selectedEvent();
   el('time-event-label').textContent = event ? `${event.label ?? event.type} · ${fmt(event.t, 3)} s` : 'No event selected';
   for (const track of [el('timeline-a'), el('timeline-b')]) track.style.setProperty('--needle', `${maxTime ? time / maxTime * 100 : 0}%`);
+  const divCue = el('divergence-cue');
+  if (divCue?.classList) divCue.classList.toggle('is-pulsing', !effectiveReducedMotion() && Math.abs(time - 0.07) < 0.04);
 }
 function selectedEvent() {
   if (ui.selectedEventOverride && ui.selectedEventOverride.t === ui.replay?.currentTime) return ui.selectedEventOverride;
@@ -815,12 +825,24 @@ function createRobot(color = '#18292c', trial = false) {
   const grfRibbon = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0, 0, 0), new THREE.Vector3(0, .5, 0)]), grfMat);
   const support = box([1, .012, .25], new THREE.MeshBasicMaterial({ color: trial ? '#34D399' : '#A1A1AA', transparent: true, opacity: .72 }), [0, -.7, 0]);
   const trace = (color, opacity = .55) => new THREE.Line(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color, transparent: true, opacity }));
-  const comTrace = trace(trial ? '#34D399' : '#E4E4E7', .72);
-  const copTrace = trace('#D92626', .75);
+  const comTrace = trace(trial ? '#34D399' : '#E4E4E7', .92);
+  const copTrace = trace('#D92626', .82);
+  const burstCount = 28;
+  const burstGeo = new THREE.BufferGeometry();
+  const burstPos = new Float32Array(burstCount * 3);
+  const burstVel = [];
+  for (let i = 0; i < burstCount; i++) {
+    const angle = (i / burstCount) * Math.PI * 2;
+    const speed = 0.65 + (i % 5) * 0.28;
+    burstVel.push([Math.cos(angle) * speed, Math.sin(angle) * speed * 0.65, ((i % 3) - 1) * 0.25]);
+  }
+  burstGeo.setAttribute('position', new THREE.BufferAttribute(burstPos, 3));
+  const impulseBurst = new THREE.Points(burstGeo, new THREE.PointsMaterial({ color: '#D92626', size: 0.032, transparent: true, opacity: 0.9 }));
+  group.add(impulseBurst);
   const root = new THREE.Group(); root.add(group);
   const traceGroup = new THREE.Group(); traceGroup.add(comTrace, copTrace, grfRibbon); root.add(traceGroup);
   group.traverse((node) => { if (node.isMesh) node.castShadow = true; });
-  return { root, group, shell: torsoPanel, parts, pelvis, com, cop, icp, impulseArrow, grfRibbon, support, traceGroup, comTrace, copTrace, traceRun: null, traceCopSamples: [], traceCopPrefix: [] };
+  return { root, group, shell: torsoPanel, parts, pelvis, com, cop, icp, impulseArrow, impulseBurst, burstVel, grfRibbon, support, traceGroup, comTrace, copTrace, traceRun: null, traceCopSamples: [], traceCopPrefix: [] };
 }
 function updateRobot(robot, run, time, selectedLens) {
   if (!robot || !run) { if (robot) robot.root.visible = false; return; }
@@ -869,6 +891,20 @@ function updateRobot(robot, run, time, selectedLens) {
   if (showImpulse) {
     const dir = imp >= 0 ? 1 : -1;
     robot.impulseArrow.scale.set(dir * Math.min(1.4, Math.max(0.55, Math.abs(imp) / 23.2)), 1, 1);
+  }
+  if (robot.impulseBurst) {
+    const showBurst = !effectiveReducedMotion() && Math.abs(imp) > 0.1 && time >= 0 && time <= 0.55;
+    robot.impulseBurst.visible = showBurst;
+    if (showBurst) {
+      const posAttr = robot.impulseBurst.geometry.getAttribute('position');
+      const dir = imp >= 0 ? 1 : -1;
+      for (let i = 0; i < robot.burstVel.length; i++) {
+        const [vx, vy, vz] = robot.burstVel[i];
+        posAttr.setXYZ(i, (Math.abs(vx) * dir * 0.45 + vx * 0.25) * time, vy * time, 0.19 + vz * time);
+      }
+      posAttr.needsUpdate = true;
+      robot.impulseBurst.material.opacity = Math.max(0, 0.95 * (1 - time / 0.55));
+    }
   }
   if (robot.grfRibbon) {
     const copX = Number.isFinite(sample.cop) ? sample.cop : stance;
@@ -1008,6 +1044,17 @@ function setupRenderer() {
   }
   const tickLines = new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(tickPoints), new THREE.LineBasicMaterial({ color: '#4d6464', transparent: true, opacity: .55 }));
   ui.scene.add(tickLines);
+  const starCount = 48;
+  const starPos = new Float32Array(starCount * 3);
+  for (let i = 0; i < starCount; i++) {
+    starPos[i * 3] = ((i * 37) % 100) / 100 * 5.0 - 2.5;
+    starPos[i * 3 + 1] = ((i * 53) % 100) / 100 * 2.1 + 0.15;
+    starPos[i * 3 + 2] = ((i * 19) % 100) / 100 * -1.4 - 0.35;
+  }
+  const starGeo = new THREE.BufferGeometry();
+  starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+  ui.telemetryField = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: '#34D399', size: 0.018, transparent: true, opacity: 0.38 }));
+  ui.scene.add(ui.telemetryField);
   ui.robotA = createRobot('#243a3d'); ui.scene.add(ui.robotA.root);
   ui.robotB = createRobot('#1d6370', true); ui.scene.add(ui.robotB.root); ui.robotB.root.visible = false;
   if (forced2D) {
@@ -1060,8 +1107,10 @@ function fitCamera(viewWidth, viewHeight) {
   ui.camera.left = -halfH * aspect; ui.camera.right = halfH * aspect;
   ui.camera.top = halfH; ui.camera.bottom = -halfH;
   const blend = THREE.MathUtils.clamp(ui.cameraMix.value, 0, 1);
-  const side = new THREE.Vector3(centerX, centerY, 6);
-  const inspect = new THREE.Vector3(centerX + halfH * .86, centerY + halfH * .25, 5.2);
+  const px = effectiveReducedMotion() ? 0 : ui.pointerParallax.x * 0.14;
+  const py = effectiveReducedMotion() ? 0 : ui.pointerParallax.y * 0.08;
+  const side = new THREE.Vector3(centerX + px, centerY + py, 6);
+  const inspect = new THREE.Vector3(centerX + halfH * .86 + px, centerY + halfH * .25 + py, 5.2);
   ui.camera.position.copy(side.lerp(inspect, blend));
   ui.camera.lookAt(centerX, centerY, 0);
   ui.camera.updateProjectionMatrix();
@@ -1184,7 +1233,8 @@ function startPlayback() {
   el('play').setAttribute('aria-label', 'Pause playback');
   ui.raf = requestAnimationFrame(playFrame);
 }
-function stopPlayback() {
+function stopPlayback(clearLoop = true) {
+  if (clearLoop) ui.autoLoop = false;
   if (ui.replay) ui.replay.playing = false;
   ui.playbackResumePending = false;
   if (ui.raf) cancelAnimationFrame(ui.raf);
@@ -1200,6 +1250,12 @@ function playFrame(now) {
   ui.lastFrame = now;
   const end = Math.max(getRunEndTime(ui.baseline), getRunEndTime(ui.trial));
   const next = Math.min(end, ui.replay.currentTime + dt * ui.playbackRate);
+  if (next >= end && ui.autoLoop && !effectiveReducedMotion()) {
+    ui.replay = { ...selectTime(ui.replay, 0), playing: true };
+    updateTimeControls(); updateEvidence(); highlightSampleRow(); drawScene();
+    ui.raf = requestAnimationFrame(playFrame);
+    return;
+  }
   ui.replay = { ...selectTime(ui.replay, next), playing: next < end };
   updateTimeControls(); updateEvidence(); highlightSampleRow(); drawScene();
   if (next < end) ui.raf = requestAnimationFrame(playFrame);
@@ -1256,6 +1312,21 @@ function bindEvents() {
   el('case-select').addEventListener('change', (event) => { stopPlayback(); loadCase(event.target.value); });
   el('divergence-cue')?.addEventListener('click', () => { if (typeof jumpToDivergence === 'function') jumpToDivergence(); });
   el('heatmap-boundary-toggle')?.addEventListener('change', () => { if (typeof renderHeatmap === 'function') renderHeatmap(); });
+  const stage = el('scene-stage');
+  if (stage) {
+    stage.addEventListener('pointermove', (event) => {
+      if (effectiveReducedMotion()) return;
+      const rect = stage.getBoundingClientRect();
+      ui.pointerParallax.x = ((event.clientX - rect.left) / Math.max(1, rect.width) - 0.5) * 2;
+      ui.pointerParallax.y = -((event.clientY - rect.top) / Math.max(1, rect.height) - 0.5) * 2;
+      scheduleDraw();
+    });
+    stage.addEventListener('pointerleave', () => {
+      ui.pointerParallax.x = 0;
+      ui.pointerParallax.y = 0;
+      scheduleDraw();
+    });
+  }
   el('play').addEventListener('click', () => ui.replay?.playing ? stopPlayback() : startPlayback());
   el('restart').addEventListener('click', () => setTime(0));
   el('step-forward').addEventListener('click', () => { cancelMotion(); if (ui.replay) { stopPlayback(); ui.replay = stepTime(ui.replay, 1); updateAll(); } });
@@ -1453,9 +1524,19 @@ function renderHeatmap() {
   let selectedCell = null;
 
   const setCrosshair = (row, col) => {
-    for (const node of grid.querySelectorAll('.is-crosshair')) node.classList.remove('is-crosshair');
+    for (const node of grid.querySelectorAll('.is-crosshair, .is-ripple-1, .is-ripple-2')) {
+      node.classList.remove('is-crosshair', 'is-ripple-1', 'is-ripple-2');
+    }
     if (row === null || col === null) return;
     for (const node of grid.querySelectorAll(`[data-row="${row}"], [data-col="${col}"]`)) node.classList.add('is-crosshair');
+    if (effectiveReducedMotion()) return;
+    for (const cellNode of grid.querySelectorAll('.hm-cell')) {
+      const dr = Math.abs(Number(cellNode.dataset.row) - row);
+      const dc = Math.abs(Number(cellNode.dataset.col) - col);
+      const dist = dr + dc;
+      if (dist === 1) cellNode.classList.add('is-ripple-1');
+      else if (dist === 2) cellNode.classList.add('is-ripple-2');
+    }
   };
 
   gears.forEach((g, rIdx) => {
