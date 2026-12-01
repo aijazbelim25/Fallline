@@ -1,0 +1,146 @@
+[
+  {
+    "path": "reports\\integrated-browser\\chromium_1440x900.png",
+    "size": [
+      1440,
+      900
+    ],
+    "sha256": "b7bb089e915d83942b97e90edf5ab7fbc2c0b2689f404513f80f9f845bc0a074"
+  },
+  {
+    "path": "reports\\integrated-browser\\chromium_390x844.png",
+    "size": [
+      390,
+      844
+    ],
+    "sha256": "4a9783ebc05a88ce276c239b6cccfe8ade2d9fdf18c595e630f734845f18e8b7"
+  },
+  {
+    "path": "reports\\integrated-browser\\chromium_320x568.png",
+    "size": [
+      320,
+      568
+    ],
+    "sha256": "df3115890ec0aaee0527c013c7881602b81c73984ada3b7787bf774d4e7d8c86"
+  },
+  {
+    "path": "reports\\integrated-browser\\firefox_1440x900.png",
+    "size": [
+      1440,
+      900
+    ],
+    "sha256": "5017675c47e96c9fb0dbdec9bd9e09969ccfa87841b0b27bb65bbc7a310145bd"
+  },
+  {
+    "path": "reports\\integrated-browser\\firefox_390x844.png",
+    "size": [
+      390,
+      844
+    ],
+    "sha256": "86c03592f528d609e9969b059906137d7f647476688a66bbca46180eb443d87a"
+  },
+  {
+    "path": "reports\\integrated-browser\\firefox_320x568.png",
+    "size": [
+      320,
+      568
+    ],
+    "sha256": "49bb0330216c37ab30ad4367fd3cb30e7ff1bb32a2230f5bfa601f35577df355"
+  },
+  {
+    "path": "reports\\integrated-browser\\webkit_1440x900.png",
+    "size": [
+      1440,
+      900
+    ],
+    "sha256": "2c945cb689f4453489c7524260a779e868048ccf3411488048b98dd394e2a826"
+  },
+  {
+    "path": "reports\\integrated-browser\\webkit_390x844.png",
+    "size": [
+      390,
+      844
+    ],
+    "sha256": "845e649413ebec213b80d0ea67b1a4cbb716a0c3ce870323232730639458b802"
+  },
+  {
+    "path": "reports\\integrated-browser\\webkit_320x568.png",
+    "size": [
+      320,
+      568
+    ],
+    "sha256": "b7de612131d1634fca0d7591fb53a7683666188d9192ef0d34b2f79678182b86"
+  },
+  {
+    "path": "reports\\integrated-motion\\chromium_1440x900.png",
+    "size": [
+      1440,
+      11479
+    ],
+    "sha256": "5a74dd25d709ae8bf76e0fc123565959096479cfb6f397ed7138b578d9d27c96"
+  },
+  {
+    "path": "reports\\integrated-motion\\chromium_390x844.png",
+    "size": [
+      390,
+      12891
+    ],
+    "sha256": "08153f68110cfeed9ac71c311c63ade78bd044570c6b28dd8a691b9beff07ea9"
+  },
+  {
+    "path": "reports\\integrated-motion\\chromium_320x568.png",
+    "size": [
+      320,
+      13011
+    ],
+    "sha256": "a4c507ab42b53274345f7c81e7cb9d5adb05015f28115af377a91d8637691ca2"
+  },
+  {
+    "path": "reports\\integrated-motion\\firefox_1440x900.png",
+    "size": [
+      1440,
+      11480
+    ],
+    "sha256": "90b69bdf81e0980d59cd87e234ff4b95cd19c140a404a741d2fa84be28ac5c35"
+  },
+  {
+    "path": "reports\\integrated-motion\\firefox_390x844.png",
+    "size": [
+      390,
+      12842
+    ],
+    "sha256": "3b5fa2c81d4d396b1cff2fe6b373a89e081e2cb459f92a0abb064c578c148080"
+  },
+  {
+    "path": "reports\\integrated-motion\\firefox_320x568.png",
+    "size": [
+      320,
+      13011
+    ],
+    "sha256": "09c97811efb8ef27645a1d87c398e58e578e13651adfa67fa5e36b87ad4fe9c3"
+  },
+  {
+    "path": "reports\\integrated-motion\\webkit_1440x900.png",
+    "size": [
+      1440,
+      11479
+    ],
+    "sha256": "a726885f8895b5571eee468d7e86a21ac5d745ba440825bafb0a889357acfda4"
+  },
+  {
+    "path": "reports\\integrated-motion\\webkit_390x844.png",
+    "size": [
+      390,
+      12911
+    ],
+    "sha256": "5cb235f092f4619cfdc114faf4f7e5d5671cd4cba5ed155631847f9fb3c86ec4"
+  },
+  {
+    "path": "reports\\integrated-motion\\webkit_320x568.png",
+    "size": [
+      320,
+      13030
+    ],
+    "sha256": "4c7a1b8f77fc24be791439152fec95a67bacc9bf7b4a83b05b5abe715a50cedb"
+  }
+]

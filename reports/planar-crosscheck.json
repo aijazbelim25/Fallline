@@ -1,0 +1,395 @@
+{
+  "title": "FALLLINE Independent Planar Contact Cross-Check",
+  "evidenceType": "simulation evidence (not hardware validation)",
+  "criteria": {
+    "rk4_time_step_s": 0.0005,
+    "uncoupled_touchdown_x_tol_m": 0.015,
+    "uncoupled_touchdown_v_tol_mps": 0.05,
+    "actuator_utilization_limit": 1.000001,
+    "friction_margin_limit": 0.0,
+    "zmp_half_foot_margin_limit_m": 0.0,
+    "coupled_swing_reaction_fraction": 0.25
+  },
+  "unmatchedAssumptions": [
+    "FALLLINE ROM uses constant-height LIPM and decouples swing-leg reaction torque from stance CoP during swing.",
+    "Coupled planar check applies 25% of swing-hip torque to stance ZMP, which can trigger foot-tipping (ZMP) or friction violations absent in the ROM.",
+    "Neither model simulates full 3D out-of-plane roll, knee-impact restitution, or motor thermal limits."
+  ],
+  "cases": [
+    {
+      "name": "baseline_12_70ms",
+      "category": "unsuccessful",
+      "evidenceLabel": "simulation-evidence-only",
+      "config": {
+        "impulse": 23.2,
+        "gearRatio": 12,
+        "latency": 0.07,
+        "friction": 0.65,
+        "footHalf": 0.09,
+        "ankleTorque": 22
+      },
+      "rom": {
+        "id": "fallline-286c33f1e2e74a4d",
+        "status": "model-invalid",
+        "certificate": false,
+        "plan": {
+          "kind": "step",
+          "duration": 0.36,
+          "position": 0.65,
+          "touchdown": 0.43,
+          "utilization": 0.9931480626247173,
+          "capacity": 21.97268479216518
+        },
+        "summary": {
+          "captureMargin": -0.050811042891822054,
+          "peakMotorUtilization": 0.9931480626247173,
+          "minFrictionMargin": -9.999778782798785e-13,
+          "minReachMargin": 0.06623624774945747
+        }
+      },
+      "uncoupledRk4": {
+        "mode": "uncoupled_planar_rk4",
+        "captured": false,
+        "captureMargin": -0.05081104289170859,
+        "minFrictionMargin": -2649.265082894023,
+        "minReachMargin": -1907.4046234359466,
+        "minZmpMargin": 0.019918450560652362,
+        "maxMotorUtilization": 0.993157603747596,
+        "touchdownState": {
+          "t": 0.43,
+          "x": 0.3886261902071327,
+          "v": 1.3925679184826487,
+          "xi": 0.7658925923310562
+        },
+        "firstViolation": {
+          "t": 1.257,
+          "constraint": "friction",
+          "margin": -0.00026691276226376015
+        }
+      },
+      "coupledPlanar": {
+        "mode": "coupled_planar_contact",
+        "captured": false,
+        "captureMargin": -0.06471020830555177,
+        "minFrictionMargin": -3453.2548160855595,
+        "minReachMargin": -2486.2772313338523,
+        "minZmpMargin": 0.011777094523728882,
+        "maxMotorUtilization": 0.993157603747596,
+        "touchdownState": {
+          "t": 0.43,
+          "x": 0.39534817875050005,
+          "v": 1.4190603551237921,
+          "xi": 0.7797917577448994
+        },
+        "firstViolation": {
+          "t": 1.188,
+          "constraint": "friction",
+          "margin": -0.00046696628760334313
+        }
+      },
+      "touchdownDiff": {
+        "dx_m": 6.09512440519211e-14,
+        "dv_mps": 1.936228954946273e-13
+      },
+      "disagreements": []
+    },
+    {
+      "name": "undergeared_8_70ms",
+      "category": "unsuccessful",
+      "evidenceLabel": "simulation-evidence-only",
+      "config": {
+        "impulse": 23.2,
+        "gearRatio": 8,
+        "latency": 0.07,
+        "friction": 0.65,
+        "footHalf": 0.09,
+        "ankleTorque": 22
+      },
+      "rom": {
+        "id": "fallline-468a76daf18961ae",
+        "status": "model-invalid",
+        "certificate": false,
+        "plan": {
+          "kind": "step",
+          "duration": 0.42,
+          "position": 0.6450000000000005,
+          "touchdown": 0.49,
+          "utilization": 0.9962724594856328,
+          "capacity": 18.78082187521862
+        },
+        "summary": {
+          "captureMargin": -0.22831146355744183,
+          "peakMotorUtilization": 0.9962724594856328,
+          "minFrictionMargin": -9.997558336749535e-13,
+          "minReachMargin": 0.06623624774945758
+        }
+      },
+      "uncoupledRk4": {
+        "mode": "uncoupled_planar_rk4",
+        "captured": false,
+        "captureMargin": -0.22831146355728263,
+        "minFrictionMargin": -10350.499457556118,
+        "minReachMargin": -7452.293373192653,
+        "minZmpMargin": 0.019918450560652362,
+        "maxMotorUtilization": 0.9962900298735728,
+        "touchdownState": {
+          "t": 0.49,
+          "x": 0.4807092894060063,
+          "v": 1.6894047990910852,
+          "xi": 0.9383930129966307
+        },
+        "firstViolation": {
+          "t": 0.917,
+          "constraint": "friction",
+          "margin": -0.0006241829787697606
+        }
+      },
+      "coupledPlanar": {
+        "mode": "coupled_planar_contact",
+        "captured": false,
+        "captureMargin": -0.24437099218681715,
+        "minFrictionMargin": -11094.906298689937,
+        "minReachMargin": -7988.266298809004,
+        "minZmpMargin": 0.015500926969721246,
+        "maxMotorUtilization": 0.9962900298735728,
+        "touchdownState": {
+          "t": 0.49,
+          "x": 0.48826734831272817,
+          "v": 1.7207854731434005,
+          "xi": 0.9544525416261652
+        },
+        "firstViolation": {
+          "t": 0.9005,
+          "constraint": "friction",
+          "margin": -0.0006738984766215816
+        }
+      },
+      "touchdownDiff": {
+        "dx_m": 8.37108160567368e-14,
+        "dv_mps": 2.786659791809143e-13
+      },
+      "disagreements": []
+    },
+    {
+      "name": "repair_15_70ms",
+      "category": "successful_borderline",
+      "evidenceLabel": "simulation-evidence-only",
+      "config": {
+        "impulse": 23.2,
+        "gearRatio": 15,
+        "latency": 0.07,
+        "friction": 0.65,
+        "footHalf": 0.09,
+        "ankleTorque": 22
+      },
+      "rom": {
+        "id": "fallline-008994598ffc4eb6",
+        "status": "captured",
+        "certificate": true,
+        "plan": {
+          "kind": "step",
+          "duration": 0.33,
+          "position": 0.6300000000000004,
+          "touchdown": 0.4,
+          "utilization": 0.9969939513260259,
+          "capacity": 23.2
+        },
+        "summary": {
+          "captureMargin": 0.0021274268264994444,
+          "peakMotorUtilization": 0.9969939513260259,
+          "minFrictionMargin": 0.1718953740269396,
+          "minReachMargin": 0.25559900527727997
+        }
+      },
+      "uncoupledRk4": {
+        "mode": "uncoupled_planar_rk4",
+        "captured": true,
+        "captureMargin": 0.0021274268265944795,
+        "minFrictionMargin": 0.17189537402699956,
+        "minReachMargin": 0.2562338528024303,
+        "minZmpMargin": 0.01991845056065239,
+        "maxMotorUtilization": 0.997012938743478,
+        "touchdownState": {
+          "t": 0.4,
+          "x": 0.34871879191219324,
+          "v": 1.2706434372186761,
+          "xi": 0.6929541226127536
+        },
+        "firstViolation": null
+      },
+      "coupledPlanar": {
+        "mode": "coupled_planar_contact",
+        "captured": false,
+        "captureMargin": -0.010468314823953075,
+        "minFrictionMargin": -352.7018682737877,
+        "minReachMargin": -253.87910890937692,
+        "minZmpMargin": 0.009288891417854508,
+        "maxMotorUtilization": 0.997012938743478,
+        "touchdownState": {
+          "t": 0.4,
+          "x": 0.3549326325365855,
+          "v": 1.2942003470784524,
+          "xi": 0.7055498642633011
+        },
+        "firstViolation": {
+          "t": 1.7945,
+          "constraint": "friction",
+          "margin": -0.00027982743048593495
+        }
+      },
+      "touchdownDiff": {
+        "dx_m": 5.190292640122607e-14,
+        "dv_mps": 1.5898393712632242e-13
+      },
+      "disagreements": [
+        "coupled swing-reaction check (False, violation={'t': 1.7945, 'constraint': 'friction', 'margin': -0.00027982743048593495}) != ROM (True)"
+      ]
+    },
+    {
+      "name": "borderline_15_80ms",
+      "category": "borderline_unsuccessful",
+      "evidenceLabel": "simulation-evidence-only",
+      "config": {
+        "impulse": 23.2,
+        "gearRatio": 15,
+        "latency": 0.08,
+        "friction": 0.65,
+        "footHalf": 0.09,
+        "ankleTorque": 22
+      },
+      "rom": {
+        "id": "fallline-98fb9d9fb03068fd",
+        "status": "model-invalid",
+        "certificate": false,
+        "plan": {
+          "kind": "step",
+          "duration": 0.335,
+          "position": 0.6450000000000005,
+          "touchdown": 0.41500000000000004,
+          "utilization": 0.9947985555612958,
+          "capacity": 22.500301951210247
+        },
+        "summary": {
+          "captureMargin": -0.027407321960578514,
+          "peakMotorUtilization": 0.9947985555612958,
+          "minFrictionMargin": -1.0013101459094287e-12,
+          "minReachMargin": 0.06623624774945647
+        }
+      },
+      "uncoupledRk4": {
+        "mode": "uncoupled_planar_rk4",
+        "captured": false,
+        "captureMargin": -0.02740732196047282,
+        "minFrictionMargin": -1369.2781392726333,
+        "minReachMargin": -985.8140240285458,
+        "minZmpMargin": 0.019918450560652362,
+        "maxMotorUtilization": 0.9947918060434854,
+        "touchdownState": {
+          "t": 0.415,
+          "x": 0.37238408491479685,
+          "v": 1.3476768927239187,
+          "xi": 0.7374888713998209
+        },
+        "firstViolation": {
+          "t": 1.431,
+          "constraint": "friction",
+          "margin": -0.0002740613030811634
+        }
+      },
+      "coupledPlanar": {
+        "mode": "coupled_planar_contact",
+        "captured": false,
+        "captureMargin": -0.04046545026528594,
+        "minFrictionMargin": -2167.6197490117484,
+        "minReachMargin": -1560.6199830407088,
+        "minZmpMargin": 0.009468173602046104,
+        "maxMotorUtilization": 0.9947918060434854,
+        "touchdownState": {
+          "t": 0.415,
+          "x": 0.37881305227591067,
+          "v": 1.3721464898168014,
+          "xi": 0.750546999704634
+        },
+        "firstViolation": {
+          "t": 1.3095,
+          "constraint": "friction",
+          "margin": -0.0008414155514295807
+        }
+      },
+      "touchdownDiff": {
+        "dx_m": 5.706546346573305e-14,
+        "dv_mps": 1.7918999617450027e-13
+      },
+      "disagreements": []
+    },
+    {
+      "name": "gentle_12_70ms",
+      "category": "successful",
+      "evidenceLabel": "simulation-evidence-only",
+      "config": {
+        "impulse": 10.5,
+        "gearRatio": 12,
+        "latency": 0.07,
+        "friction": 0.65,
+        "footHalf": 0.09,
+        "ankleTorque": 22
+      },
+      "rom": {
+        "id": "fallline-54d963655a55cc66",
+        "status": "captured",
+        "certificate": true,
+        "plan": {
+          "kind": "step",
+          "duration": 0.12,
+          "position": 0.08,
+          "touchdown": 0.19,
+          "utilization": 0.9416670375872178,
+          "capacity": 10.5
+        },
+        "summary": {
+          "captureMargin": 0.004888987492863002,
+          "peakMotorUtilization": 0.9416670375872178,
+          "minFrictionMargin": 0.5394457978561507,
+          "minReachMargin": 0.543724260786612
+        }
+      },
+      "uncoupledRk4": {
+        "mode": "uncoupled_planar_rk4",
+        "captured": true,
+        "captureMargin": 0.004888987492870274,
+        "minFrictionMargin": 0.5394457978561522,
+        "minReachMargin": 0.5438711852202857,
+        "minZmpMargin": 0.01991845056065239,
+        "maxMotorUtilization": 0.9416238817992028,
+        "touchdownState": {
+          "t": 0.19,
+          "x": 0.06059353640290695,
+          "v": 0.29381638197945387,
+          "xi": 0.14019256194647733
+        },
+        "firstViolation": null
+      },
+      "coupledPlanar": {
+        "mode": "coupled_planar_contact",
+        "captured": true,
+        "captureMargin": 0.004049291432846815,
+        "minFrictionMargin": 0.539019052696027,
+        "minReachMargin": 0.5432859347403369,
+        "minZmpMargin": 0.006224588075413942,
+        "maxMotorUtilization": 0.9416238817992028,
+        "touchdownState": {
+          "t": 0.19,
+          "x": 0.061125975947640236,
+          "v": 0.29495052900004476,
+          "xi": 0.1410322580065008
+        },
+        "firstViolation": null
+      },
+      "touchdownDiff": {
+        "dx_m": 6.147859998861804e-15,
+        "dv_mps": 4.274358644806853e-15
+      },
+      "disagreements": []
+    }
+  ]
+}

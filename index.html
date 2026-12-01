@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2f3ef">
+  <meta name="description" content="FALLLINE — an inspectable biped recovery replay and counterfactual co-design laboratory.">
+  <title>FALLLINE / Biped recovery lab</title>
+  <link rel="stylesheet" href="./assets/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to recovery folio</a>
+  <header class="masterbar" aria-label="FALLLINE document controls">
+    <div class="brand-lockup">
+      <a class="wordmark" href="./" aria-label="FALLLINE home">FALLLINE</a>
+      <span class="brand-slash" aria-hidden="true">/</span>
+      <span class="descriptor">Biped recovery lab</span>
+    </div>
+    <div class="master-actions">
+      <span class="runtime-badge"><span class="status-dot" aria-hidden="true"></span> Local simulation · not hardware validation</span>
+      <button class="button button-quiet" id="model-details" type="button" aria-expanded="false" aria-controls="model-drawer">Model</button>
+      <div class="export-menu">
+        <button class="button button-quiet" id="export-menu-button" type="button" aria-expanded="false" aria-controls="export-menu-panel">Export</button>
+        <div class="export-panel" id="export-menu-panel" hidden>
+          <button class="menu-item" id="export-json" type="button">Run JSON</button>
+          <button class="menu-item" id="export-csv" type="button">Sample CSV</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="folio" tabindex="-1">
+    <section class="case-band" aria-labelledby="case-heading">
+      <div class="case-copy">
+        <p class="eyebrow">Guided comparison <span aria-hidden="true">·</span> deterministic local run</p>
+        <h1 id="case-heading">Same push. Can a gear change recover balance?</h1>
+        <p id="case-description" class="case-description">A 23.2 N·s forward push hits the center of mass at t = 0 s. Plate A (12:1 baseline) fails to certify a one-step recovery; Plate B (15:1 gear ratio) completes a 0.33 s step and settles.</p>
+        <div id="divergence-bar" class="divergence-bar">
+          <span class="shared-impulse-pill mono">Shared impulse: 23.2 N·s</span>
+          <button id="divergence-cue" class="divergence-cue" type="button">When outcomes differ: <span class="mono">t = 0.070 s</span> · Reaction ends (12:1 stalls at 21.97 N·s cap vs 15:1 commits 0.33 s step)</button>
+        </div>
+      </div>
+      <div class="case-controls">
+        <label class="field-label" for="case-select">Case</label>
+        <select id="case-select" class="select-control">
+          <option value="challenge">Challenge impulse</option>
+          <option value="gentle">Gentle impulse</option>
+          <option value="negative">Negative impulse</option>
+          <option value="quiet">Zero impulse</option>
+        </select>
+        <div class="case-meta" aria-live="polite"><span id="case-run-id">Waiting for run</span><span class="meta-separator" aria-hidden="true">·</span><span id="model-version">Model loading</span></div>
+      </div>
+    </section>
+
+    <div id="stale-banner" class="stale-banner" hidden role="status">
+      <strong>Results are for the previous configuration.</strong>
+      <span>Run the trial to replace them with this draft.</span>
+      <button id="discard-draft" class="text-button" type="button">Discard changes</button>
+    </div>
+
+    <section class="workbench" aria-label="Recovery specimen and evidence">
+      <div class="specimen-column">
+        <div class="specimen-head">
+          <div>
+            <p class="eyebrow">Specimen plate <span class="plate-index" aria-hidden="true">01</span></p>
+            <h2>Registered recovery view</h2>
+          </div>
+          <div class="view-tools" role="group" aria-label="Specimen view tools">
+            <button id="view-side" class="button button-small is-selected" type="button" aria-pressed="true">Side</button>
+            <button id="view-inspect" class="button button-small" type="button" aria-pressed="false">Inspect</button>
+            <fieldset id="comparison-views" class="comparison-views" hidden><legend>Active plate for single view and export</legend><label><input type="radio" name="active-view" value="a" checked>A / Baseline</label><label><input type="radio" name="active-view" value="b">B / Trial</label></fieldset>
+            <span class="view-label" id="scene-mode-label">Sagittal dynamics · 3D explanatory view</span>
+          </div>
+        </div>
+
+        <div id="scene-stage" class="scene-stage" data-mode="single">
+          <div class="stage-grid" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="stage-coordinate stage-coordinate-top" aria-hidden="true">Y+ / SAGITTAL</div>
+          <div class="stage-coordinate stage-coordinate-bottom" aria-hidden="true">FALLLINE / PLATE 01</div>
+          <canvas id="robot-canvas" aria-label="Procedural biped replay scene. Use the mechanism list and time controls for equivalent keyboard access."></canvas>
+          <div class="scene-chrome scene-chrome-top" id="scene-chrome-top">
+            <span class="scene-tag">A / Baseline</span>
+            <span id="scene-time-readout" class="mono">t = — s</span>
+          </div>
+          <div id="trial-scene-tag" class="scene-chrome scene-chrome-trial" hidden>
+            <span class="scene-tag scene-tag-trial">B / Trial</span>
+          </div>
+          <div class="scene-legend" aria-label="Scene legend">
+            <span><i class="legend-swatch swatch-root"></i> CoM / physical root</span>
+            <span><i class="legend-swatch swatch-boundary"></i> support interval</span>
+            <span><i class="legend-swatch swatch-limit"></i> commanded CoP</span>
+          </div>
+          <div id="scene-fallback-note" class="scene-fallback-note" hidden>WebGL unavailable · generated 2D side view from the same sample</div>
+        </div>
+        <div class="scene-caption">
+          <span><strong>Pose: schematic reconstruction</strong> · links are explanatory; the solver reports a reduced-order CoM and support trace.</span>
+          <span id="scene-status" class="mono">Awaiting a real worker result</span>
+        </div>
+      </div>
+
+      <aside class="evidence-margin" aria-labelledby="evidence-heading">
+        <div class="margin-heading">
+          <div>
+            <p class="eyebrow">Evidence margin <span class="plate-index" aria-hidden="true">02</span></p>
+            <h2 id="evidence-heading">What the run reports</h2>
+          </div>
+          <span id="run-status" class="result-mark result-mark-pending">Pending</span>
+        </div>
+        <p id="causal-sentence" class="causal-sentence">Compute a case to reveal the first reported constraint.</p>
+        <dl class="run-ledger">
+          <div class="ledger-row" data-lens="balance">
+            <dt>Capture margin</dt>
+            <dd><span id="ledger-capture-value">Unavailable</span><small id="ledger-capture-unit">model value</small></dd>
+          </div>
+          <div class="ledger-row" data-lens="torque">
+            <dt>Motor demand / available</dt>
+            <dd><span id="ledger-motor-value">Unavailable</span><small>equivalent channel</small></dd>
+          </div>
+          <div class="ledger-row" data-lens="friction">
+            <dt>Friction margin</dt>
+            <dd><span id="ledger-friction-value">Unavailable</span><small>active contact only</small></dd>
+          </div>
+          <div class="ledger-row" data-lens="reach">
+            <dt>Reach margin</dt>
+            <dd><span id="ledger-reach-value">Unavailable</span><small>landing feasibility</small></dd>
+          </div>
+        </dl>
+        <div class="selection-note" id="selection-note">Select an event or budget row to inspect its reported channel.</div>
+
+        <div class="mechanisms" aria-labelledby="mechanism-heading">
+          <div class="subhead-row">
+            <h3 id="mechanism-heading">Mechanisms</h3>
+            <span class="micro-label">named access</span>
+          </div>
+          <div class="mechanism-list" role="list">
+            <button class="mechanism-row is-selected" type="button" data-mechanism="balance" aria-pressed="true"><span class="mechanism-name">Balance / CoM</span><span class="mechanism-detail">reported state</span></button>
+            <button class="mechanism-row" type="button" data-mechanism="torque" aria-pressed="false"><span class="mechanism-name">Equivalent ankle moment</span><span class="mechanism-detail">modeled channel</span></button>
+            <button class="mechanism-row" type="button" data-mechanism="friction" aria-pressed="false"><span class="mechanism-name">Contact / friction</span><span class="mechanism-detail">active contact only</span></button>
+            <button class="mechanism-row" type="button" data-mechanism="reach" aria-pressed="false"><span class="mechanism-name">Step / reach</span><span class="mechanism-detail">landing constraint</span></button>
+          </div>
+        </div>
+
+        <section class="intervention" aria-labelledby="intervention-heading">
+          <div class="subhead-row">
+            <h3 id="intervention-heading">Change a limit</h3>
+            <button id="intervention-toggle" class="text-button" type="button" aria-expanded="false" aria-controls="intervention-leaf">Open leaf <span aria-hidden="true">↗</span></button>
+          </div>
+          <div id="intervention-leaf" class="intervention-leaf" hidden>
+            <p id="intervention-explanation" class="intervention-explanation">Draft one supported assumption, then rerun the same disturbance.</p>
+            <div class="parameter-stack">
+              <div class="parameter-control">
+                <div class="parameter-head"><label for="param-gearRatio">Gear ratio</label><span class="unit">ratio</span></div>
+                <div class="range-line"><input id="param-gearRatio" type="range" min="1" max="48" step="1" value="12"><input id="param-gearRatio-number" class="number-control" type="number" min="1" max="48" step="1" value="12" aria-label="Gear ratio numeric value"></div>
+              </div>
+              <div class="parameter-control">
+                <div class="parameter-head"><label for="param-latency">Reaction latency</label><span class="unit">s</span></div>
+                <div class="range-line"><input id="param-latency" type="range" min="0" max="1" step="0.005" value="0.07"><input id="param-latency-number" class="number-control" type="number" min="0" max="1" step="0.005" value="0.07" aria-label="Reaction latency numeric value"></div>
+              </div>
+              <div class="parameter-control">
+                <div class="parameter-head"><label for="param-impulse">Impulse</label><span class="unit">N·s</span></div>
+                <div class="range-line"><input id="param-impulse" type="range" min="-100" max="100" step="0.1" value="23.2"><input id="param-impulse-number" class="number-control" type="number" min="-100" max="100" step="0.1" value="23.2" aria-label="Impulse numeric value"></div>
+              </div>
+            </div>
+            <div id="changed-assumptions" class="changed-assumptions">No changed assumptions.</div>
+            <div class="leaf-actions"><button id="run-trial" class="button button-primary" type="button" disabled>Run trial</button><button id="leaf-discard" class="button button-quiet" type="button">Discard</button></div>
+          </div>
+        </section>
+
+        <div class="repair-actions">
+          <p class="micro-copy">Verified finite searches from baseline A; its impulse and other assumptions stay fixed. Unsaved drafts are not searched.</p>
+          <div class="repair-buttons"><button id="repair-gear" class="button button-outline" type="button">Find gear repair</button><button id="repair-latency" class="button button-outline" type="button">Find latency repair</button></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="time-gutter" aria-labelledby="time-heading">
+      <div class="time-heading-row">
+        <div><p class="eyebrow">Shared time gutter</p><h2 id="time-heading">Evidence needle</h2></div>
+        <div class="time-meta"><span id="time-event-label">No event selected</span><span class="mono" id="time-end-label">End —</span><div class="event-nav"><button id="previous-event" class="button button-small" type="button">Previous event</button><button id="next-event" class="button button-small" type="button">Next event</button></div></div>
+      </div>
+      <div class="timeline-wrap">
+        <div class="timeline-axis" id="timeline-axis" aria-hidden="true"></div>
+        <div class="timeline-lane"><span class="lane-label">A</span><div id="timeline-a" class="timeline-track"></div></div>
+        <div id="timeline-b-row" class="timeline-lane" hidden><span class="lane-label lane-label-trial">B</span><div id="timeline-b" class="timeline-track"></div></div>
+        <div class="time-range-wrap"><label class="sr-only" for="time">Replay time</label><input id="time" type="range" min="0" max="1" step="0.001" value="0" aria-valuetext="Replay time unavailable"><div class="time-range-ticks"><span>0.00 s</span><span id="time-range-end">—</span></div></div>
+      </div>
+      <div class="event-list-wrap">
+        <div class="subhead-row"><h3>Event list</h3><span class="micro-label">select to seek</span></div>
+        <div id="event-list" class="event-list" role="group" aria-label="Recorded events"></div>
+      </div>
+    </section>
+
+    <section class="transport" aria-label="Replay transport">
+      <div class="transport-primary"><button id="restart" class="button button-quiet" type="button">From start</button><button id="play" class="button button-primary" type="button">Play</button><button id="step-back" class="button button-quiet" type="button" aria-label="Previous sample">Step back</button><button id="step-forward" class="button button-quiet" type="button" aria-label="Next sample">Step forward</button></div>
+      <div class="transport-clock"><label for="time-input">Timestamp</label><div class="timestamp-input"><input id="time-input" type="number" min="0" step="0.001" value="0" inputmode="decimal"><span>s</span></div></div>
+      <fieldset class="speed-control"><legend>Playback speed</legend><label><input type="radio" name="speed" value="0.25">0.25×</label><label><input type="radio" name="speed" value="0.5">0.5×</label><label><input type="radio" name="speed" value="1" checked>1×</label></fieldset>
+      <label class="reduce-control"><input id="reduce-motion" type="checkbox"> Reduce presentation motion</label>
+    </section>
+
+    <section class="data-region" aria-label="Run data">
+      <div class="data-panel">
+        <div class="panel-heading"><div><p class="eyebrow">Recorded samples</p><h2>Sample table</h2></div><span id="sample-count" class="micro-label">No run</span></div>
+        <div class="table-scroll"><table id="sample-table"><caption class="sr-only">Actual sample values for the selected run. Focus a sample row, then use Arrow Up or Arrow Down to move between samples; use Home or End to move to the first or last sample, and Enter or Space to seek.</caption><thead><tr><th scope="col">t (s)</th><th scope="col">x (m)</th><th scope="col">v (m/s)</th><th scope="col">phase</th><th scope="col">ankle moment (N·m)</th><th scope="col">motor demand (N·m)</th><th scope="col">available (N·m)</th><th scope="col">friction margin (dimensionless)</th><th scope="col">reach margin (m)</th><th scope="col">capture margin (m)</th></tr></thead><tbody><tr><td colspan="10" class="empty-cell">Compute a run to inspect actual samples.</td></tr></tbody></table></div>
+      </div>
+      <div class="data-panel event-panel">
+        <div class="panel-heading"><div><p class="eyebrow">Model ledger</p><h2>Limits & provenance</h2></div></div>
+        <dl class="provenance-list"><div><dt>Run</dt><dd id="provenance-run">—</dd></div><div><dt>Model</dt><dd id="provenance-model">—</dd></div><div><dt>Policy</dt><dd id="provenance-policy">—</dd></div><div><dt>Search</dt><dd id="provenance-search">—</dd></div><div><dt>Certificate</dt><dd id="provenance-certificate">—</dd></div><div><dt>Limits</dt><dd>Finite screen · no hardware claim</dd></div></dl>
+        <details class="model-details-block"><summary>Declared boundaries</summary><p>Sagittal one-step recovery screen. The visual leg pose is a schematic explanation, not joint-level rigid-body dynamics. Missing channels stay unavailable; this folio does not infer knee or hip torque, a full 3D support polygon, thermal load, or hardware safety.</p></details>
+      </div>
+    </section>
+
+    <section class="heatmap-section" aria-labelledby="heatmap-heading">
+      <div class="heatmap-header">
+        <div>
+          <p class="eyebrow">Parameter sweep <span aria-hidden="true">·</span> 23.2 N·s challenge</p>
+          <h2 id="heatmap-heading">Gear ratio × reaction delay map</h2>
+          <p class="heatmap-subtitle">99 deterministic runs (<span class="mono">fallline-rom-1.0.1</span>). Select any cell to open its recorded run in Plate B.</p>
+        </div>
+        <div class="heatmap-controls">
+          <label class="boundary-toggle"><input id="heatmap-boundary-toggle" type="checkbox" checked> Highlight finer-grid boundary recheck (24 cells, 0.0025 s)</label>
+        </div>
+      </div>
+      <div class="heatmap-legend" aria-label="Heatmap outcome legend">
+        <span><i class="hm-swatch hm-swatch-ok"></i> Certified recovery</span>
+        <span><i class="hm-swatch hm-swatch-fail"></i> No certificate / limit reached</span>
+        <span><i class="hm-swatch hm-swatch-boundary"></i> Finer-grid boundary rechecked</span>
+        <span><span class="hm-badge hm-badge-a">A</span> Baseline (12:1, 70 ms)</span>
+        <span><span class="hm-badge hm-badge-b">B</span> Repair (15:1, 70 ms)</span>
+      </div>
+      <div class="heatmap-wrap">
+        <div id="heatmap-grid" class="heatmap-grid" role="grid" aria-label="Gear ratio (ratio) versus reaction delay (ms) recovery map"></div>
+      </div>
+      <div id="heatmap-inspector" class="heatmap-inspector" aria-live="polite">
+        Select a cell to inspect its capacity, limiting constraint, and finer-grid check.
+      </div>
+    </section>
+  </main>
+
+  <aside id="model-drawer" class="model-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="model-drawer-heading" tabindex="-1">
+    <div class="drawer-inner"><div class="drawer-heading"><div><p class="eyebrow">Model details</p><h2 id="model-drawer-heading">What is being evaluated</h2></div><button id="model-close" class="button button-quiet" type="button">Close</button></div><p>FALLLINE evaluates a declared one-step controller family under finite swing time, contact/reach feasibility, and a speed-dependent equivalent actuator. It is a local simulation and evidence replay, not a hardware validation or universal recovery claim.</p><dl class="drawer-ledger"><div><dt>Configuration</dt><dd id="drawer-config">—</dd></div><div><dt>Sampling</dt><dd id="drawer-sampling">—</dd></div><div><dt>Provenance</dt><dd>Deterministic worker result · exact run payload available by export</dd></div></dl></div>
+  </aside>
+
+  <div id="announcement" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="./assets/app.js"></script>
+</body>
+</html>

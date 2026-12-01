@@ -1,0 +1,76 @@
+{
+  "status": "fail",
+  "engines": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ],
+  "scenarios": 4,
+  "executedEngineScenarios": 12,
+  "records": [
+    {
+      "scenario": "test_model_drawer_contains_focus_and_restores_background",
+      "engine": "chromium",
+      "status": "pass"
+    },
+    {
+      "scenario": "test_model_drawer_contains_focus_and_restores_background",
+      "engine": "firefox",
+      "status": "pass"
+    },
+    {
+      "scenario": "test_model_drawer_contains_focus_and_restores_background",
+      "engine": "webkit",
+      "status": "pass"
+    },
+    {
+      "scenario": "test_recorded_events_keep_button_semantics_and_selected_state",
+      "engine": "chromium",
+      "status": "pass"
+    },
+    {
+      "scenario": "test_recorded_events_keep_button_semantics_and_selected_state",
+      "engine": "firefox",
+      "status": "pass"
+    },
+    {
+      "scenario": "test_recorded_events_keep_button_semantics_and_selected_state",
+      "engine": "webkit",
+      "status": "pass"
+    },
+    {
+      "scenario": "test_sample_table_uses_one_tab_stop_and_arrow_navigation",
+      "engine": "chromium",
+      "status": "fail",
+      "error": "253 != 1"
+    },
+    {
+      "scenario": "test_sample_table_uses_one_tab_stop_and_arrow_navigation",
+      "engine": "firefox",
+      "status": "fail",
+      "error": "253 != 1"
+    },
+    {
+      "scenario": "test_sample_table_uses_one_tab_stop_and_arrow_navigation",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "253 != 1"
+    },
+    {
+      "scenario": "test_small_ledger_annotations_meet_normal_text_contrast",
+      "engine": "chromium",
+      "status": "pass"
+    },
+    {
+      "scenario": "test_small_ledger_annotations_meet_normal_text_contrast",
+      "engine": "firefox",
+      "status": "pass"
+    },
+    {
+      "scenario": "test_small_ledger_annotations_meet_normal_text_contrast",
+      "engine": "webkit",
+      "status": "pass"
+    }
+  ],
+  "limitations": "Focused keyboard, semantics and contrast regressions only; not a full assistive-technology audit."
+}

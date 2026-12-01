@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "unit_tests_run": 6,
+  "readback_dataset_rows": 2272,
+  "readback_prediction_rows": 1024,
+  "rerun_csv_byte_identical": {
+    "dataset.csv": true,
+    "predictions.csv": true
+  },
+  "rerun_metrics_identical": true,
+  "independent_split_pairs_checked": 15,
+  "computed_summary": {
+    "test_mape_relative_reduction_vs_scalar_pct": 80.46525779876706,
+    "test_mape_improvement_percentage_points": 19.272913103216958,
+    "training_design_bootstrap_mape_min": 5.339647832348384,
+    "training_design_bootstrap_mape_max": 8.117966563655315,
+    "primary_plus_followup_trajectory_evaluations": 30848,
+    "primary_plus_rerun_plus_followup_trajectory_evaluations": 60832,
+    "boundary_targets_train_trajectory_calls": 9216,
+    "relative_call_reduction_search_vs_cost_order_pct": 25.735294117647058
+  },
+  "diagnostics": {
+    "train": {
+      "max_abs_standardized_feature": 3.544575593919763,
+      "pulse_first_moment_min": 0.49574044703523473,
+      "pulse_first_moment_max": 0.5097792316376815
+    },
+    "test": {
+      "max_abs_standardized_feature": 4.268979748459354,
+      "pulse_first_moment_min": 0.495785819197022,
+      "pulse_first_moment_max": 0.5052835723791634
+    },
+    "family_holdout": {
+      "max_abs_standardized_feature": 53.19078321549122,
+      "pulse_first_moment_min": 0.33334171565564275,
+      "pulse_first_moment_max": 0.513735630887672
+    },
+    "design_ood": {
+      "max_abs_standardized_feature": 28.147051733826665,
+      "pulse_first_moment_min": 0.4973780972071806,
+      "pulse_first_moment_max": 0.5072291657987553
+    }
+  },
+  "current_script_hashes": {
+    "followup.py": "ca8469dab25453c6ded60200df56a7cdc6acee7603553436136e920b01dd1518",
+    "main.py": "7d321106a87d4ac8700aeaa19553a24667415f196b96b1888a49ad7830de65fc",
+    "make_report.py": "385f64a5c0b5ca920903dfa4964013346bcafb9805780cb9521e008588442bae",
+    "run_experiment.py": "60a1c3aaa0a2a719fb112db8a9f734d82f66c18fea791cb0aacbda49b49c7b6a",
+    "test_spike.py": "15daaf706c092699d0e4b30db972e97138ed37ca4ecf039cdd8e2949945d82d0",
+    "verify.py": "5f05802ac539ada279e2f3b8717f82d86bbec1e9b288b1618300d01a70632d2b"
+  },
+  "artifact_hashes": {
+    "results\\dataset.csv": "3d08ee817a9e2f8d633e72b1e22f637767177caa3e9af0eae11402fecf83ca68",
+    "results\\followup.json": "f14056f7c8ec71a61a3bd57f733b8045c34108713ad36c994985d226a9a11cfd",
+    "results\\predictions.csv": "2dabedc957f20a925669662dee972f423c848f0d35d9f8e7fcbfd8e1fd06dd47",
+    "results\\results.json": "33568913519dab4c4858d4bca28d1e0360aa47322eccb26eef2692021c977734"
+  }
+}

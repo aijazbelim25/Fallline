@@ -1,0 +1,152 @@
+{
+  "verifier": "fallline-extracted-release",
+  "status": "pass",
+  "archive": "C:\\Users\\aijaz\\projects\\Fallline\\artifacts\\Fallline-source.zip",
+  "archive_sha256": "1c935fce5046fce19b9cb4fb3a6a7b8e55c831841a491cfaa12a6f47831f48e4",
+  "archive_files": 389,
+  "server_port": 4179,
+  "engines": [
+    {
+      "engine": "chromium",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "local extracted application responds",
+          "status": "pass",
+          "detail": "status=200"
+        },
+        {
+          "name": "worker.ready baseline has sample id",
+          "status": "pass"
+        },
+        {
+          "name": "baseline configuration is present",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export parses",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export equals live baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export id matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export config matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export samples match baseline",
+          "status": "pass"
+        }
+      ],
+      "failures": [],
+      "errors": [],
+      "external_requests": [],
+      "console_errors": [],
+      "baseline": {
+        "id": "fallline-286c33f1e2e74a4d",
+        "sample_count": 253
+      }
+    },
+    {
+      "engine": "firefox",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "local extracted application responds",
+          "status": "pass",
+          "detail": "status=200"
+        },
+        {
+          "name": "worker.ready baseline has sample id",
+          "status": "pass"
+        },
+        {
+          "name": "baseline configuration is present",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export parses",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export equals live baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export id matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export config matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export samples match baseline",
+          "status": "pass"
+        }
+      ],
+      "failures": [],
+      "errors": [],
+      "external_requests": [],
+      "console_errors": [],
+      "baseline": {
+        "id": "fallline-286c33f1e2e74a4d",
+        "sample_count": 253
+      }
+    },
+    {
+      "engine": "webkit",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "local extracted application responds",
+          "status": "pass",
+          "detail": "status=200"
+        },
+        {
+          "name": "worker.ready baseline has sample id",
+          "status": "pass"
+        },
+        {
+          "name": "baseline configuration is present",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export parses",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export equals live baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export id matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export config matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export samples match baseline",
+          "status": "pass"
+        }
+      ],
+      "failures": [],
+      "errors": [],
+      "external_requests": [],
+      "console_errors": [],
+      "baseline": {
+        "id": "fallline-286c33f1e2e74a4d",
+        "sample_count": 253
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,108 @@
+{
+  "checks": {
+    "checks": 15,
+    "failures": [],
+    "engines": [
+      {
+        "engine": "chromium",
+        "checks": 5,
+        "errors": [],
+        "baselineGeometry": [
+          {
+            "width": 1440,
+            "timeOrientationVerticalClearancePx": 12.5,
+            "captionToTimeGutterPx": 18.0
+          },
+          {
+            "width": 390,
+            "timeOrientationVerticalClearancePx": 12.5,
+            "captionToTimeGutterPx": 1363.0
+          },
+          {
+            "width": 320,
+            "timeOrientationVerticalClearancePx": 12.5,
+            "captionToTimeGutterPx": 1428.0
+          }
+        ],
+        "desktopReplayGapPx": 18.0
+      },
+      {
+        "engine": "firefox",
+        "checks": 5,
+        "errors": [],
+        "baselineGeometry": [
+          {
+            "width": 1440,
+            "timeOrientationVerticalClearancePx": 12.5,
+            "captionToTimeGutterPx": 18.0
+          },
+          {
+            "width": 390,
+            "timeOrientationVerticalClearancePx": 12.5,
+            "captionToTimeGutterPx": 1362.9998779296875
+          },
+          {
+            "width": 320,
+            "timeOrientationVerticalClearancePx": 12.5,
+            "captionToTimeGutterPx": 1428.0000610351562
+          }
+        ],
+        "desktopReplayGapPx": 18.0
+      },
+      {
+        "engine": "webkit",
+        "checks": 5,
+        "errors": [],
+        "baselineGeometry": [
+          {
+            "width": 1440,
+            "timeOrientationVerticalClearancePx": 12.5,
+            "captionToTimeGutterPx": 18.0
+          },
+          {
+            "width": 390,
+            "timeOrientationVerticalClearancePx": 12.5,
+            "captionToTimeGutterPx": 1363.0
+          },
+          {
+            "width": 320,
+            "timeOrientationVerticalClearancePx": 12.5,
+            "captionToTimeGutterPx": 1428.0
+          }
+        ],
+        "desktopReplayGapPx": 18.0
+      }
+    ]
+  },
+  "sourceMapIdentity": [
+    {
+      "map": "dist/assets/app.js.map",
+      "source": "../../src/ui/recovery-trace.mjs",
+      "localPath": "C:\\Users\\aijaz\\projects\\Fallline\\src\\ui\\recovery-trace.mjs",
+      "matchesCurrentSource": true,
+      "embeddedTextSha256": "422ffc880e4260af0c4153263aa3694d59f4f3dae6c80614d3099f302d9b5ed9",
+      "sourceTextSha256": "422ffc880e4260af0c4153263aa3694d59f4f3dae6c80614d3099f302d9b5ed9"
+    },
+    {
+      "map": "dist/assets/app.js.map",
+      "source": "../../src/ui/app.mjs",
+      "localPath": "C:\\Users\\aijaz\\projects\\Fallline\\src\\ui\\app.mjs",
+      "matchesCurrentSource": true,
+      "embeddedTextSha256": "8f9cb6388ef97a011e8a873eebd455ba919c5d49facf4aa93c692e66b4eef835",
+      "sourceTextSha256": "8f9cb6388ef97a011e8a873eebd455ba919c5d49facf4aa93c692e66b4eef835"
+    },
+    {
+      "map": "dist/assets/app.css.map",
+      "source": "../../src/ui/styles.css",
+      "localPath": "C:\\Users\\aijaz\\projects\\Fallline\\src\\ui\\styles.css",
+      "matchesCurrentSource": true,
+      "embeddedTextSha256": "e9248d3d0fe0b6ecfa1e9abaa3057f4363ba7e3f77ddb7e8aa267368d5aea096",
+      "sourceTextSha256": "e9248d3d0fe0b6ecfa1e9abaa3057f4363ba7e3f77ddb7e8aa267368d5aea096"
+    }
+  ],
+  "changedFilesSinceBefore": [
+    "src/ui/app.mjs",
+    "dist/assets/app.js",
+    "dist/build-manifest.json"
+  ]
+}

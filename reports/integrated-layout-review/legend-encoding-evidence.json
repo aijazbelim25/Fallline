@@ -1,0 +1,6 @@
+{
+  ".trace-key i{": ".trace-key i{display:inline-block;width:14px;height:2px;background:var(--trial)}",
+  ".trace-key .trace-key-b{": ".trace-key .trace-key-b{border-top:1px dashed var(--ink);background:transparent}",
+  "legacyLegendInServedJs": true,
+  "legacyLegendMarkupSource": "trace.innerHTML at src/ui/app.mjs; native SVG legend in recovery-trace.mjs renderStatic"
+}

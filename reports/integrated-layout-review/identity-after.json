@@ -1,0 +1,95 @@
+{
+  "utc": "2026-12-01T15:36:53.702892+00:00",
+  "url": "http://127.0.0.1:4168/",
+  "files": {
+    "index.html": {
+      "bytes": 17452,
+      "sha256": "4fed3d97b9e3e7a18847f5d3371db9488d77e8e4f7057978dbd49795cbbc331b",
+      "mtimeUtc": "2026-12-01T13:29:36.583726+00:00"
+    },
+    "src/ui/app.mjs": {
+      "bytes": 70347,
+      "sha256": "8f9cb6388ef97a011e8a873eebd455ba919c5d49facf4aa93c692e66b4eef835",
+      "mtimeUtc": "2026-12-01T15:25:45.939639+00:00"
+    },
+    "src/ui/styles.css": {
+      "bytes": 39276,
+      "sha256": "e9248d3d0fe0b6ecfa1e9abaa3057f4363ba7e3f77ddb7e8aa267368d5aea096",
+      "mtimeUtc": "2026-12-01T14:28:56.775806+00:00"
+    },
+    "tests/visual_layout_checks.py": {
+      "bytes": 6414,
+      "sha256": "cd0fb5556681ae8e5860edc78aef95bd5b3289492c5f7b047a7898dea8e6c67b",
+      "mtimeUtc": "2026-12-01T14:28:12.083214+00:00"
+    },
+    "dist/index.html": {
+      "bytes": 17452,
+      "sha256": "4fed3d97b9e3e7a18847f5d3371db9488d77e8e4f7057978dbd49795cbbc331b",
+      "mtimeUtc": "2026-12-01T13:29:36.583726+00:00"
+    },
+    "dist/assets/app.js": {
+      "bytes": 642447,
+      "sha256": "c0eff9ad05c4b1594272697d37649453b75fa65709e1b9873c65214a0a522fb9",
+      "mtimeUtc": "2026-12-01T15:26:06.711050+00:00"
+    },
+    "dist/assets/app.css": {
+      "bytes": 33883,
+      "sha256": "820f5df8fd5f128166967da3331ff8bcce84942e3e01f4930417e533e3bcb03d",
+      "mtimeUtc": "2026-12-01T15:26:06.707319+00:00"
+    },
+    "dist/assets/worker.js": {
+      "bytes": 35058,
+      "sha256": "65f2184dcc3351e0911d7310e5c1520f2d798b5cc39a871164551ee5f510bf0f",
+      "mtimeUtc": "2026-12-01T15:26:06.706811+00:00"
+    },
+    "dist/build-manifest.json": {
+      "bytes": 3940,
+      "sha256": "04d3de10fda100d7c01861e31733d4e4f62e2bc5b25c43c69cdbdf47839b04fa",
+      "mtimeUtc": "2026-12-01T15:26:06.790694+00:00"
+    },
+    "src/ui/recovery-trace.mjs": {
+      "bytes": 27872,
+      "sha256": "422ffc880e4260af0c4153263aa3694d59f4f3dae6c80614d3099f302d9b5ed9"
+    },
+    "dist/assets/app.js.map": {
+      "bytes": 3343763,
+      "sha256": "86cf2f0327aaf00778ad4af08ee06e2327ff48315d82fc787e1cbbb12927b5af"
+    },
+    "dist/assets/app.css.map": {
+      "bytes": 68453,
+      "sha256": "2337a68306fbcce923bd2aeaf6bcb2c8a49605290d1f6ff7e14969698f036586"
+    }
+  },
+  "served": {
+    "/": {
+      "status": 200,
+      "bytes": 17452,
+      "sha256": "4fed3d97b9e3e7a18847f5d3371db9488d77e8e4f7057978dbd49795cbbc331b",
+      "contentType": "text/html; charset=utf-8"
+    },
+    "/assets/app.js": {
+      "status": 200,
+      "bytes": 642447,
+      "sha256": "c0eff9ad05c4b1594272697d37649453b75fa65709e1b9873c65214a0a522fb9",
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    "/assets/app.css": {
+      "status": 200,
+      "bytes": 33883,
+      "sha256": "820f5df8fd5f128166967da3331ff8bcce84942e3e01f4930417e533e3bcb03d",
+      "contentType": "text/css; charset=utf-8"
+    },
+    "/assets/worker.js": {
+      "status": 200,
+      "bytes": 35058,
+      "sha256": "65f2184dcc3351e0911d7310e5c1520f2d798b5cc39a871164551ee5f510bf0f",
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    "/build-manifest.json": {
+      "status": 200,
+      "bytes": 3940,
+      "sha256": "04d3de10fda100d7c01861e31733d4e4f62e2bc5b25c43c69cdbdf47839b04fa",
+      "contentType": "application/json"
+    }
+  }
+}

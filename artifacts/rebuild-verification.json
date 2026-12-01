@@ -1,0 +1,256 @@
+{
+  "schema": "fallline-isolated-source-reproduction-1",
+  "status": "pass",
+  "archive_sha256": "1c935fce5046fce19b9cb4fb3a6a7b8e55c831841a491cfaa12a6f47831f48e4",
+  "commands": [
+    {
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.EXE",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "v24.18.0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "11.16.0\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "ci",
+        "--ignore-scripts",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit_code": 0,
+      "stdout": "\nadded 4 packages in 9s\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "test"
+      ],
+      "exit_code": 0,
+      "stdout": "\n> fallline@0.1.0 test\n> node --test tests/*.test.mjs\n\n✔ static build bundles real module and worker fixtures plus CSS and public assets (274.2009ms)\n✔ benchmark writes deterministic JSON and CSV to explicit locations (48.3268ms)\n✔ row adapter retains outcome, certificate, margins and model identity (6.2586ms)\n✔ design summary keeps gear and latency capacities separated (5.2584ms)\n✔ report includes declared counts and selected intervention/sensitivity sections (2.4487ms)\n✔ matched selector chooses the nominal positive impulse case (3.5115ms)\n✔ campaign executor calls solve for each policy and envelope for search (1.4369ms)\n✔ intervention evidence preserves both kinds and ordered attempts (2.1838ms)\n✔ campaign execution retains a model-invalid row when a core policy throws (1.588ms)\n✔ report remains partial with completed campaign rows when repair action throws (3.5155ms)\n✔ sensitivity is predeclared and contains finer grid plus signed perturbations (1.7271ms)\n✔ default manifest is bounded, factorial, signed and reproducible (12.6338ms)\n✔ capacity metadata distinguishes reported lower bounds from maximum-capacity gains (0.8757ms)\n✔ small manifest retains a quiet case and declares synthetic scope (0.38ms)\n✔ reducer keeps policy denominators separate and reports paired capacity denominators (2.1622ms)\n✔ CSV retains failed rows and escapes fields deterministically (2.5586ms)\n✔ canonical JSON sorts object keys and normalizes non-finite measurements (0.5593ms)\n✔ reducer rejects duplicate policy rows and unknown numeric values are not silently counted (1.5904ms)\n✔ motorAvailable is symmetric speed-dependent output torque (4.3139ms)\n✔ motor speed envelope reproduces the synthetic gearing trade-off fixture (1.923ms)\n✔ swingAt follows quintic endpoint conditions and reports finite actuator demand (3.7452ms)\n✔ model contract exposes a normalized flat default and rejects invalid configs (4.6543ms)\n✔ flow is the exact constant-CoP LIPM transition and composes (2.7533ms)\n✔ envelope is bounded, reports grid counts, and includes a non-cell maxStep edge (12.0906ms)\n✔ frontier reflects gear speed/inertia tradeoff and bounded task workloads reject (39.2247ms)\n✔ gear repair enumerates declared integer family and returns evaluator-verified nearest success (4305.9098ms)\n✔ latency repair walks 5 ms candidates and reruns the unchanged impulse (2297.2277ms)\n✔ repair to identical design succeeds trivially without exploring a candidate family (658.1558ms)\n✔ fixed-grid candidate is evaluated when guard-probed capacity underestimates its impulse (58.8353ms)\n✔ guard scan catches the friction crossing on either side of the latency switch (2599.5802ms)\n✔ short replay horizon cannot certify a step before touchdown is replayed (684.4715ms)\n✔ zero push stays upright; signed runs mirror and IDs include full config (2077.5078ms)\n✔ 23.2 Ns baseline produces a bounded failed best-plan replay, not a fall claim (501.4067ms)\n✔ fixed policy only selects its declared 400 ms stepping duration (587.4424ms)\n✔ small push switches to stationary ankle capture only after the delay (10.4205ms)\n✔ successful touchdown preserves CoM state and capture CoP equals touchdown capture point (885.4804ms)\n✔ time lookup returns the last ledger sample not later than requested (791.266ms)\n✔ repair dispatch preserves unsuccessful searches and only audits actual repaired runs (1.5226ms)\n✔ invalid messages and evaluator errors fail closed with no result payload (1.9697ms)\n✔ dispatcher attaches independent screen without mutating canonical run (0.4676ms)\n✔ audit differentiates quadratic joint motion at samples on both sides of off-grid touchdown (19.1645ms)\n✔ audit reports independently specified quadratic qd and qdd at a nonzero sample time (7.784ms)\n✔ standalone IK returns a canonical angle equivalent to the forward-generated pose (0.2337ms)\n✔ audit preserves the continuous IK branch across an off-grid touchdown for the same foot (3.0251ms)\n✔ audit does not unwrap a different swing limb across touchdown (4.4579ms)\n✔ audit keeps an elevated distinct swing foot canonical when its x equals stance after off-grid touchdown (4.9131ms)\n✔ audit checks observed foot height when scalar contact fields claim an exchanged foot (2.1886ms)\n✔ audit checks observed foot x when scalar contact fields claim an exchanged foot (2.6226ms)\n✔ zero available torque with nonzero demand makes the maximum explicitly unbounded (2.2778ms)\n✔ two-link FK and both IK knee branches round-trip reachable points (5.3614ms)\n✔ IK rejects unreachable targets rather than clamping to full extension (0.9997ms)\n✔ IK keeps the selected branch continuous along a reachable target path (1.0656ms)\n✔ inverse dynamics reports the expected static gravity torques (1.1457ms)\n✔ mass matrix is symmetric positive definite and zero-gravity loads are inertial (0.6635ms)\n✔ Coriolis term agrees with a finite-difference kinetic-energy derivative (1.2855ms)\n✔ moving-base acceleration contributes the Jacobian-transposed inertial load (0.6371ms)\n✔ auditRun uses the real trace, differentiates with moving-base acceleration, and reports disagreement (8.9264ms)\n✔ auditRun does not differentiate across touchdown and preserves unavailable singular samples (5.636ms)\n✔ auditRun derivatives converge under trajectory sample refinement (12.6414ms)\n✔ auditRun marks a missing sampled foot height unavailable instead of assuming ground contact (0.8067ms)\n✔ auditRun can optionally report the declared massless-link stance contact-load proxy (2.9295ms)\n✔ auditRun bounds dense traces to the declared compact sample budget (36.1852ms)\n✔ local server rejects writes, dotfiles, encoded traversal and malformed URLs (155.0367ms)\n✔ local server rejects symlink targets outside the served root (17.568ms)\n✔ local server serves a real HTML file and headers without exposing source (29.1357ms)\n✔ worker RPC exposes an injectable transport factory (1.5479ms)\n✔ two simultaneous worker jobs resolve by id rather than arrival order (41.7077ms)\n✔ worker-reported computation errors reject rather than becoming empty success (1.1469ms)\n✔ a stalled worker times out and the browser compute entry is available (14.2986ms)\n✔ disposed and crashed transports reject pending and future work (2.3296ms)\n✔ JSON export is the exact run payload with no synthetic display fields (2.6972ms)\n✔ CSV export includes all sample columns and leaves unsupported values empty (1.6238ms)\n✔ export names are stable and safe for a run identity (0.9089ms)\n✔ display values distinguish unavailable data from finite zero (112.2905ms)\n✔ buildTraceGeometry preserves signed samples and includes the zero metric line (5.2107ms)\n✔ zero-only data receives a finite signed domain and a linear path (0.8024ms)\n✔ shared x-domain uses the later terminal time without extending the shorter run (0.5445ms)\n✔ guard endpoint prevents path and event extrapolation beyond the last valid sample (0.4248ms)\n✔ shared x-domain honors terminal labels while paths stop at their recorded endpoints (0.3417ms)\n✔ empty inputs produce an inspectable finite geometry without invented samples (0.258ms)\n✔ nearestSample returns an actual sample and clamps outside the recorded episode (0.239ms)\n✔ geometry sorts unsorted source samples without changing exact signed values or sample identity (0.878ms)\n✔ event markers retain accessible recorded labels and run identity (0.8969ms)\n✔ finishPresentation cancels queued reveal and exposes paths without changing time, data or nodes (7.0548ms)\n✔ replacing runs cancels old reveals and detached markers cannot seek (3.1055ms)\n✔ destroyed trace rejects retained marker seeks and already-dequeued reveal callbacks (1.0461ms)\n✔ queued reveal rechecks reduced presentation state (1.4272ms)\n✔ queued reveal rechecks hidden presentation state (1.6234ms)\n✔ superseded reveal cannot modify detached paths or clear the replacement RAF handle (4.1787ms)\n✔ replay state starts at the first reported limit and is paused (1.576ms)\n✔ selectTime clamps to the run terminal and keeps exact requested sample identity (0.5611ms)\n✔ stepTime advances by sample identity and never extrapolates (0.5155ms)\n✔ event seeking uses the shared clock and event order (0.5347ms)\n✔ request gate rejects late results after a newer request (0.523ms)\n✔ draft changes are explicit, reversible, and never mutate the result config (2.2075ms)\n✔ sampleIndexAt follows last-sample-at-or-before shared replay time (0.2193ms)\n✔ run end prefers the terminal label but falls back to the last sample (0.1784ms)\n✔ selecting a recorded event during playback restores the Play transport (8.2526ms)\n✔ step-forward during playback restores the Play transport at the recorded sample (4.374ms)\n✔ step-back during playback restores the Play transport at the recorded sample (7.2732ms)\n✔ previous-event stops playback at the adjacent recorded event (3.5608ms)\n✔ next-event stops playback at the adjacent recorded event (4.6598ms)\n✔ a trial event stops both views on the shared clock without replacing recorded runs (2.4242ms)\n✔ chart/time seeking still cancels playback and synchronizes the transport (2.9334ms)\n✔ Play/Pause and natural completion retain the single-RAF shared playback clock (2.2447ms)\n✔ an explicit event seek while hidden clears pending replay resumption (2.4653ms)\n✔ visibility resumption still schedules one playback RAF (4.4541ms)\n✔ manual reduced motion does not desynchronize an explicit sample step (3.6188ms)\n✔ OS reduced motion does not desynchronize an explicit sample step (2.4489ms)\n✔ manual reduction finishes the recorded trace reveal without changing replay data (3.0999ms)\n✔ OS reduction finishes the recorded trace reveal without changing replay data (3.3693ms)\n✔ hidden document finishes the recorded trace reveal without changing replay data (2.1839ms)\nℹ tests 112\nℹ suites 0\nℹ pass 112\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 7564.0681\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "run",
+        "build"
+      ],
+      "exit_code": 0,
+      "stdout": "\n> fallline@0.1.0 build\n> node scripts/build.mjs\n\n{\n  \"outputDirectory\": \"F:\\\\hermes\\\\cache\\\\scratch\\\\fallline-release-reproduction\\\\fallline-source-vy4zzigi\\\\extraction\\\\Fallline\\\\dist\",\n  \"outputs\": [\n    {\n      \"file\": \"assets/app.css\",\n      \"bytes\": 34147\n    },\n    {\n      \"file\": \"assets/app.css.map\",\n      \"bytes\": 69010\n    },\n    {\n      \"file\": \"assets/app.js\",\n      \"bytes\": 642942\n    },\n    {\n      \"file\": \"assets/app.js.LEGAL.txt\",\n      \"bytes\": 1797\n    },\n    {\n      \"file\": \"assets/app.js.map\",\n      \"bytes\": 3345917\n    },\n    {\n      \"file\": \"assets/worker.js\",\n      \"bytes\": 35058\n    },\n    {\n      \"file\": \"assets/worker.js.map\",\n      \"bytes\": 116013\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.EXE",
+        "scripts/verify_numerics.mjs"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"report\": \"F:\\\\hermes\\\\cache\\\\scratch\\\\fallline-release-reproduction\\\\fallline-source-vy4zzigi\\\\extraction\\\\Fallline\\\\reports\\\\model-verification.json\",\n  \"status\": \"pass\",\n  \"checkCount\": 17,\n  \"modelVersion\": \"fallline-rom-1.0.1\",\n  \"runs\": [\n    {\n      \"name\": \"baseline\",\n      \"id\": \"fallline-286c33f1e2e74a4d\",\n      \"certificate\": false,\n      \"denseActuatorPeak\": null,\n      \"articulatedPeak\": 1.3748341493719454,\n      \"articulatedPeakStatus\": \"finite\"\n    },\n    {\n      \"name\": \"gear\",\n      \"id\": \"fallline-008994598ffc4eb6\",\n      \"certificate\": true,\n      \"denseActuatorPeak\": 0.9970132452254111,\n      \"articulatedPeak\": 1.3752965746648171,\n      \"articulatedPeakStatus\": \"finite\"\n    },\n    {\n      \"name\": \"latency\",\n      \"id\": \"fallline-d78adb07d0aa9782\",\n      \"certificate\": true,\n      \"denseActuatorPeak\": 0.9931585040292473,\n      \"articulatedPeak\": 1.3816862932527592,\n      \"articulatedPeakStatus\": \"finite\"\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "C:\\Users\\aijaz\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "studies/reference/05-reference-checks.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_capture_cop_selects_stable_mode (__main__.AuditReferenceChecks.test_capture_cop_selects_stable_mode) ... ok\ntest_capture_inside_support_does_not_certify_friction (__main__.AuditReferenceChecks.test_capture_inside_support_does_not_certify_friction) ... ok\ntest_equal_impulses_at_different_times_are_not_equivalent (__main__.AuditReferenceChecks.test_equal_impulses_at_different_times_are_not_equivalent) ... ok\ntest_exact_fixed_cop_reference (__main__.AuditReferenceChecks.test_exact_fixed_cop_reference) ... ok\ntest_exact_flow_against_independent_rk4 (__main__.AuditReferenceChecks.test_exact_flow_against_independent_rk4) ... ok\ntest_ideal_latency_consumes_capture_margin (__main__.AuditReferenceChecks.test_ideal_latency_consumes_capture_margin) ... ok\ntest_impulse_and_ideal_no_step_bound (__main__.AuditReferenceChecks.test_impulse_and_ideal_no_step_bound) ... ok\ntest_landing_delay_can_exceed_point_foot_reach (__main__.AuditReferenceChecks.test_landing_delay_can_exceed_point_foot_reach) ... ok\ntest_more_gearing_can_reduce_torque_at_required_speed (__main__.AuditReferenceChecks.test_more_gearing_can_reduce_torque_at_required_speed) ... ok\ntest_reflected_rotor_inertia_is_quadratic_in_gearing (__main__.AuditReferenceChecks.test_reflected_rotor_inertia_is_quadratic_in_gearing) ... ok\ntest_zero_false_safe_observations_do_not_prove_safety (__main__.AuditReferenceChecks.test_zero_false_safe_observations_do_not_prove_safety) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.001s\n\nOK\n"
+    }
+  ],
+  "engines": [
+    {
+      "engine": "chromium",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "local extracted application responds",
+          "status": "pass",
+          "detail": "status=200"
+        },
+        {
+          "name": "worker.ready baseline has sample id",
+          "status": "pass"
+        },
+        {
+          "name": "baseline configuration is present",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export parses",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export equals live baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export id matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export config matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export samples match baseline",
+          "status": "pass"
+        }
+      ],
+      "failures": [],
+      "errors": [],
+      "external_requests": [],
+      "console_errors": [],
+      "baseline": {
+        "id": "fallline-286c33f1e2e74a4d",
+        "sample_count": 253
+      }
+    },
+    {
+      "engine": "firefox",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "local extracted application responds",
+          "status": "pass",
+          "detail": "status=200"
+        },
+        {
+          "name": "worker.ready baseline has sample id",
+          "status": "pass"
+        },
+        {
+          "name": "baseline configuration is present",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export parses",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export equals live baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export id matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export config matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export samples match baseline",
+          "status": "pass"
+        }
+      ],
+      "failures": [],
+      "errors": [],
+      "external_requests": [],
+      "console_errors": [],
+      "baseline": {
+        "id": "fallline-286c33f1e2e74a4d",
+        "sample_count": 253
+      }
+    },
+    {
+      "engine": "webkit",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "local extracted application responds",
+          "status": "pass",
+          "detail": "status=200"
+        },
+        {
+          "name": "worker.ready baseline has sample id",
+          "status": "pass"
+        },
+        {
+          "name": "baseline configuration is present",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export parses",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export equals live baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export id matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export config matches baseline",
+          "status": "pass"
+        },
+        {
+          "name": "JSON export samples match baseline",
+          "status": "pass"
+        }
+      ],
+      "failures": [],
+      "errors": [],
+      "external_requests": [],
+      "console_errors": [],
+      "baseline": {
+        "id": "fallline-286c33f1e2e74a4d",
+        "sample_count": 253
+      }
+    }
+  ],
+  "errors": [],
+  "dependency_policy": "Pinned lockfile install in isolated extraction; lifecycle scripts disabled; npm advisory audit not run.",
+  "isolated_extraction": true,
+  "dependencies_absent_before_install": true,
+  "node": "v24.18.0",
+  "npm": "11.16.0",
+  "dist": {
+    "archived_files": 19,
+    "rebuilt_files": 19,
+    "exact_path_and_byte_equality": true,
+    "missing": [],
+    "extra": [],
+    "mismatched": [],
+    "hashes": {
+      "dist/assets/app.css": "966d30e67df927b3500ecd1be81a6f09188a35f960d4e9e8f78de983c795b4d9",
+      "dist/assets/app.css.map": "2fd966e826b5087bd1ca6e62dcc7a7daa8d4ff4cf0a0d091d49a843057f53053",
+      "dist/assets/app.js": "025574c704b80a127005903018c0471e788b65c0b1e25a365a2d78fc016453f2",
+      "dist/assets/app.js.LEGAL.txt": "8a9c737d628f3047c0946491f085a595649180b3b702947ced254b3754500e36",
+      "dist/assets/app.js.map": "2c4291c448e5725e477cd53692fd844b07f10d038f5f8c845ce2cd4445ef4455",
+      "dist/assets/worker.js": "65f2184dcc3351e0911d7310e5c1520f2d798b5cc39a871164551ee5f510bf0f",
+      "dist/assets/worker.js.map": "b6d2a6a2f8b410a148ed1aea7edee0bc7865e459ad9972fb38971cf7bea10c34",
+      "dist/build-manifest.json": "47f353898366b5ded5faa95390a2f2a53fbba67c7639abaa166a9ade3d5203bf",
+      "dist/fonts/Barlow-Medium.ttf": "f8906f762cb73dca441da034bc363b2d8e2e68bc10d5c05e58717646c20cc4b4",
+      "dist/fonts/Barlow-OFL.txt": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "dist/fonts/Barlow-Regular.ttf": "95aa02c7c43096e0dd44d787ba6216864a67157e402adab59b35572e0c1577ea",
+      "dist/fonts/Barlow-SemiBold.ttf": "86577cb32f8abe3673db53ca0f4221e6856751a4f6730c867e00f720f8bb1fc5",
+      "dist/fonts/IBM-Plex-Mono-OFL.txt": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "dist/fonts/IBMPlexMono-Regular.ttf": "6a3412f058c7d8dfd9170c41e85ade48e5156ecb89356110ca57a0a27734af46",
+      "dist/index.html": "4fed3d97b9e3e7a18847f5d3371db9488d77e8e4f7057978dbd49795cbbc331b",
+      "dist/LICENSE": "d15678a9c9860c145fab68c68b34c647fb8ec91870395dd32e7285b5aa6c253b",
+      "dist/licenses/animejs.txt": "3f3e835a9952cfc2a6ca836fb95b3257c981f24fa3ef51249055acb09931897b",
+      "dist/licenses/three.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "dist/THIRD_PARTY_NOTICES.md": "80b32325228099a67474d8848c27f7bb1c9aa2327850e04f3a3a2b3bc2d18165"
+    }
+  },
+  "server_port": 1499,
+  "owned_server_stopped": true,
+  "isolated_work_removed": true
+}

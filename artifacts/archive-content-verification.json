@@ -1,0 +1,29 @@
+{
+  "schema": "fallline-frozen-archive-reconciliation-1",
+  "status": "pass",
+  "archive_sha256": "1c935fce5046fce19b9cb4fb3a6a7b8e55c831841a491cfaa12a6f47831f48e4",
+  "archive_bytes": 49448925,
+  "manifested_files": 389,
+  "zip_members_including_manifest": 390,
+  "scanned_candidate_files": 387,
+  "audit_outputs_separately_checked": [
+    "reports/release-content-privacy-review.md",
+    "reports/release-content-privacy-scan.json"
+  ],
+  "candidate_manifest_sha256": "90c4a7101ea87bd62e576fa66d586e4772ddc5be1f87367c5b5c603c75463109",
+  "candidate_and_archive_hashes_equal": true,
+  "current_working_files_match_archive": true,
+  "repeated_package_byte_identical": true,
+  "audit_output_credential_signature_counts": {
+    "reports/release-content-privacy-review.md": 0,
+    "reports/release-content-privacy-scan.json": 0
+  },
+  "policy_rejected_private_or_traversal_members": false,
+  "receipt_sha256": {
+    "release-verification.json": "91ebad2933c3448756aeaf8f2acda7163cde51440180132bfe412e0aa23b9c26",
+    "rebuild-verification.json": "c1a684e45b5eae23d4d469f0d4242ab745da32093ac684388976fb6dfbacebba"
+  },
+  "relative_markdown_links_checked": 67,
+  "broken_relative_markdown_links": [],
+  "limits": "Manifest integrity, bounded signatures and executed paths only; not exhaustive semantic media/privacy or dependency-advisory clearance."
+}

@@ -1,0 +1,47 @@
+{
+  "mode": "integrated-built-assets",
+  "results": [
+    {
+      "name": "motion",
+      "command": "py -3.12 tests/motion_checks.py --engines chromium,firefox,webkit --out reports/final-redesign-motion",
+      "output": "{\r\n  \"status\": \"pass\",\r\n  \"engines\": [\r\n    \"chromium\",\r\n    \"firefox\",\r\n    \"webkit\"\r\n  ],\r\n  \"executedEngineScenarios\": 3,\r\n  \"totalAssertions\": 174,\r\n  \"passedAssertions\": 174,\r\n  \"failedAssertions\": 0,\r\n  \"pendingAssertions\": 0\r\n}",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "browser",
+      "command": "py -3.12 tests/browser_checks.py --engines chromium,firefox,webkit --out reports/final-redesign-browser",
+      "output": "[chromium] running FALLLINE acceptance checks\r\n[chromium] pass: 128 assertions, 0 failures, 0 errors\r\n[firefox] running FALLLINE acceptance checks\r\n[firefox] pass: 128 assertions, 0 failures, 0 errors\r\n[webkit] running FALLLINE acceptance checks\r\n[webkit] pass: 128 assertions, 0 failures, 0 errors\r\nReport: C:\\Users\\aijaz\\projects\\Fallline\\reports\\final-redesign-browser\\report.json",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "layout",
+      "command": "py -3.12 tests/visual_layout_checks.py --engines chromium,firefox,webkit --out reports/final-redesign-layout",
+      "output": "{\r\n  \"status\": \"pass\",\r\n  \"scope\": \"served-build acceptance\",\r\n  \"report\": \"reports\\\\final-redesign-layout\\\\report.json\",\r\n  \"engines\": [\r\n    {\r\n      \"engine\": \"chromium\",\r\n      \"checks\": 11,\r\n      \"failures\": [],\r\n      \"errors\": []\r\n    },\r\n    {\r\n      \"engine\": \"firefox\",\r\n      \"checks\": 11,\r\n      \"failures\": [],\r\n      \"errors\": []\r\n    },\r\n    {\r\n      \"engine\": \"webkit\",\r\n      \"checks\": 11,\r\n      \"failures\": [],\r\n      \"errors\": []\r\n    }\r\n  ]\r\n}",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "accessibility",
+      "command": "py -3.12 tests/accessibility_checks.py --engines chromium,firefox,webkit --out reports/final-redesign-accessibility",
+      "output": "test_model_drawer_contains_focus_and_restores_background (__main__.AccessibilityChecks.test_model_drawer_contains_focus_and_restores_background) ... ok\r\ntest_recorded_events_keep_button_semantics_and_selected_state (__main__.AccessibilityChecks.test_recorded_events_keep_button_semantics_and_selected_state) ... ok\r\ntest_sample_table_uses_one_tab_stop_and_arrow_navigation (__main__.AccessibilityChecks.test_sample_table_uses_one_tab_stop_and_arrow_navigation) ... ok\r\ntest_small_ledger_annotations_meet_normal_text_contrast (__main__.AccessibilityChecks.test_small_ledger_annotations_meet_normal_text_contrast) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 4 tests in 28.690s\r\n\r\nOK",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "delivery-regressions",
+      "command": "PYTHONDONTWRITEBYTECODE=1 FALLLINE_DEMO_TEST_URL=http://127.0.0.1:4168/ py -3.12 -B -m unittest tests/test_package_source.py tests/test_verify_release.py tests/test_demo_recording.py -v",
+      "output": "test_allowed_roots_still_reject_private_names_before_reading_contents (tests.test_package_source.SourcePackageTests.test_allowed_roots_still_reject_private_names_before_reading_contents) ... ok\r\ntest_archive_contains_source_and_rejects_private_or_recursive_files (tests.test_package_source.SourcePackageTests.test_archive_contains_source_and_rejects_private_or_recursive_files) ... ok\r\ntest_archive_excludes_database_log_and_archive_families_but_keeps_evidence (tests.test_package_source.SourcePackageTests.test_archive_excludes_database_log_and_archive_families_but_keeps_evidence) ... ok\r\ntest_archive_rejects_case_insensitive_duplicate_names (tests.test_verify_release.ReleaseVerifierFixtureTests.test_archive_rejects_case_insensitive_duplicate_names) ... ok\r\ntest_archive_rejects_traversal_duplicates_symlinks_and_private_paths (tests.test_verify_release.ReleaseVerifierFixtureTests.test_archive_rejects_traversal_duplicates_symlinks_and_private_paths) ... ok\r\ntest_archive_rejects_unlisted_files_and_hash_mismatches (tests.test_verify_release.ReleaseVerifierFixtureTests.test_archive_rejects_unlisted_files_and_hash_mismatches) ... ok\r\ntest_archive_rejects_windows_drive_segments_inside_root (tests.test_verify_release.ReleaseVerifierFixtureTests.test_archive_rejects_windows_drive_segments_inside_root) ... ok\r\ntest_canonical_json_is_stable_for_key_order (tests.test_verify_release.ReleaseVerifierFixtureTests.test_canonical_json_is_stable_for_key_order) ... ok\r\ntest_extract_accepts_an_already_allocated_isolated_directory (tests.test_verify_release.ReleaseVerifierFixtureTests.test_extract_accepts_an_already_allocated_isolated_directory) ... ok\r\ntest_manifest_rejects_malformed_duplicate_and_missing_rows (tests.test_verify_release.ReleaseVerifierFixtureTests.test_manifest_rejects_malformed_duplicate_and_missing_rows) ... ok\r\ntest_valid_manifest_hashes_all_regular_files_and_allows_root_gitignore (tests.test_verify_release.ReleaseVerifierFixtureTests.test_valid_manifest_hashes_all_regular_files_and_allows_root_gitignore) ... ok\r\ntest_work_directory_must_be_inside_managed_scratch (tests.test_verify_release.ReleaseVerifierFixtureTests.test_work_directory_must_be_inside_managed_scratch) ... ok\r\ntest_caption_is_visible_and_stylesheet_survives_every_phase (tests.test_demo_recording.DemoRecorderBrowserTests.test_caption_is_visible_and_stylesheet_survives_every_phase) ... ok\r\ntest_live_b_export_matches_real_worker_trial_without_recording (tests.test_demo_recording.DemoRecorderBrowserTests.test_live_b_export_matches_real_worker_trial_without_recording) ... ok\r\ntest_export_accepts_exact_trial_identity_config_and_all_samples (tests.test_demo_recording.DemoRecorderExportTests.test_export_accepts_exact_trial_identity_config_and_all_samples) ... ok\r\ntest_export_rejects_changed_core_version (tests.test_demo_recording.DemoRecorderExportTests.test_export_rejects_changed_core_version) ... ok\r\ntest_export_rejects_empty_or_altered_sample_arrays (tests.test_demo_recording.DemoRecorderExportTests.test_export_rejects_empty_or_altered_sample_arrays) ... ok\r\ntest_export_rejects_wrong_or_missing_independent_diagnostic_version (tests.test_demo_recording.DemoRecorderExportTests.test_export_rejects_wrong_or_missing_independent_diagnostic_version) ... ok\r\ntest_export_rejects_wrong_run_id_or_config (tests.test_demo_recording.DemoRecorderExportTests.test_export_rejects_wrong_run_id_or_config) ... ok\r\ntest_build_provenance_contains_hashes_of_served_manifest_and_assets (tests.test_demo_recording.DemoRecorderValidationTests.test_build_provenance_contains_hashes_of_served_manifest_and_assets) ... ok\r\ntest_build_provenance_rejects_declared_size_mismatch (tests.test_demo_recording.DemoRecorderValidationTests.test_build_provenance_rejects_declared_size_mismatch) ... ok\r\ntest_caption_lookup_is_explicit_and_short (tests.test_demo_recording.DemoRecorderValidationTests.test_caption_lookup_is_explicit_and_short) ... ok\r\ntest_cli_supports_smoke_output_directory_and_label (tests.test_demo_recording.DemoRecorderValidationTests.test_cli_supports_smoke_output_directory_and_label) ... ok\r\ntest_validate_clean_facts_fails_closed_for_runtime_errors (tests.test_demo_recording.DemoRecorderValidationTests.test_validate_clean_facts_fails_closed_for_runtime_errors) ... ok\r\ntest_validate_trial_pair_accepts_only_the_real_gear_change (tests.test_demo_recording.DemoRecorderValidationTests.test_validate_trial_pair_accepts_only_the_real_gear_change) ... ok\r\ntest_validate_trial_pair_rejects_physics_changes (tests.test_demo_recording.DemoRecorderValidationTests.test_validate_trial_pair_rejects_physics_changes) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 26 tests in 10.970s\r\n\r\nOK\r\n{\"articulated\": \"1.0.3\", \"build_hash\": \"6a8c3823aa344d6a5947b2c024994b9f3ab1e284e92b67586d77e10d3d6b588c\", \"core\": \"fallline-rom-1.0.1\", \"errors\": {\"blocked_external_requests\": [], \"browser_errors\": [], \"console_errors\": [], \"page_errors\": []}, \"live_demo_export_test\": \"pass\", \"sample_count\": 701, \"trial_id\": \"fallline-008994598ffc4eb6\", \"url\": \"http://127.0.0.1:4168/\", \"video_recorded\": false, \"worker_count\": 1}",
+      "exit_code": 0,
+      "error": null
+    },
+    {
+      "name": "native-trace",
+      "command": "py -3.12 tests/trace_dom_checks.py",
+      "output": "{'touchAction': 'pan-y', 'staticPersistence': True, 'sortedKeyboardSeek': True, 'clickSeek': True, 'finalSeekCount': 11, 'pointerCases': [{'width': 640, 'height': 206, 'expected': 0, 'actual': 0}, {'width': 640, 'height': 206, 'expected': 0.4, 'actual': 0.4}, {'width': 640, 'height': 206, 'expected': 0.8, 'actual': 0.8}, {'width': 240, 'height': 500, 'expected': 0, 'actual': 0}, {'width': 240, 'height': 500, 'expected': 0.4, 'actual': 0.4}, {'width': 240, 'height': 500, 'expected': 0.8, 'actual': 0.8}, {'width': 475, 'height': 173, 'expected': 0, 'actual': 0}, {'width': 475, 'height': 173, 'expected': 0.4, 'actual': 0.4}, {'width': 475, 'height': 173, 'expected': 0.8, 'actual': 0.8}]}\r\n{'activeOffset': 143.208, 'initialOffset': 277.253, 'immediateFinish': True, 'staticPersistence': True, 'runAndTimeUnchanged': True}",
+      "exit_code": 0,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "status": "pass",
+  "modelVersion": "fallline-rom-1.0.1",
+  "checks": [
+    "exported exact flow agrees with independently stepped RK4",
+    "both signed latency fixtures stop at the first pre-switch friction crossing",
+    "the underestimated-envelope counterexample directly certifies its feasible grid point",
+    "the short replay cannot certify future touchdown",
+    "nominal challenge is retained without a reduced-order certificate",
+    "gear repair returns an actual evaluator-certified run at the unchanged impulse",
+    "gear repair changes only its declared configuration field",
+    "gear repair remains within the synthetic motor envelope on a 20001-point swing check",
+    "latency repair returns an actual evaluator-certified run at the unchanged impulse",
+    "latency repair changes only its declared configuration field",
+    "latency repair remains within the synthetic motor envelope on a 20001-point swing check",
+    "baseline independent articulated audit does not mutate the canonical run",
+    "baseline uses the corrected articulated-screen version",
+    "gear independent articulated audit does not mutate the canonical run",
+    "gear uses the corrected articulated-screen version",
+    "latency independent articulated audit does not mutate the canonical run",
+    "latency uses the corrected articulated-screen version"
+  ],
+  "checkCount": 17,
+  "sourceSha256": {
+    "src/core/model.mjs": "ed23024d6174d8a54bf711ee1e65bb2eccdeb5696258601641b1ea3c65720d50",
+    "src/mechanics/two-link.mjs": "9616b2d5edff2726cc6dc977f4d265c5f8a81793f6c8103c8161b6788fcc1123"
+  },
+  "independentRk4": {
+    "dt": 0.0001,
+    "steps": 20000,
+    "error": {
+      "position": 5.3290705182007514e-14,
+      "velocity": 2.4158453015843406e-13
+    }
+  },
+  "guardTerminalTimes": [
+    0.06519741934984317,
+    0.06519741934984317
+  ],
+  "feasibleCounterexample": {
+    "id": "fallline-0c6fbda4d5040671",
+    "certificate": true,
+    "plan": {
+      "kind": "step",
+      "duration": 0.4,
+      "position": 0.005,
+      "touchdown": 0.47000000000000003,
+      "utilization": 0.005292427425589069,
+      "capacity": 0.1742680400813072
+    }
+  },
+  "shortHorizon": {
+    "certificate": false,
+    "terminalTime": 0.2,
+    "plannedTouchdown": 0.31
+  },
+  "runs": [
+    {
+      "name": "baseline",
+      "id": "fallline-286c33f1e2e74a4d",
+      "modelVersion": "fallline-rom-1.0.1",
+      "status": "model-invalid",
+      "certificate": false,
+      "terminalTime": 1.2568962006898017,
+      "config": {
+        "mass": 32,
+        "height": 0.72,
+        "legLength": 0.94,
+        "footHalf": 0.09,
+        "ankleTorque": 22,
+        "friction": 0.65,
+        "maxStep": 0.65,
+        "latency": 0.07,
+        "gearRatio": 12,
+        "efficiency": 0.85,
+        "motorStall": 2,
+        "motorNoLoad": 220,
+        "rotorInertia": 0.00012,
+        "swingInertia": 0.35,
+        "swingRadius": 0.65,
+        "swingGravity": 7.3575,
+        "swingDamping": 0.1,
+        "terminalMargin": 0.005,
+        "impulse": 23.2,
+        "policy": "search",
+        "dt": 0.005,
+        "horizon": 3.5
+      },
+      "plan": {
+        "kind": "step",
+        "duration": 0.36,
+        "position": 0.65,
+        "touchdown": 0.43,
+        "utilization": 0.9931480626247173,
+        "capacity": 21.97268479216518
+      },
+      "denseActuatorPeak": null,
+      "candidateCount": null,
+      "articulated": {
+        "version": "1.0.3",
+        "summary": {
+          "status": "screened",
+          "sampleCount": 101,
+          "evaluatedSampleCount": 253,
+          "availableCount": 253,
+          "unavailableCount": 0,
+          "singularCount": 0,
+          "unreachableCount": 0,
+          "actuatorFeasibleCount": 231,
+          "motorEnvelopeViolationCount": 22,
+          "maxUtilization": 1.3748341493719454,
+          "maxUtilizationStatus": "finite",
+          "maxUtilizationReason": null,
+          "unboundedUtilizationCount": 0,
+          "minTorqueMargin": -6.993956295452456,
+          "touchdownCount": 1,
+          "maxTouchdownSpeed": 0,
+          "stanceEvaluatedCount": 0,
+          "modelDisagreement": {
+            "available": true,
+            "articulatedPeakUtilization": 1.3748341493719454,
+            "reducedOrderPeakUtilization": 0.99302848173915,
+            "peakUtilizationDelta": 0.38180566763279533,
+            "classification": "reduced-order-passes-articulated-screen-exceeds-envelope",
+            "comparability": "utilization is comparable only when the reduced-order and articulated screens use matching synthetic motor-envelope parameters; trajectories and dynamics remain independent.",
+            "statement": "Independent prescribed-trajectory articulated screen; does not validate coupled rigid-body contact or alter the reduced-order run."
+          }
+        }
+      }
+    },
+    {
+      "name": "gear",
+      "id": "fallline-008994598ffc4eb6",
+      "modelVersion": "fallline-rom-1.0.1",
+      "status": "captured",
+      "certificate": true,
+      "terminalTime": 3.5,
+      "config": {
+        "mass": 32,
+        "height": 0.72,
+        "legLength": 0.94,
+        "footHalf": 0.09,
+        "ankleTorque": 22,
+        "friction": 0.65,
+        "maxStep": 0.65,
+        "latency": 0.07,
+        "gearRatio": 15,
+        "efficiency": 0.85,
+        "motorStall": 2,
+        "motorNoLoad": 220,
+        "rotorInertia": 0.00012,
+        "swingInertia": 0.35,
+        "swingRadius": 0.65,
+        "swingGravity": 7.3575,
+        "swingDamping": 0.1,
+        "terminalMargin": 0.005,
+        "impulse": 23.2,
+        "policy": "search",
+        "dt": 0.005,
+        "horizon": 3.5
+      },
+      "plan": {
+        "kind": "step",
+        "duration": 0.33,
+        "position": 0.6300000000000004,
+        "touchdown": 0.4,
+        "utilization": 0.9969939513260259,
+        "capacity": 23.2
+      },
+      "denseActuatorPeak": 0.9970132452254111,
+      "candidateCount": 6,
+      "articulated": {
+        "version": "1.0.3",
+        "summary": {
+          "status": "screened",
+          "sampleCount": 101,
+          "evaluatedSampleCount": 701,
+          "availableCount": 701,
+          "unavailableCount": 0,
+          "singularCount": 0,
+          "unreachableCount": 0,
+          "actuatorFeasibleCount": 678,
+          "motorEnvelopeViolationCount": 23,
+          "maxUtilization": 1.3752965746648171,
+          "maxUtilizationStatus": "finite",
+          "maxUtilizationReason": null,
+          "unboundedUtilizationCount": 0,
+          "minTorqueMargin": -8.169260785148722,
+          "touchdownCount": 1,
+          "maxTouchdownSpeed": 1.4210854715202004e-14,
+          "stanceEvaluatedCount": 0,
+          "modelDisagreement": {
+            "available": true,
+            "articulatedPeakUtilization": 1.3752965746648171,
+            "reducedOrderPeakUtilization": 0.9969855162078411,
+            "peakUtilizationDelta": 0.378311058456976,
+            "classification": "reduced-order-passes-articulated-screen-exceeds-envelope",
+            "comparability": "utilization is comparable only when the reduced-order and articulated screens use matching synthetic motor-envelope parameters; trajectories and dynamics remain independent.",
+            "statement": "Independent prescribed-trajectory articulated screen; does not validate coupled rigid-body contact or alter the reduced-order run."
+          }
+        }
+      }
+    },
+    {
+      "name": "latency",
+      "id": "fallline-d78adb07d0aa9782",
+      "modelVersion": "fallline-rom-1.0.1",
+      "status": "captured",
+      "certificate": true,
+      "terminalTime": 3.5,
+      "config": {
+        "mass": 32,
+        "height": 0.72,
+        "legLength": 0.94,
+        "footHalf": 0.09,
+        "ankleTorque": 22,
+        "friction": 0.65,
+        "maxStep": 0.65,
+        "latency": 0.055,
+        "gearRatio": 12,
+        "efficiency": 0.85,
+        "motorStall": 2,
+        "motorNoLoad": 220,
+        "rotorInertia": 0.00012,
+        "swingInertia": 0.35,
+        "swingRadius": 0.65,
+        "swingGravity": 7.3575,
+        "swingDamping": 0.1,
+        "terminalMargin": 0.005,
+        "impulse": 23.2,
+        "policy": "search",
+        "dt": 0.005,
+        "horizon": 3.5
+      },
+      "plan": {
+        "kind": "step",
+        "duration": 0.36,
+        "position": 0.65,
+        "touchdown": 0.415,
+        "utilization": 0.9931480626247173,
+        "capacity": 23.2
+      },
+      "denseActuatorPeak": 0.9931585040292473,
+      "candidateCount": 3,
+      "articulated": {
+        "version": "1.0.3",
+        "summary": {
+          "status": "screened",
+          "sampleCount": 101,
+          "evaluatedSampleCount": 701,
+          "availableCount": 701,
+          "unavailableCount": 0,
+          "singularCount": 0,
+          "unreachableCount": 0,
+          "actuatorFeasibleCount": 677,
+          "motorEnvelopeViolationCount": 24,
+          "maxUtilization": 1.3816862932527592,
+          "maxUtilizationStatus": "finite",
+          "maxUtilizationReason": null,
+          "unboundedUtilizationCount": 0,
+          "minTorqueMargin": -7.061649739521844,
+          "touchdownCount": 1,
+          "maxTouchdownSpeed": 0,
+          "stanceEvaluatedCount": 0,
+          "modelDisagreement": {
+            "available": true,
+            "articulatedPeakUtilization": 1.3816862932527592,
+            "reducedOrderPeakUtilization": 0.99302848173915,
+            "peakUtilizationDelta": 0.3886578115136091,
+            "classification": "reduced-order-passes-articulated-screen-exceeds-envelope",
+            "comparability": "utilization is comparable only when the reduced-order and articulated screens use matching synthetic motor-envelope parameters; trajectories and dynamics remain independent.",
+            "statement": "Independent prescribed-trajectory articulated screen; does not validate coupled rigid-body contact or alter the reduced-order run."
+          }
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Finite-grid reduced-order recovery only.",
+    "Dense actuator samples do not prove continuous-time or hardware feasibility.",
+    "Articulated screen prescribes motion with synthetic parameters; it is not coupled contact validation.",
+    "This script is a release probe, separate from reference fixtures and live browser acceptance."
+  ]
+}

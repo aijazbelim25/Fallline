@@ -1,0 +1,121 @@
+{
+  "project": "FALLLINE",
+  "artifact": "reduced-order exact-flow core",
+  "modelVersion": "fallline-rom-1.0.0",
+  "verification": {
+    "command": "node --test tests/core*.test.mjs",
+    "runtime": "Node.js v24.18.0",
+    "deterministicReplayChecked": true,
+    "tests": 16,
+    "passed": 16,
+    "failed": 0,
+    "skipped": 0,
+    "durationMs": 4234.682
+  },
+  "coreOutput": {
+    "baseline": {
+      "impulseNs": 23.2,
+      "status": "model-invalid",
+      "certificate": false,
+      "plan": {
+        "kind": "step",
+        "durationS": 0.36,
+        "positionM": 0.65,
+        "touchdownS": 0.43,
+        "capacityNs": 21.97268479216518,
+        "actuatorUtilization": 0.9931480626247173
+      },
+      "terminalCaptureMarginM": -0.050811042891822054,
+      "touchdownSupportEdgeMarginM": -0.04581104289182206,
+      "firstInvalidGuard": {
+        "constraint": "friction",
+        "timeS": 1.2568962006894124,
+        "minFrictionMarginAtStop": 7.771561172376096e-16,
+        "physicalFallSimulated": false
+      }
+    },
+    "envelope": {
+      "bestTestedCapacityNs": 21.97268479216518,
+      "durationRangeS": [0.12, 0.65],
+      "positionRangeM": [0.005, 0.65],
+      "timeStepS": 0.005,
+      "positionStepM": 0.005,
+      "actuatorSamples": 81,
+      "guardImpulseSamples": 65,
+      "timeCount": 107,
+      "positionCount": 130,
+      "evaluated": 13910
+    },
+    "verifiedSteppedCapture": {
+      "impulseNs": 18,
+      "status": "captured",
+      "plan": {
+        "durationS": 0.24,
+        "positionM": 0.31500000000000017,
+        "touchdownS": 0.31,
+        "capacityNs": 18.053828259990887,
+        "actuatorUtilization401Sample": 0.9978990201392132
+      },
+      "independentActuatorSamples": 2001,
+      "independentPeakUtilization": 0.9978990201392138,
+      "touchdownComPositionVelocityContinuous": true
+    }
+  },
+  "repairs": {
+    "gear": {
+      "found": true,
+      "field": "gearRatio",
+      "before": 12,
+      "after": 15,
+      "evaluated": 6,
+      "candidateOrderAndOutcome": [
+        { "candidate": 11, "outcome": "model-invalid" },
+        { "candidate": 13, "outcome": "model-invalid" },
+        { "candidate": 10, "outcome": "model-invalid" },
+        { "candidate": 14, "outcome": "model-invalid" },
+        { "candidate": 9, "outcome": "model-invalid" },
+        { "candidate": 15, "outcome": "captured" }
+      ],
+      "verifiedPlan": {
+        "durationS": 0.33,
+        "positionM": 0.6300000000000004,
+        "touchdownS": 0.4,
+        "actuatorUtilization": 0.9969939513260259
+      },
+      "scope": "nearest success found in the integer gear family 4..48; not a global mechanical optimum"
+    },
+    "latency": {
+      "found": true,
+      "field": "latency",
+      "beforeS": 0.07,
+      "afterS": 0.055,
+      "evaluated": 3,
+      "candidateOrderAndOutcome": [
+        { "candidateS": 0.065, "outcome": "model-invalid" },
+        { "candidateS": 0.06, "outcome": "model-invalid" },
+        { "candidateS": 0.055, "outcome": "captured" }
+      ],
+      "verifiedPlan": {
+        "durationS": 0.36,
+        "positionM": 0.65,
+        "touchdownS": 0.415,
+        "actuatorUtilization": 0.9931480626247173
+      },
+      "scope": "nearest success found in 5 ms latency increments; not a continuous optimum"
+    }
+  },
+  "tddSlices": [
+    { "slice": "config and exact flow", "red": "missing core module import; then caught/fixed an incorrect fixture input", "green": "2 tests pass" },
+    { "slice": "motor and quintic swing", "red": "missing motorAvailable export", "green": "actuator tests pass" },
+    { "slice": "bounded envelope", "red": "missing searchEnvelope export; later regression caught missing 0.65 s endpoint", "green": "planning tests pass" },
+    { "slice": "solve and replay", "red": "missing solve/sampleRun exports; first run exposed signed-zero assertion and baseline validity status", "green": "replay tests pass" },
+    { "slice": "finite-family repairs", "red": "missing findRepair export", "green": "gear and latency evaluator-verified repair tests pass" }
+  ],
+  "limitations": [
+    "Constant-height massless-leg LIPM; no articulated inverse dynamics, impacts, CoP lag, collision, thermal or structural behavior.",
+    "No physical fall is simulated. A friction/reach guard stops the declared reduced-order rollout at its root.",
+    "Search is finite-resolution. If a capture-bound candidate fails contact/reach checks, 65 impulse levels (64 intervals) are probed without a monotonic-feasibility assumption; this is not a continuous optimum certificate.",
+    "Actuator feasibility is sampled, not a continuous-time proof. solve uses 401 samples and the tested representative 18 N·s plan was independently checked at 2,001 samples.",
+    "A no-certificate result is restricted to the selected policy and enumerated one-step domain, never an all-controller impossibility claim."
+  ]
+}

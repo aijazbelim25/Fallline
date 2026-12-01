@@ -1,0 +1,211 @@
+{
+  "url": "http://127.0.0.1:4168/",
+  "artifact_label": "final",
+  "code_versions": {
+    "core": "fallline-rom-1.0.1",
+    "articulated": "1.0.3"
+  },
+  "build_provenance": {
+    "manifest_file": "build-manifest.json",
+    "manifest_sha256": "47f353898366b5ded5faa95390a2f2a53fbba67c7639abaa166a9ade3d5203bf",
+    "build_hash": "6a8c3823aa344d6a5947b2c024994b9f3ab1e284e92b67586d77e10d3d6b588c",
+    "inputs": [
+      "node_modules/animejs/dist/modules/adapters/registry.js",
+      "node_modules/animejs/dist/modules/animatable/animatable.js",
+      "node_modules/animejs/dist/modules/animation/additive.js",
+      "node_modules/animejs/dist/modules/animation/animation.js",
+      "node_modules/animejs/dist/modules/animation/composition.js",
+      "node_modules/animejs/dist/modules/core/clock.js",
+      "node_modules/animejs/dist/modules/core/colors.js",
+      "node_modules/animejs/dist/modules/core/consts.js",
+      "node_modules/animejs/dist/modules/core/globals.js",
+      "node_modules/animejs/dist/modules/core/helpers.js",
+      "node_modules/animejs/dist/modules/core/render.js",
+      "node_modules/animejs/dist/modules/core/styles.js",
+      "node_modules/animejs/dist/modules/core/targets.js",
+      "node_modules/animejs/dist/modules/core/transforms.js",
+      "node_modules/animejs/dist/modules/core/units.js",
+      "node_modules/animejs/dist/modules/core/values.js",
+      "node_modules/animejs/dist/modules/draggable/draggable.js",
+      "node_modules/animejs/dist/modules/easings/cubic-bezier/index.js",
+      "node_modules/animejs/dist/modules/easings/eases/parser.js",
+      "node_modules/animejs/dist/modules/easings/index.js",
+      "node_modules/animejs/dist/modules/easings/irregular/index.js",
+      "node_modules/animejs/dist/modules/easings/linear/index.js",
+      "node_modules/animejs/dist/modules/easings/none.js",
+      "node_modules/animejs/dist/modules/easings/spring/index.js",
+      "node_modules/animejs/dist/modules/easings/steps/index.js",
+      "node_modules/animejs/dist/modules/engine/engine.js",
+      "node_modules/animejs/dist/modules/events/scroll.js",
+      "node_modules/animejs/dist/modules/index.js",
+      "node_modules/animejs/dist/modules/layout/layout.js",
+      "node_modules/animejs/dist/modules/scope/scope.js",
+      "node_modules/animejs/dist/modules/svg/drawable.js",
+      "node_modules/animejs/dist/modules/svg/helpers.js",
+      "node_modules/animejs/dist/modules/svg/index.js",
+      "node_modules/animejs/dist/modules/svg/morphto.js",
+      "node_modules/animejs/dist/modules/svg/motionpath.js",
+      "node_modules/animejs/dist/modules/text/index.js",
+      "node_modules/animejs/dist/modules/text/scramble.js",
+      "node_modules/animejs/dist/modules/text/split.js",
+      "node_modules/animejs/dist/modules/timeline/position.js",
+      "node_modules/animejs/dist/modules/timeline/timeline.js",
+      "node_modules/animejs/dist/modules/timer/timer.js",
+      "node_modules/animejs/dist/modules/utils/chainable.js",
+      "node_modules/animejs/dist/modules/utils/index.js",
+      "node_modules/animejs/dist/modules/utils/number.js",
+      "node_modules/animejs/dist/modules/utils/random.js",
+      "node_modules/animejs/dist/modules/utils/stagger.js",
+      "node_modules/animejs/dist/modules/utils/target.js",
+      "node_modules/animejs/dist/modules/utils/time.js",
+      "node_modules/animejs/dist/modules/waapi/composition.js",
+      "node_modules/animejs/dist/modules/waapi/waapi.js",
+      "node_modules/three/build/three.core.js",
+      "node_modules/three/build/three.module.js",
+      "src/client.mjs",
+      "src/core/model.mjs",
+      "src/dispatch.mjs",
+      "src/mechanics/two-link.mjs",
+      "src/ui/app.mjs",
+      "src/ui/export.mjs",
+      "src/ui/presentation-motion.mjs",
+      "src/ui/recovery-trace.mjs",
+      "src/ui/state.mjs",
+      "src/ui/styles.css",
+      "src/worker.mjs"
+    ],
+    "outputs": [
+      {
+        "file": "assets/app.css",
+        "bytes": 34147,
+        "sha256": "966d30e67df927b3500ecd1be81a6f09188a35f960d4e9e8f78de983c795b4d9"
+      },
+      {
+        "file": "assets/app.css.map",
+        "bytes": 69010,
+        "sha256": "2fd966e826b5087bd1ca6e62dcc7a7daa8d4ff4cf0a0d091d49a843057f53053"
+      },
+      {
+        "file": "assets/app.js",
+        "bytes": 642942,
+        "sha256": "025574c704b80a127005903018c0471e788b65c0b1e25a365a2d78fc016453f2"
+      },
+      {
+        "file": "assets/app.js.LEGAL.txt",
+        "bytes": 1797,
+        "sha256": "8a9c737d628f3047c0946491f085a595649180b3b702947ced254b3754500e36"
+      },
+      {
+        "file": "assets/app.js.map",
+        "bytes": 3345917,
+        "sha256": "2c4291c448e5725e477cd53692fd844b07f10d038f5f8c845ce2cd4445ef4455"
+      },
+      {
+        "file": "assets/worker.js",
+        "bytes": 35058,
+        "sha256": "65f2184dcc3351e0911d7310e5c1520f2d798b5cc39a871164551ee5f510bf0f"
+      },
+      {
+        "file": "assets/worker.js.map",
+        "bytes": 116013,
+        "sha256": "b6d2a6a2f8b410a148ed1aea7edee0bc7865e459ad9972fb38971cf7bea10c34"
+      }
+    ]
+  },
+  "run_ids": {
+    "baseline": "fallline-286c33f1e2e74a4d",
+    "trial_b": "fallline-008994598ffc4eb6"
+  },
+  "model_versions": {
+    "baseline": "fallline-rom-1.0.1",
+    "trial_b": "fallline-rom-1.0.1",
+    "export_articulated": "1.0.3"
+  },
+  "page_errors": [],
+  "console_errors": [],
+  "blocked_external_requests": [],
+  "browser_errors": [],
+  "export": {
+    "file": "fallline-demo-b.json",
+    "id_matches_trial": true,
+    "config_matches_trial": true,
+    "samples_match_trial": true,
+    "id": "fallline-008994598ffc4eb6",
+    "sample_count": 701
+  },
+  "recording": {
+    "file": "fallline-demo.webm",
+    "label": "final",
+    "finalized": true,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "narrow_viewport": {
+      "width": 390,
+      "height": 844,
+      "active_view": "B"
+    },
+    "bytes": 3202885,
+    "duration_source": "Playwright Chromium recording"
+  },
+  "captions": {
+    "mode": "in-browser-overlay",
+    "external_subtitles": false,
+    "steps": [
+      {
+        "phase": "launch",
+        "text": "Loading worker-generated challenge baseline"
+      },
+      {
+        "phase": "baseline-ready",
+        "text": "Play the observed challenge baseline"
+      },
+      {
+        "phase": "repair-running",
+        "text": "Request the finite gear repair"
+      },
+      {
+        "phase": "trial-ready",
+        "text": "Replay A and B at one shared time"
+      },
+      {
+        "phase": "comparison-replayed",
+        "text": "Export the selected B run"
+      },
+      {
+        "phase": "export-verified",
+        "text": "Check B at a narrow viewport"
+      }
+    ]
+  },
+  "status": "pass",
+  "phase": "export-verified",
+  "baseline": {
+    "case": "challenge",
+    "sample_count": 253,
+    "terminal_time": 1.2568962006898017
+  },
+  "trial": {
+    "found": true,
+    "kind": "gear",
+    "changed": [
+      {
+        "field": "gearRatio",
+        "before": 12,
+        "after": 15
+      }
+    ],
+    "sample_count": 701,
+    "terminal_time": 3.5
+  },
+  "shared_replay": {
+    "time_seconds": 0.754,
+    "interval_end_seconds": 1.257,
+    "views_shown": [
+      "A",
+      "B"
+    ]
+  },
+  "finished_at_unix": 1796144708.474
+}

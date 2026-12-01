@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+artifacts/browser-temp/
+dist/
+reports/local-*
+.fallline-build-*/
+artifacts/*.zip
+artifacts/extracted/

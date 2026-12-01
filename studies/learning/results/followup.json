@@ -1,0 +1,1084 @@
+{
+  "status": "EXPLORATORY_FOLLOWUP_NOT_FRESH_CONFIRMATORY_TEST",
+  "no_refitting_on_test": true,
+  "strict_gate": {
+    "test": {
+      "accepted": 270,
+      "total": 384,
+      "acceptance_rate": 0.703125,
+      "accepted_boundary_mape_pct": 4.458180713291748,
+      "fallback": "run simulator; abstention is not a predicted failure"
+    },
+    "family_holdout": {
+      "accepted": 0,
+      "total": 256,
+      "acceptance_rate": 0.0,
+      "accepted_boundary_mape_pct": null,
+      "fallback": "run simulator; abstention is not a predicted failure"
+    },
+    "design_ood": {
+      "accepted": 0,
+      "total": 384,
+      "acceptance_rate": 0.0,
+      "accepted_boundary_mape_pct": null,
+      "fallback": "run simulator; abstention is not a predicted failure"
+    }
+  },
+  "counterfactual": {
+    "cases": 24,
+    "candidates_per_case": 36,
+    "verification_budget_per_case": 8,
+    "oracle_simulator_trajectories": 864,
+    "oracle_batch_seconds": 0.09472720000030677,
+    "oracle_feasible_cases": 14,
+    "synthetic_cost": "(torque_multiplier-1)+0.6*(1-lag_multiplier)+0.3*(slew_multiplier-1)",
+    "note": "All returned successes verified by simulation. Ranking alone is not a recovery claim. Candidate OOD not filtered: search proposals are always verified. No production optimizer/API.",
+    "choices": [
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.5
+      ],
+      [
+        1.0,
+        1.0,
+        2.0
+      ],
+      [
+        1.0,
+        0.75,
+        1.0
+      ],
+      [
+        1.0,
+        0.75,
+        1.5
+      ],
+      [
+        1.0,
+        0.75,
+        2.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.5
+      ],
+      [
+        1.0,
+        0.5,
+        2.0
+      ],
+      [
+        1.25,
+        1.0,
+        1.0
+      ],
+      [
+        1.25,
+        1.0,
+        1.5
+      ],
+      [
+        1.25,
+        1.0,
+        2.0
+      ],
+      [
+        1.25,
+        0.75,
+        1.0
+      ],
+      [
+        1.25,
+        0.75,
+        1.5
+      ],
+      [
+        1.25,
+        0.75,
+        2.0
+      ],
+      [
+        1.25,
+        0.5,
+        1.0
+      ],
+      [
+        1.25,
+        0.5,
+        1.5
+      ],
+      [
+        1.25,
+        0.5,
+        2.0
+      ],
+      [
+        1.5,
+        1.0,
+        1.0
+      ],
+      [
+        1.5,
+        1.0,
+        1.5
+      ],
+      [
+        1.5,
+        1.0,
+        2.0
+      ],
+      [
+        1.5,
+        0.75,
+        1.0
+      ],
+      [
+        1.5,
+        0.75,
+        1.5
+      ],
+      [
+        1.5,
+        0.75,
+        2.0
+      ],
+      [
+        1.5,
+        0.5,
+        1.0
+      ],
+      [
+        1.5,
+        0.5,
+        1.5
+      ],
+      [
+        1.5,
+        0.5,
+        2.0
+      ],
+      [
+        2.0,
+        1.0,
+        1.0
+      ],
+      [
+        2.0,
+        1.0,
+        1.5
+      ],
+      [
+        2.0,
+        1.0,
+        2.0
+      ],
+      [
+        2.0,
+        0.75,
+        1.0
+      ],
+      [
+        2.0,
+        0.75,
+        1.5
+      ],
+      [
+        2.0,
+        0.75,
+        2.0
+      ],
+      [
+        2.0,
+        0.5,
+        1.0
+      ],
+      [
+        2.0,
+        0.5,
+        1.5
+      ],
+      [
+        2.0,
+        0.5,
+        2.0
+      ]
+    ],
+    "aggregate": {
+      "cost_order": {
+        "verified_successes": 13,
+        "simulation_calls_total": 136,
+        "mean_calls_per_case": 5.666666666666667,
+        "minimum_grid_cost_found": 13,
+        "mean_regret_when_successful": 0.0
+      },
+      "analytic_scalar_guided": {
+        "verified_successes": 13,
+        "simulation_calls_total": 112,
+        "mean_calls_per_case": 4.666666666666667,
+        "minimum_grid_cost_found": 11,
+        "mean_regret_when_successful": 0.038461538461538464
+      },
+      "learned_guided": {
+        "verified_successes": 13,
+        "simulation_calls_total": 101,
+        "mean_calls_per_case": 4.208333333333333,
+        "minimum_grid_cost_found": 7,
+        "mean_regret_when_successful": 0.06923076923076923
+      }
+    },
+    "case_results": [
+      {
+        "test_index": 0,
+        "push_Ns": 11.085236817308202,
+        "base_boundary_Ns": 9.639336362876698,
+        "design_id": "design-104-0",
+        "scenario_id": "scenario-204-0",
+        "oracle_minimum_cost": 0.3,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 5,
+            "candidate_index": 2,
+            "cost": 0.3,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 5,
+            "candidate_index": 2,
+            "cost": 0.3,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 2,
+            "cost": 0.3,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          }
+        }
+      },
+      {
+        "test_index": 16,
+        "push_Ns": 6.370751135868066,
+        "base_boundary_Ns": 5.539783596407014,
+        "design_id": "design-104-1",
+        "scenario_id": "scenario-204-4",
+        "oracle_minimum_cost": null,
+        "oracle_feasible": false,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 32,
+        "push_Ns": 2.0249564492837377,
+        "base_boundary_Ns": 1.7608316950293372,
+        "design_id": "design-104-2",
+        "scenario_id": "scenario-204-8",
+        "oracle_minimum_cost": 0.25,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 4,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          }
+        }
+      },
+      {
+        "test_index": 48,
+        "push_Ns": 3.863243507279937,
+        "base_boundary_Ns": 3.3593421802434236,
+        "design_id": "design-104-4",
+        "scenario_id": "scenario-204-0",
+        "oracle_minimum_cost": 0.25,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 4,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 10,
+            "cost": 0.4,
+            "regret": 0.15000000000000002,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 64,
+        "push_Ns": 7.649011198296661,
+        "base_boundary_Ns": 6.651314085475358,
+        "design_id": "design-104-5",
+        "scenario_id": "scenario-204-4",
+        "oracle_minimum_cost": null,
+        "oracle_feasible": false,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 80,
+        "push_Ns": 11.841097974705484,
+        "base_boundary_Ns": 10.296606934526508,
+        "design_id": "design-104-6",
+        "scenario_id": "scenario-204-8",
+        "oracle_minimum_cost": 0.25,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 4,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          }
+        }
+      },
+      {
+        "test_index": 96,
+        "push_Ns": 3.7078250472637,
+        "base_boundary_Ns": 3.224195693272783,
+        "design_id": "design-104-8",
+        "scenario_id": "scenario-204-0",
+        "oracle_minimum_cost": 0.25,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 4,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 10,
+            "cost": 0.4,
+            "regret": 0.15000000000000002,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 112,
+        "push_Ns": 4.2699275983458875,
+        "base_boundary_Ns": 3.712980520300772,
+        "design_id": "design-104-9",
+        "scenario_id": "scenario-204-4",
+        "oracle_minimum_cost": null,
+        "oracle_feasible": false,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 128,
+        "push_Ns": 1.2183966509237005,
+        "base_boundary_Ns": 1.059475348629305,
+        "design_id": "design-104-10",
+        "scenario_id": "scenario-204-8",
+        "oracle_minimum_cost": 0.15,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 2,
+            "candidate_index": 1,
+            "cost": 0.15,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 2,
+            "candidate_index": 1,
+            "cost": 0.15,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 2,
+            "cost": 0.3,
+            "regret": 0.15,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 144,
+        "push_Ns": 6.68604405833615,
+        "base_boundary_Ns": 5.813951355074914,
+        "design_id": "design-104-12",
+        "scenario_id": "scenario-204-0",
+        "oracle_minimum_cost": 0.25,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 4,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          }
+        }
+      },
+      {
+        "test_index": 160,
+        "push_Ns": 3.7502952196937263,
+        "base_boundary_Ns": 3.2611262779945447,
+        "design_id": "design-104-13",
+        "scenario_id": "scenario-204-4",
+        "oracle_minimum_cost": 0.15,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 2,
+            "candidate_index": 1,
+            "cost": 0.15,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 2,
+            "candidate_index": 10,
+            "cost": 0.4,
+            "regret": 0.25,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 1,
+            "cost": 0.15,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          }
+        }
+      },
+      {
+        "test_index": 176,
+        "push_Ns": 2.0965688810868546,
+        "base_boundary_Ns": 1.8231033748581345,
+        "design_id": "design-104-14",
+        "scenario_id": "scenario-204-8",
+        "oracle_minimum_cost": 0.25,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 4,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 10,
+            "cost": 0.4,
+            "regret": 0.15000000000000002,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 192,
+        "push_Ns": 1.6583557775680666,
+        "base_boundary_Ns": 1.4420485022331015,
+        "design_id": "design-104-16",
+        "scenario_id": "scenario-204-0",
+        "oracle_minimum_cost": 0.25,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 4,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 10,
+            "cost": 0.4,
+            "regret": 0.15000000000000002,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 208,
+        "push_Ns": 1.765392286557248,
+        "base_boundary_Ns": 1.5351237274410854,
+        "design_id": "design-104-17",
+        "scenario_id": "scenario-204-4",
+        "oracle_minimum_cost": 0.15,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 2,
+            "candidate_index": 1,
+            "cost": 0.15,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 2,
+            "candidate_index": 1,
+            "cost": 0.15,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 1,
+            "cost": 0.15,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          }
+        }
+      },
+      {
+        "test_index": 224,
+        "push_Ns": 13.315367114452233,
+        "base_boundary_Ns": 11.578580099523682,
+        "design_id": "design-104-18",
+        "scenario_id": "scenario-204-8",
+        "oracle_minimum_cost": null,
+        "oracle_feasible": false,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 240,
+        "push_Ns": 3.621703725508804,
+        "base_boundary_Ns": 3.14930758739896,
+        "design_id": "design-104-20",
+        "scenario_id": "scenario-204-0",
+        "oracle_minimum_cost": 0.3,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 5,
+            "candidate_index": 2,
+            "cost": 0.3,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 5,
+            "candidate_index": 2,
+            "cost": 0.3,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 5,
+            "cost": 0.44999999999999996,
+            "regret": 0.14999999999999997,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 256,
+        "push_Ns": 1.8684681228328883,
+        "base_boundary_Ns": 1.624754889419903,
+        "design_id": "design-104-21",
+        "scenario_id": "scenario-204-4",
+        "oracle_minimum_cost": null,
+        "oracle_feasible": false,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 272,
+        "push_Ns": 7.5432655462548786,
+        "base_boundary_Ns": 6.55936134456946,
+        "design_id": "design-104-22",
+        "scenario_id": "scenario-204-8",
+        "oracle_minimum_cost": null,
+        "oracle_feasible": false,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 288,
+        "push_Ns": 9.051983834316315,
+        "base_boundary_Ns": 7.87129029070984,
+        "design_id": "design-104-24",
+        "scenario_id": "scenario-204-0",
+        "oracle_minimum_cost": null,
+        "oracle_feasible": false,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 304,
+        "push_Ns": 4.067405040000281,
+        "base_boundary_Ns": 3.5368739478263316,
+        "design_id": "design-104-25",
+        "scenario_id": "scenario-204-4",
+        "oracle_minimum_cost": null,
+        "oracle_feasible": false,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 320,
+        "push_Ns": 3.557050767863284,
+        "base_boundary_Ns": 3.093087624228943,
+        "design_id": "design-104-26",
+        "scenario_id": "scenario-204-8",
+        "oracle_minimum_cost": null,
+        "oracle_feasible": false,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 336,
+        "push_Ns": 6.430524127155636,
+        "base_boundary_Ns": 5.591760110570119,
+        "design_id": "design-104-28",
+        "scenario_id": "scenario-204-0",
+        "oracle_minimum_cost": 0.7000000000000001,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      },
+      {
+        "test_index": 352,
+        "push_Ns": 5.071367097895455,
+        "base_boundary_Ns": 4.40988443295257,
+        "design_id": "design-104-29",
+        "scenario_id": "scenario-204-4",
+        "oracle_minimum_cost": 0.25,
+        "oracle_feasible": true,
+        "methods": {
+          "cost_order": {
+            "verified_success": true,
+            "simulation_calls": 4,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          },
+          "analytic_scalar_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 18,
+            "cost": 0.5,
+            "regret": 0.25,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": true,
+            "simulation_calls": 1,
+            "candidate_index": 9,
+            "cost": 0.25,
+            "regret": 0.0,
+            "globally_minimum_in_grid": true
+          }
+        }
+      },
+      {
+        "test_index": 368,
+        "push_Ns": 7.379056766706725,
+        "base_boundary_Ns": 6.416571101484109,
+        "design_id": "design-104-30",
+        "scenario_id": "scenario-204-8",
+        "oracle_minimum_cost": null,
+        "oracle_feasible": false,
+        "methods": {
+          "cost_order": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "analytic_scalar_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          },
+          "learned_guided": {
+            "verified_success": false,
+            "simulation_calls": 8,
+            "candidate_index": null,
+            "cost": null,
+            "regret": null,
+            "globally_minimum_in_grid": false
+          }
+        }
+      }
+    ]
+  }
+}

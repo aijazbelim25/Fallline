@@ -1,0 +1,2695 @@
+{
+  "application_url": "http://127.0.0.1:4168",
+  "engines_requested": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ],
+  "status": "pass",
+  "duration_seconds": 105.482,
+  "viewport_matrix": [
+    {
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "width": 1366,
+      "height": 768
+    },
+    {
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 568
+    }
+  ],
+  "engines": [
+    {
+      "engine": "chromium",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "application responds locally",
+          "status": "pass",
+          "detail": "status=200"
+        },
+        {
+          "name": "initial baseline: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial replay is paused",
+          "status": "pass",
+          "detail": "False"
+        },
+        {
+          "name": "clean initial run does not show stale-draft banner",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "validity-guard outcome is named as a timed guard stop, not an invalid model",
+          "status": "pass",
+          "detail": "Validity guard stop · 1.257 s"
+        },
+        {
+          "name": "paused startup: paused state does not schedule a presentation loop",
+          "status": "pass",
+          "detail": "{\"after\": 66, \"before\": 66, \"playing\": false}"
+        },
+        {
+          "name": "responsive 1440x900: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 1440, \"rootScrollWidth\": 1440, \"rootWidth\": 1440}"
+        },
+        {
+          "name": "responsive 1440x900: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1440x900: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1366x768: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 1366, \"rootScrollWidth\": 1366, \"rootWidth\": 1366}"
+        },
+        {
+          "name": "responsive 1366x768: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1366x768: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1024x768: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 1024, \"rootScrollWidth\": 1024, \"rootWidth\": 1024}"
+        },
+        {
+          "name": "responsive 1024x768: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1024x768: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 768x1024: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 768, \"rootScrollWidth\": 768, \"rootWidth\": 768}"
+        },
+        {
+          "name": "responsive 768x1024: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 768x1024: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 390x844: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 390, \"rootScrollWidth\": 390, \"rootWidth\": 390}"
+        },
+        {
+          "name": "responsive 390x844: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 390x844: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 320x568: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 320, \"rootScrollWidth\": 320, \"rootWidth\": 320}"
+        },
+        {
+          "name": "responsive 320x568: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 320x568: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "all requested responsive viewports captured",
+          "status": "pass",
+          "detail": "expected=6, actual=6"
+        },
+        {
+          "name": "case gentle: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "all four named cases computed distinct run IDs",
+          "status": "pass",
+          "detail": "[\"fallline-286c33f1e2e74a4d\", \"fallline-54d963655a55cc66\", \"fallline-ea38d247782ba51a\", \"fallline-99e8840e68443e0e\"]"
+        },
+        {
+          "name": "case configs reflect positive challenge, gentler impulse, negative and zero",
+          "status": "pass",
+          "detail": "{\"challenge\": 23.2, \"gentle\": 10.5, \"negative\": -23.2, \"quiet\": 0}"
+        },
+        {
+          "name": "challenge has finite positive replay end",
+          "status": "pass",
+          "detail": "1.2568962006898017"
+        },
+        {
+          "name": "native keyboard End seeks to replay end",
+          "status": "pass",
+          "detail": "1.256"
+        },
+        {
+          "name": "numeric timestamp entry seeks shared state",
+          "status": "pass",
+          "detail": "expected=0.46505159425522663, actual=0.465"
+        },
+        {
+          "name": "playback reaches end and stops",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "restart returns shared time to zero",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export parses",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export contains diagnostic run",
+          "status": "pass",
+          "detail": "no object has the exact current run id, config, and sample list"
+        },
+        {
+          "name": "JSON export configuration matches",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export sample count matches",
+          "status": "pass",
+          "detail": "diagnostic=253, export=253"
+        },
+        {
+          "name": "JSON export sample[0] matches diagnostics",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export sample[126] matches diagnostics",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export sample[252] matches diagnostics",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "CSV export parses actual sample rows",
+          "status": "pass",
+          "detail": "{\"headers\": [\"ankleMoment\", \"captureMargin\", \"certificate\", \"config\", \"cop\", \"copCommand\", \"eventConstraint\", \"eventDetail\", \"eventId\", \"eventLabel\", \"eventTime\", \"eventType\", \"frictionMargin\", \"fx\", \"fz\", \"modelVersion\", \"motorAvailable\", \"motorRequired\", \"motorSpeed\", \"motorUtilization\", \"phase\", \"reachMargin\", \"recordType\", \"runId\", \"stanceFoot\", \"status\", \"swingFoot\", \"swingHeight\", \"t\", \"v\", \"x\", \"xi\"], \"rows\": 253}"
+        },
+        {
+          "name": "CSV export row count matches diagnostics",
+          "status": "pass",
+          "detail": "diagnostic=253, export=253"
+        },
+        {
+          "name": "CSV event records match diagnostic event count",
+          "status": "pass",
+          "detail": "diagnostic=5, export=5"
+        },
+        {
+          "name": "OS reduced-motion preference is dynamically applied",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "application reduced-motion control is enabled",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion test leaves replay paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced motion completes an interrupted disclosure instead of freezing it closed",
+          "status": "pass",
+          "detail": "{\"height\": \"auto\", \"hidden\": false, \"opacity\": \"1\"}"
+        },
+        {
+          "name": "valid gear draft becomes visibly stale",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "valid stale draft enables real trial run",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear draft reruns with real generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "draft rerun changes only gear ratio and preserves impulse",
+          "status": "pass",
+          "detail": "[\"gearRatio\"]"
+        },
+        {
+          "name": "successful draft rerun clears stale state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "out-of-range numeric draft is invalid",
+          "status": "pass",
+          "detail": "{\"overflow\": true, \"valid\": false}"
+        },
+        {
+          "name": "invalid draft remains visibly stale",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "invalid input cannot produce a successful-looking trial",
+          "status": "pass",
+          "detail": "{\"afterTrial\": \"fallline-a766b45ce566c204\", \"beforeTrial\": \"fallline-a766b45ce566c204\", \"dirty\": true}"
+        },
+        {
+          "name": "reload restores a clean, real challenge baseline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: repair result exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: finite candidate search found a repair",
+          "status": "pass",
+          "detail": "{\"changed\": [{\"after\": 15, \"before\": 12, \"field\": \"gearRatio\"}], \"found\": true, \"kind\": \"gear\"}"
+        },
+        {
+          "name": "gear repair: repair returned worker run samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: only gearRatio changes",
+          "status": "pass",
+          "detail": "[\"gearRatio\"]"
+        },
+        {
+          "name": "gear repair: physical impulse is preserved",
+          "status": "pass",
+          "detail": "before=23.2, after=23.2"
+        },
+        {
+          "name": "gear repair: worker returned actual samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: repair changed metadata agrees",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "comparison provenance reports trial B certificate rather than overwriting it with baseline A",
+          "status": "pass",
+          "detail": "Yes · declared model only"
+        },
+        {
+          "name": "tablet comparison exposes its A/B view selector",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "desktop comparison exposes its active export selector",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "desktop trial export has the exact displayed B run ID",
+          "status": "pass",
+          "detail": "expected=fallline-008994598ffc4eb6, exported=fallline-008994598ffc4eb6"
+        },
+        {
+          "name": "comparison resumes beyond baseline end instead of restarting before trial end",
+          "status": "pass",
+          "detail": "requested=2.378448100344901, resumed=2.5946360000000004, sharedEnd=3.5"
+        },
+        {
+          "name": "comparison ended label uses the later shared end",
+          "status": "pass",
+          "detail": "Ended at shared time 3.5 s"
+        },
+        {
+          "name": "latency repair: repair result exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "latency repair: finite candidate search found a repair",
+          "status": "pass",
+          "detail": "{\"changed\": [{\"after\": 0.055, \"before\": 0.07, \"field\": \"latency\"}], \"found\": true, \"kind\": \"latency\"}"
+        },
+        {
+          "name": "latency repair: repair returned worker run samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "latency repair: only latency changes",
+          "status": "pass",
+          "detail": "[\"latency\"]"
+        },
+        {
+          "name": "latency repair: physical impulse is preserved",
+          "status": "pass",
+          "detail": "before=23.2, after=23.2"
+        },
+        {
+          "name": "latency repair: worker returned actual samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "latency repair: repair changed metadata agrees",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: diagnostics identify 2D/fallback render mode",
+          "status": "pass",
+          "detail": "2d"
+        },
+        {
+          "name": "?renderer=2d: generated fallback notice visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: canvas contains generated 2D drawing",
+          "status": "pass",
+          "detail": "{\"ok\": true, \"pixels\": 365332}"
+        },
+        {
+          "name": "?renderer=2d: real worker output: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: diagnostics identify 2D/fallback render mode",
+          "status": "pass",
+          "detail": "2d"
+        },
+        {
+          "name": "injected WebGL-unavailable: generated fallback notice visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: canvas contains generated 2D drawing",
+          "status": "pass",
+          "detail": "{\"ok\": true, \"pixels\": 365332}"
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: diagnostics identify 2D/fallback render mode",
+          "status": "pass",
+          "detail": "2d"
+        },
+        {
+          "name": "driver context loss: generated fallback notice visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: canvas contains generated 2D drawing",
+          "status": "pass",
+          "detail": "{\"ok\": true, \"pixels\": 365332}"
+        },
+        {
+          "name": "driver context loss: real worker output: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "context loss preserves the actual run identity",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "no external runtime network requests attempted",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "browser console and uncaught errors are clean",
+          "status": "pass",
+          "detail": "[]"
+        }
+      ],
+      "failures": [],
+      "errors": [],
+      "screenshots": [
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\chromium_1440x900.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\chromium_1366x768.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\chromium_1024x768.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\chromium_768x1024.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\chromium_390x844.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\chromium_320x568.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\chromium_renderer-2d.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\chromium_webgl-unavailable.png"
+      ],
+      "console": [
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "warning",
+          "text": "WebGL unavailable; using generated canvas scene. Error: WebGL2 is unavailable.\n    at Kv (http://127.0.0.1:4168/assets/app.js:4228:46352)\n    at http://127.0.0.1:4168/assets/app.js:4228:60238"
+        },
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "log",
+          "text": "THREE.WebGLRenderer: Context Lost."
+        }
+      ],
+      "network": [
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/?renderer=2d",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        }
+      ],
+      "duration_seconds": 45.898
+    },
+    {
+      "engine": "firefox",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "application responds locally",
+          "status": "pass",
+          "detail": "status=200"
+        },
+        {
+          "name": "initial baseline: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial replay is paused",
+          "status": "pass",
+          "detail": "False"
+        },
+        {
+          "name": "clean initial run does not show stale-draft banner",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "validity-guard outcome is named as a timed guard stop, not an invalid model",
+          "status": "pass",
+          "detail": "Validity guard stop · 1.257 s"
+        },
+        {
+          "name": "paused startup: paused state does not schedule a presentation loop",
+          "status": "pass",
+          "detail": "{\"after\": 115, \"before\": 115, \"playing\": false}"
+        },
+        {
+          "name": "responsive 1440x900: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 1440, \"rootScrollWidth\": 1440, \"rootWidth\": 1440}"
+        },
+        {
+          "name": "responsive 1440x900: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1440x900: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1366x768: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 1366, \"rootScrollWidth\": 1366, \"rootWidth\": 1366}"
+        },
+        {
+          "name": "responsive 1366x768: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1366x768: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1024x768: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 1024, \"rootScrollWidth\": 1024, \"rootWidth\": 1024}"
+        },
+        {
+          "name": "responsive 1024x768: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1024x768: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 768x1024: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 768, \"rootScrollWidth\": 768, \"rootWidth\": 768}"
+        },
+        {
+          "name": "responsive 768x1024: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 768x1024: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 390x844: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 390, \"rootScrollWidth\": 390, \"rootWidth\": 390}"
+        },
+        {
+          "name": "responsive 390x844: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 390x844: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 320x568: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 320, \"rootScrollWidth\": 320, \"rootWidth\": 320}"
+        },
+        {
+          "name": "responsive 320x568: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 320x568: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "all requested responsive viewports captured",
+          "status": "pass",
+          "detail": "expected=6, actual=6"
+        },
+        {
+          "name": "case gentle: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "all four named cases computed distinct run IDs",
+          "status": "pass",
+          "detail": "[\"fallline-286c33f1e2e74a4d\", \"fallline-54d963655a55cc66\", \"fallline-ea38d247782ba51a\", \"fallline-99e8840e68443e0e\"]"
+        },
+        {
+          "name": "case configs reflect positive challenge, gentler impulse, negative and zero",
+          "status": "pass",
+          "detail": "{\"challenge\": 23.2, \"gentle\": 10.5, \"negative\": -23.2, \"quiet\": 0}"
+        },
+        {
+          "name": "challenge has finite positive replay end",
+          "status": "pass",
+          "detail": "1.2568962006898017"
+        },
+        {
+          "name": "native keyboard End seeks to replay end",
+          "status": "pass",
+          "detail": "1.256"
+        },
+        {
+          "name": "numeric timestamp entry seeks shared state",
+          "status": "pass",
+          "detail": "expected=0.46505159425522663, actual=0.465"
+        },
+        {
+          "name": "playback reaches end and stops",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "restart returns shared time to zero",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export parses",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export contains diagnostic run",
+          "status": "pass",
+          "detail": "no object has the exact current run id, config, and sample list"
+        },
+        {
+          "name": "JSON export configuration matches",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export sample count matches",
+          "status": "pass",
+          "detail": "diagnostic=253, export=253"
+        },
+        {
+          "name": "JSON export sample[0] matches diagnostics",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export sample[126] matches diagnostics",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export sample[252] matches diagnostics",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "CSV export parses actual sample rows",
+          "status": "pass",
+          "detail": "{\"headers\": [\"ankleMoment\", \"captureMargin\", \"certificate\", \"config\", \"cop\", \"copCommand\", \"eventConstraint\", \"eventDetail\", \"eventId\", \"eventLabel\", \"eventTime\", \"eventType\", \"frictionMargin\", \"fx\", \"fz\", \"modelVersion\", \"motorAvailable\", \"motorRequired\", \"motorSpeed\", \"motorUtilization\", \"phase\", \"reachMargin\", \"recordType\", \"runId\", \"stanceFoot\", \"status\", \"swingFoot\", \"swingHeight\", \"t\", \"v\", \"x\", \"xi\"], \"rows\": 253}"
+        },
+        {
+          "name": "CSV export row count matches diagnostics",
+          "status": "pass",
+          "detail": "diagnostic=253, export=253"
+        },
+        {
+          "name": "CSV event records match diagnostic event count",
+          "status": "pass",
+          "detail": "diagnostic=5, export=5"
+        },
+        {
+          "name": "OS reduced-motion preference is dynamically applied",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "application reduced-motion control is enabled",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion test leaves replay paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced motion completes an interrupted disclosure instead of freezing it closed",
+          "status": "pass",
+          "detail": "{\"height\": \"auto\", \"hidden\": false, \"opacity\": \"1\"}"
+        },
+        {
+          "name": "valid gear draft becomes visibly stale",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "valid stale draft enables real trial run",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear draft reruns with real generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "draft rerun changes only gear ratio and preserves impulse",
+          "status": "pass",
+          "detail": "[\"gearRatio\"]"
+        },
+        {
+          "name": "successful draft rerun clears stale state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "out-of-range numeric draft is invalid",
+          "status": "pass",
+          "detail": "{\"overflow\": true, \"valid\": false}"
+        },
+        {
+          "name": "invalid draft remains visibly stale",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "invalid input cannot produce a successful-looking trial",
+          "status": "pass",
+          "detail": "{\"afterTrial\": \"fallline-a766b45ce566c204\", \"beforeTrial\": \"fallline-a766b45ce566c204\", \"dirty\": true}"
+        },
+        {
+          "name": "reload restores a clean, real challenge baseline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: repair result exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: finite candidate search found a repair",
+          "status": "pass",
+          "detail": "{\"changed\": [{\"after\": 15, \"before\": 12, \"field\": \"gearRatio\"}], \"found\": true, \"kind\": \"gear\"}"
+        },
+        {
+          "name": "gear repair: repair returned worker run samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: only gearRatio changes",
+          "status": "pass",
+          "detail": "[\"gearRatio\"]"
+        },
+        {
+          "name": "gear repair: physical impulse is preserved",
+          "status": "pass",
+          "detail": "before=23.2, after=23.2"
+        },
+        {
+          "name": "gear repair: worker returned actual samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: repair changed metadata agrees",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "comparison provenance reports trial B certificate rather than overwriting it with baseline A",
+          "status": "pass",
+          "detail": "Yes · declared model only"
+        },
+        {
+          "name": "tablet comparison exposes its A/B view selector",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "desktop comparison exposes its active export selector",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "desktop trial export has the exact displayed B run ID",
+          "status": "pass",
+          "detail": "expected=fallline-008994598ffc4eb6, exported=fallline-008994598ffc4eb6"
+        },
+        {
+          "name": "comparison resumes beyond baseline end instead of restarting before trial end",
+          "status": "pass",
+          "detail": "requested=2.378448100344901, resumed=2.5793799999999996, sharedEnd=3.5"
+        },
+        {
+          "name": "comparison ended label uses the later shared end",
+          "status": "pass",
+          "detail": "Ended at shared time 3.5 s"
+        },
+        {
+          "name": "latency repair: repair result exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "latency repair: finite candidate search found a repair",
+          "status": "pass",
+          "detail": "{\"changed\": [{\"after\": 0.055, \"before\": 0.07, \"field\": \"latency\"}], \"found\": true, \"kind\": \"latency\"}"
+        },
+        {
+          "name": "latency repair: repair returned worker run samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "latency repair: only latency changes",
+          "status": "pass",
+          "detail": "[\"latency\"]"
+        },
+        {
+          "name": "latency repair: physical impulse is preserved",
+          "status": "pass",
+          "detail": "before=23.2, after=23.2"
+        },
+        {
+          "name": "latency repair: worker returned actual samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "latency repair: repair changed metadata agrees",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: diagnostics identify 2D/fallback render mode",
+          "status": "pass",
+          "detail": "2d"
+        },
+        {
+          "name": "?renderer=2d: generated fallback notice visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: canvas contains generated 2D drawing",
+          "status": "pass",
+          "detail": "{\"ok\": true, \"pixels\": 365332}"
+        },
+        {
+          "name": "?renderer=2d: real worker output: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: diagnostics identify 2D/fallback render mode",
+          "status": "pass",
+          "detail": "2d"
+        },
+        {
+          "name": "injected WebGL-unavailable: generated fallback notice visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: canvas contains generated 2D drawing",
+          "status": "pass",
+          "detail": "{\"ok\": true, \"pixels\": 365332}"
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: diagnostics identify 2D/fallback render mode",
+          "status": "pass",
+          "detail": "2d"
+        },
+        {
+          "name": "driver context loss: generated fallback notice visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: canvas contains generated 2D drawing",
+          "status": "pass",
+          "detail": "{\"ok\": true, \"pixels\": 365332}"
+        },
+        {
+          "name": "driver context loss: real worker output: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "context loss preserves the actual run identity",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "no external runtime network requests attempted",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "browser console and uncaught errors are clean",
+          "status": "pass",
+          "detail": "[]"
+        }
+      ],
+      "failures": [],
+      "errors": [],
+      "screenshots": [
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\firefox_1440x900.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\firefox_1366x768.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\firefox_1024x768.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\firefox_768x1024.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\firefox_390x844.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\firefox_320x568.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\firefox_renderer-2d.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\firefox_webgl-unavailable.png"
+      ],
+      "console": [
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "warning",
+          "text": "[JavaScript Warning: \"WebGL warning: drawElementsInstanced: Depth texture comparison requests (e.g. `LINEAR`) Filtering, but behavior is implementation-defined, and so on some systems will sometimes behave as `NEAREST`. (warns once)\"]"
+        },
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "warning",
+          "text": "[JavaScript Warning: \"WebGL warning: drawElementsInstanced: Depth texture comparison requests (e.g. `LINEAR`) Filtering, but behavior is implementation-defined, and so on some systems will sometimes behave as `NEAREST`. (warns once)\"]"
+        },
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "warning",
+          "text": "[JavaScript Warning: \"WebGL warning: drawElementsInstanced: Depth texture comparison requests (e.g. `LINEAR`) Filtering, but behavior is implementation-defined, and so on some systems will sometimes behave as `NEAREST`. (warns once)\"]"
+        },
+        {
+          "type": "warning",
+          "text": "WebGL unavailable; using generated canvas scene. Error"
+        },
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "warning",
+          "text": "[JavaScript Warning: \"WebGL warning: drawElementsInstanced: Depth texture comparison requests (e.g. `LINEAR`) Filtering, but behavior is implementation-defined, and so on some systems will sometimes behave as `NEAREST`. (warns once)\"]"
+        },
+        {
+          "type": "warning",
+          "text": "[JavaScript Warning: \"WebGL context was lost.\" {file: \"debugger eval code line 370 > eval\" line: 4}]"
+        },
+        {
+          "type": "log",
+          "text": "THREE.WebGLRenderer: Context Lost."
+        }
+      ],
+      "network": [
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/?renderer=2d",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        }
+      ],
+      "duration_seconds": 30.887
+    },
+    {
+      "engine": "webkit",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "application responds locally",
+          "status": "pass",
+          "detail": "status=200"
+        },
+        {
+          "name": "initial baseline: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial baseline: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial replay is paused",
+          "status": "pass",
+          "detail": "False"
+        },
+        {
+          "name": "clean initial run does not show stale-draft banner",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "validity-guard outcome is named as a timed guard stop, not an invalid model",
+          "status": "pass",
+          "detail": "Validity guard stop · 1.257 s"
+        },
+        {
+          "name": "paused startup: paused state does not schedule a presentation loop",
+          "status": "pass",
+          "detail": "{\"after\": 45, \"before\": 45, \"playing\": false}"
+        },
+        {
+          "name": "responsive 1440x900: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 1440, \"rootScrollWidth\": 1440, \"rootWidth\": 1440}"
+        },
+        {
+          "name": "responsive 1440x900: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1440x900: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1366x768: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 1366, \"rootScrollWidth\": 1366, \"rootWidth\": 1366}"
+        },
+        {
+          "name": "responsive 1366x768: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1366x768: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1024x768: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 1024, \"rootScrollWidth\": 1024, \"rootWidth\": 1024}"
+        },
+        {
+          "name": "responsive 1024x768: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 1024x768: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 768x1024: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 768, \"rootScrollWidth\": 768, \"rootWidth\": 768}"
+        },
+        {
+          "name": "responsive 768x1024: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 768x1024: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 390x844: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 390, \"rootScrollWidth\": 390, \"rootWidth\": 390}"
+        },
+        {
+          "name": "responsive 390x844: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 390x844: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 320x568: no document horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyScrollWidth\": 320, \"rootScrollWidth\": 320, \"rootWidth\": 320}"
+        },
+        {
+          "name": "responsive 320x568: visible inputs have labels",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "responsive 320x568: primary targets at least 44x44",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "all requested responsive viewports captured",
+          "status": "pass",
+          "detail": "expected=6, actual=6"
+        },
+        {
+          "name": "case gentle: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case gentle: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case negative: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "case quiet: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "all four named cases computed distinct run IDs",
+          "status": "pass",
+          "detail": "[\"fallline-286c33f1e2e74a4d\", \"fallline-54d963655a55cc66\", \"fallline-ea38d247782ba51a\", \"fallline-99e8840e68443e0e\"]"
+        },
+        {
+          "name": "case configs reflect positive challenge, gentler impulse, negative and zero",
+          "status": "pass",
+          "detail": "{\"challenge\": 23.2, \"gentle\": 10.5, \"negative\": -23.2, \"quiet\": 0}"
+        },
+        {
+          "name": "challenge has finite positive replay end",
+          "status": "pass",
+          "detail": "1.2568962006898026"
+        },
+        {
+          "name": "native keyboard End seeks to replay end",
+          "status": "pass",
+          "detail": "1.256"
+        },
+        {
+          "name": "numeric timestamp entry seeks shared state",
+          "status": "pass",
+          "detail": "expected=0.46505159425522696, actual=0.465052"
+        },
+        {
+          "name": "playback reaches end and stops",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "restart returns shared time to zero",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export parses",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export contains diagnostic run",
+          "status": "pass",
+          "detail": "no object has the exact current run id, config, and sample list"
+        },
+        {
+          "name": "JSON export configuration matches",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export sample count matches",
+          "status": "pass",
+          "detail": "diagnostic=253, export=253"
+        },
+        {
+          "name": "JSON export sample[0] matches diagnostics",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export sample[126] matches diagnostics",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "JSON export sample[252] matches diagnostics",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "CSV export parses actual sample rows",
+          "status": "pass",
+          "detail": "{\"headers\": [\"ankleMoment\", \"captureMargin\", \"certificate\", \"config\", \"cop\", \"copCommand\", \"eventConstraint\", \"eventDetail\", \"eventId\", \"eventLabel\", \"eventTime\", \"eventType\", \"frictionMargin\", \"fx\", \"fz\", \"modelVersion\", \"motorAvailable\", \"motorRequired\", \"motorSpeed\", \"motorUtilization\", \"phase\", \"reachMargin\", \"recordType\", \"runId\", \"stanceFoot\", \"status\", \"swingFoot\", \"swingHeight\", \"t\", \"v\", \"x\", \"xi\"], \"rows\": 253}"
+        },
+        {
+          "name": "CSV export row count matches diagnostics",
+          "status": "pass",
+          "detail": "diagnostic=253, export=253"
+        },
+        {
+          "name": "CSV event records match diagnostic event count",
+          "status": "pass",
+          "detail": "diagnostic=5, export=5"
+        },
+        {
+          "name": "OS reduced-motion preference is dynamically applied",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "application reduced-motion control is enabled",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion test leaves replay paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced motion completes an interrupted disclosure instead of freezing it closed",
+          "status": "pass",
+          "detail": "{\"height\": \"auto\", \"hidden\": false, \"opacity\": \"1\"}"
+        },
+        {
+          "name": "valid gear draft becomes visibly stale",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "valid stale draft enables real trial run",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear draft reruns with real generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "draft rerun changes only gear ratio and preserves impulse",
+          "status": "pass",
+          "detail": "[\"gearRatio\"]"
+        },
+        {
+          "name": "successful draft rerun clears stale state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "out-of-range numeric draft is invalid",
+          "status": "pass",
+          "detail": "{\"overflow\": true, \"valid\": false}"
+        },
+        {
+          "name": "invalid draft remains visibly stale",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "invalid input cannot produce a successful-looking trial",
+          "status": "pass",
+          "detail": "{\"afterTrial\": \"fallline-a766b45ce566c204\", \"beforeTrial\": \"fallline-a766b45ce566c204\", \"dirty\": true}"
+        },
+        {
+          "name": "reload restores a clean, real challenge baseline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: repair result exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: finite candidate search found a repair",
+          "status": "pass",
+          "detail": "{\"changed\": [{\"after\": 15, \"before\": 12, \"field\": \"gearRatio\"}], \"found\": true, \"kind\": \"gear\"}"
+        },
+        {
+          "name": "gear repair: repair returned worker run samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: only gearRatio changes",
+          "status": "pass",
+          "detail": "[\"gearRatio\"]"
+        },
+        {
+          "name": "gear repair: physical impulse is preserved",
+          "status": "pass",
+          "detail": "before=23.2, after=23.2"
+        },
+        {
+          "name": "gear repair: worker returned actual samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "gear repair: repair changed metadata agrees",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "comparison provenance reports trial B certificate rather than overwriting it with baseline A",
+          "status": "pass",
+          "detail": "Yes · declared model only"
+        },
+        {
+          "name": "tablet comparison exposes its A/B view selector",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "desktop comparison exposes its active export selector",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "desktop trial export has the exact displayed B run ID",
+          "status": "pass",
+          "detail": "expected=fallline-008994598ffc4eb6, exported=fallline-008994598ffc4eb6"
+        },
+        {
+          "name": "comparison resumes beyond baseline end instead of restarting before trial end",
+          "status": "pass",
+          "detail": "requested=2.3784481003449014, resumed=2.578, sharedEnd=3.5"
+        },
+        {
+          "name": "comparison ended label uses the later shared end",
+          "status": "pass",
+          "detail": "Ended at shared time 3.5 s"
+        },
+        {
+          "name": "latency repair: repair result exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "latency repair: finite candidate search found a repair",
+          "status": "pass",
+          "detail": "{\"changed\": [{\"after\": 0.055, \"before\": 0.07, \"field\": \"latency\"}], \"found\": true, \"kind\": \"latency\"}"
+        },
+        {
+          "name": "latency repair: repair returned worker run samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "latency repair: only latency changes",
+          "status": "pass",
+          "detail": "[\"latency\"]"
+        },
+        {
+          "name": "latency repair: physical impulse is preserved",
+          "status": "pass",
+          "detail": "before=23.2, after=23.2"
+        },
+        {
+          "name": "latency repair: worker returned actual samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "latency repair: repair changed metadata agrees",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: diagnostics identify 2D/fallback render mode",
+          "status": "pass",
+          "detail": "2d"
+        },
+        {
+          "name": "?renderer=2d: generated fallback notice visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: canvas contains generated 2D drawing",
+          "status": "pass",
+          "detail": "{\"ok\": true, \"pixels\": 365332}"
+        },
+        {
+          "name": "?renderer=2d: real worker output: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "?renderer=2d: real worker output: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: diagnostics identify 2D/fallback render mode",
+          "status": "pass",
+          "detail": "2d"
+        },
+        {
+          "name": "injected WebGL-unavailable: generated fallback notice visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: canvas contains generated 2D drawing",
+          "status": "pass",
+          "detail": "{\"ok\": true, \"pixels\": 365332}"
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "injected WebGL-unavailable: real worker output: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: diagnostics identify 2D/fallback render mode",
+          "status": "pass",
+          "detail": "2d"
+        },
+        {
+          "name": "driver context loss: generated fallback notice visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: canvas contains generated 2D drawing",
+          "status": "pass",
+          "detail": "{\"ok\": true, \"pixels\": 365332}"
+        },
+        {
+          "name": "driver context loss: real worker output: diagnostic run exists",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: run id",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: full configuration",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: generated samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: sample timeline",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "driver context loss: real worker output: finite sample values",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "context loss preserves the actual run identity",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "no external runtime network requests attempted",
+          "status": "pass",
+          "detail": "[]"
+        },
+        {
+          "name": "browser console and uncaught errors are clean",
+          "status": "pass",
+          "detail": "[]"
+        }
+      ],
+      "failures": [],
+      "errors": [],
+      "screenshots": [
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\webkit_1440x900.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\webkit_1366x768.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\webkit_1024x768.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\webkit_768x1024.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\webkit_390x844.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\webkit_320x568.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\webkit_renderer-2d.png",
+        "C:\\Users\\aijaz\\projects\\Fallline\\reports\\integrated-browser\\webkit_webgl-unavailable.png"
+      ],
+      "console": [
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "warning",
+          "text": "WebGL unavailable; using generated canvas scene. Error: WebGL2 is unavailable."
+        },
+        {
+          "type": "warning",
+          "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+        },
+        {
+          "type": "log",
+          "text": "THREE.WebGLRenderer: Context Lost."
+        }
+      ],
+      "network": [
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/?renderer=2d",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.css",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/app.js",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/IBMPlexMono-Regular.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-SemiBold.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/fonts/Barlow-Medium.ttf",
+          "action": "allowed-local"
+        },
+        {
+          "url": "http://127.0.0.1:4168/assets/worker.js",
+          "action": "allowed-local"
+        }
+      ],
+      "duration_seconds": 28.054
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "project": "Fallline",
+  "audit": "campaign_metrics_and_separate_learning_study",
+  "date": "2026-12-01",
+  "scope": {
+    "default_benchmark": "read-only inspection; not rerun",
+    "source_modified": false,
+    "study_inputs_modified": false,
+    "parent_owned_outputs_modified": false,
+    "parent_outputs": [
+      "reports/benchmark.json",
+      "reports/campaign.csv"
+    ]
+  },
+  "default_campaign": {
+    "benchmark_json_bytes": 9639126,
+    "campaign_csv_bytes": 161456,
+    "execution_status": "complete",
+    "parent_wrapper_note": "Parent reported the benchmark command exceeded its 240-second wrapper, while the completed report was present. No command exit code is inferred.",
+    "manifest_cases": 210,
+    "expected_matched_rows": 630,
+    "retained_rows": 630,
+    "csv_data_rows": 630,
+    "unique_case_policy_pairs": 630,
+    "edge_rows_json": 6,
+    "edge_rows_csv": 0,
+    "matched_outcomes": {
+      "captured": 232,
+      "model-invalid": 398
+    },
+    "matched_solve_or_search_errors": 0,
+    "retained_failures": 398,
+    "retained_failures_equals_noncertificates": true,
+    "policy_metrics": [
+      {
+        "policy": "ankle",
+        "rows": 210,
+        "certificates": 30,
+        "uncertified_rows": 180,
+        "certificate_rate": 0.14285714285714285,
+        "finite_capacity_rows": 210,
+        "mean_capacity_ns": 6.2104384118728335,
+        "model_invalid_rows": 180
+      },
+      {
+        "policy": "fixed",
+        "rows": 210,
+        "certificates": 90,
+        "uncertified_rows": 120,
+        "certificate_rate": 0.42857142857142855,
+        "finite_capacity_rows": 210,
+        "mean_capacity_ns": 17.19410563513857,
+        "model_invalid_rows": 120
+      },
+      {
+        "policy": "search",
+        "rows": 210,
+        "certificates": 112,
+        "uncertified_rows": 98,
+        "certificate_rate": 0.5333333333333333,
+        "finite_capacity_rows": 210,
+        "mean_capacity_ns": 16.82655321267292,
+        "model_invalid_rows": 98
+      }
+    ],
+    "paired_capacity_comparisons": [
+      {
+        "policy": "fixed",
+        "finite_pairs": 210,
+        "mean_candidate_minus_ankle_ns": 10.983667223265734,
+        "positive_pairs": 180,
+        "zero_pairs": 30,
+        "negative_pairs": 0
+      },
+      {
+        "policy": "search",
+        "finite_pairs": 210,
+        "mean_candidate_minus_ankle_ns": 10.616114800800093,
+        "positive_pairs": 180,
+        "zero_pairs": 30,
+        "negative_pairs": 0
+      }
+    ],
+    "edge_probes": {
+      "scenarios": {
+        "separate-impossible": 3,
+        "separate-invalid-contact": 3
+      },
+      "outcomes": {
+        "model-invalid": 6
+      },
+      "caught_invalid_contact_exceptions": 3,
+      "pooled_with_matched_rows": false
+    },
+    "verified_repairs": {
+      "selected_case": {
+        "impulse_ns": 23.2,
+        "gear_ratio": 12,
+        "latency_s": 0.07
+      },
+      "gear": {
+        "finite_domain": [4, 48],
+        "resolution": 1,
+        "attempt_order": [11, 13, 10, 14, 9, 15],
+        "first_success": 15,
+        "certified": true,
+        "interpretation": "nearest success in finite ordered family, not a global optimum"
+      },
+      "latency": {
+        "finite_domain_s": [0, 0.07],
+        "resolution_s": 0.005,
+        "attempt_order_s": [0.065, 0.06, 0.055],
+        "first_success_s": 0.055,
+        "certified": true,
+        "interpretation": "nearest success in finite ordered family, not a global optimum"
+      }
+    },
+    "timing_separation": {
+      "timing_like_fields_in_default_report": [],
+      "focused_repeat_canonical_json_equal": true
+    },
+    "metric_caveats": [
+      "Model-invalid guard outcomes are not physical falls; retainedFailures and by-policy failures are non-certificate counts. Certificate rates use all retained rows, including model-invalid rows.",
+      "A scratch-injected matched solve exception was retained as model-invalid with null capacity and counted among uncertified rows; execution.status became partial. execution.commands.solve remains true when any solve succeeded, so status/errors are required for completion interpretation.",
+      "Docs call the paired metric a mean absolute capacity difference, but implementation computes signed candidate-minus-ankle mean. This campaign's 180 positive and 30 zero deltas per comparison make the numbers coincide with an absolute mean; a future negative gain would expose the label mismatch."
+    ]
+  },
+  "focused_campaign": {
+    "command": "node F:/hermes/cache/scratch/fallline-review-evidence/review-20261201-1/focus.mjs",
+    "manifest": {
+      "impulses": [-0.2, 0, 0.2],
+      "gear_ratios": [12],
+      "latencies_s": [0.07],
+      "max_step_m": 0.1
+    },
+    "status": "complete",
+    "cases": 3,
+    "matched_rows": 9,
+    "edge_rows": 6,
+    "repeat_report_equal": true,
+    "injected_exception_status": "partial",
+    "injected_row": {
+      "outcome": "model-invalid",
+      "certificate": false,
+      "capacity": null,
+      "retained": true
+    },
+    "outputs": [
+      "F:/hermes/cache/scratch/fallline-review-evidence/review-20261201-1/campaign-focus.json",
+      "F:/hermes/cache/scratch/fallline-review-evidence/review-20261201-1/campaign-focus.csv",
+      "F:/hermes/cache/scratch/fallline-review-evidence/review-20261201-1/campaign-injected.json",
+      "F:/hermes/cache/scratch/fallline-review-evidence/review-20261201-1/campaign-injected.csv"
+    ]
+  },
+  "learning_study": {
+    "model_scope": "separate ankle-only lag/slew plant; not the stepping core and not application authority",
+    "python": "3.12.10",
+    "numpy": "2.5.1",
+    "unit_tests": {
+      "passed": 6,
+      "failed": 0
+    },
+    "verification": {
+      "status": "PASS",
+      "dataset_rows": 2272,
+      "prediction_rows": 1024,
+      "split_pairs_checked": 15,
+      "dataset_csv_byte_identical_to_repository_and_rerun": true,
+      "predictions_csv_byte_identical_to_repository_and_rerun": true,
+      "numeric_sections_equal_to_repository_and_independent_rerun": true,
+      "timing_fields_excluded_from_numerical_identity": true,
+      "scratch_artifact_hashes": {
+        "dataset.csv": "3d08ee817a9e2f8d633e72b1e22f637767177caa3e9af0eae11402fecf83ca68",
+        "predictions.csv": "2dabedc957f20a925669662dee972f423c848f0d35d9f8e7fcbfd8e1fd06dd47"
+      }
+    },
+    "reproduced_metrics": {
+      "ordinary_test_rows": 384,
+      "ordinary_test_primary_mape_pct": 4.678930997520232,
+      "ordinary_test_scalar_mape_pct": 23.95184410073719,
+      "ordinary_test_improvement_percentage_points": 19.272913103216958,
+      "ordinary_test_relative_reduction_pct": 80.46525779876706,
+      "ordinary_test_paired_bootstrap_improvement_pp_95pct": [6.279402977023873, 38.630854361308835],
+      "family_holdout_rows": 256,
+      "family_holdout_primary_mape_pct": 264638680867557.25,
+      "family_holdout_scalar_mape_pct": 18.887727373817654,
+      "family_holdout_max_abs_standardized_feature": 53.19078321549122,
+      "design_ood_primary_mape_pct": 19.627358215579903,
+      "design_ood_scalar_mape_pct": 31.53603488954009,
+      "design_ood_paired_improvement_pp_95pct": [-6.104481607978194, 32.02195141480993],
+      "exploratory_gate_test_accepted": 270,
+      "exploratory_gate_test_total": 384,
+      "exploratory_gate_test_accepted_mape_pct": 4.458180713291748,
+      "exploratory_gate_family_holdout_accepted": 0,
+      "exploratory_gate_design_ood_accepted": 0,
+      "training_boundary_trajectory_calls": 9216
+    },
+    "counterfactual_search": {
+      "cases": 24,
+      "candidate_grid_per_case": 36,
+      "oracle_feasible_cases": 14,
+      "oracle_simulator_trajectories": 864,
+      "cost_order": {
+        "verified_successes": 13,
+        "simulator_calls": 136,
+        "minimum_grid_cost_solutions": 13,
+        "mean_regret": 0
+      },
+      "learned_guided": {
+        "verified_successes": 13,
+        "simulator_calls": 101,
+        "minimum_grid_cost_solutions": 7,
+        "mean_regret": 0.06923076923076923
+      },
+      "learned_call_reduction_pct": 25.735294117647058,
+      "scratch_oracle_batch_seconds": 0.09280670000043756,
+      "interpretation": "fewer verification calls, equal successes, worse minimum-cost recovery; training cost is not amortized for this cheap plant"
+    }
+  },
+  "portfolio_safe_metrics": [
+    "FALLLINE: 210 synthetic matched cases and 630 policy rows; certificate yields 14.29%, 42.86%, and 53.33%. These are reduced-order model certificate yields, not physical-robot success rates.",
+    "FALLLINE: paired plan-capacity deltas vs ankle were +10.98 N·s for fixed and +10.62 N·s for search over 210 finite pairs; capacity is a model/grid value, not a measured threshold.",
+    "Separate ankle-only learning study: 2,272 labels, six tests, and 15 leakage-pair checks; 4.68% ordinary same-family held-out MAPE vs 23.95% scalar baseline, alongside catastrophic unseen-family MAPE of 2.646e14% vs 18.89%.",
+    "Exploratory search: learned ranking used 101 vs 136 verification calls but found 7 vs 13 minimum-grid-cost solutions, with 13 verified successes each."
+  ],
+  "commands_and_results": {
+    "project_tests": {
+      "command": "npm test",
+      "passed": 68,
+      "failed": 0,
+      "duration_ms": 4274.4107
+    },
+    "learning_commands_in_scratch_copy": [
+      "py -3.12 -m unittest -v test_spike",
+      "py -3.12 run_experiment.py --out results",
+      "py -3.12 followup.py",
+      "py -3.12 run_experiment.py --out rerun",
+      "py -3.12 verify.py"
+    ]
+  },
+  "files_created": [
+    "reports/review-evidence-metrics-audit.md",
+    "reports/review-evidence-metrics-audit.json"
+  ],
+  "scratch_directory": "F:/hermes/cache/scratch/fallline-review-evidence/review-20261201-1"
+}

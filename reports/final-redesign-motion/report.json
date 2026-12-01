@@ -1,0 +1,945 @@
+{
+  "status": "pass",
+  "engines": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ],
+  "executedEngineScenarios": 3,
+  "totalAssertions": 174,
+  "passedAssertions": 174,
+  "failedAssertions": 0,
+  "pendingAssertions": 0,
+  "records": [
+    {
+      "engine": "chromium",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "layout 320x568: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 320, \"documentWidth\": 320, \"innerWidth\": 320, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 116.25}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 320x568: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 320x568: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "layout 390x844: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 390, \"documentWidth\": 390, \"innerWidth\": 390, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 144}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 390x844: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 390x844: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "layout 768x1024: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 768, \"documentWidth\": 768, \"innerWidth\": 768, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 57.375}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 768x1024: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 768x1024: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "layout 1440x900: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 1440, \"documentWidth\": 1440, \"innerWidth\": 1440, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 57.375}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 1440x900: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 1440x900: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "initial real run is paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial real run has samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay does not keep rendering",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls while paused: 0"
+        },
+        {
+          "name": "camera presentation motion keeps run identity and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera control remains available during presentation motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera motion schedules bounded presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks in probe window: 21"
+        },
+        {
+          "name": "rapid camera choices leave the final side view selected",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera choices do not alter replay state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced motion completes active presentation transitions",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during camera animation preserves run state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during animation cancels presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks after reduction: 3"
+        },
+        {
+          "name": "mechanism presentation motion keeps run ID, time, and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "mechanism controls remain visible after interrupted motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Play starts replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Pause stops replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay stops its frame loop after finite button feedback",
+          "status": "pass",
+          "detail": "calls: 0"
+        },
+        {
+          "name": "event seek pauses replay and synchronizes the transport name",
+          "status": "pass",
+          "detail": "{\"started\": true, \"enabled\": true, \"playing\": false, \"text\": \"Play\", \"aria\": \"Play playback\"}"
+        },
+        {
+          "name": "previous-sample step pauses replay and synchronizes the transport name",
+          "status": "pass",
+          "detail": "{\"started\": true, \"enabled\": true, \"playing\": false, \"text\": \"Play\", \"aria\": \"Play playback\"}"
+        },
+        {
+          "name": "next-sample step pauses replay and synchronizes the transport name",
+          "status": "pass",
+          "detail": "{\"started\": true, \"enabled\": true, \"playing\": false, \"text\": \"Play\", \"aria\": \"Play playback\"}"
+        },
+        {
+          "name": "transport interruptions preserve the recorded run",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "hidden replay stops rendering frames",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls while hidden: 2"
+        },
+        {
+          "name": "visibility probe cleanup leaves replay paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes settle on the final real case",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes leave controls visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no console errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "native recorded recovery chart is integrated",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart keyboard seeks an actual final recorded sample",
+          "status": "pass",
+          "detail": "actual=1.2568962006898017, expected=1.2568962006898017"
+        },
+        {
+          "name": "chart Home seeks the first actual sample",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart hover is preview only",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart seeking preserves the recorded run",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart cursor and hover reuse static SVG nodes",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart 320px: rendered labels are readable at 10.5px or larger",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 11.100000000000001, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 320px: one baseline legend",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 11.100000000000001, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 320px: labels and right-edge preview stay within SVG",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 11.100000000000001, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 390px: rendered labels are readable at 10.5px or larger",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 390px: one baseline legend",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 390px: labels and right-edge preview stay within SVG",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 1440px: rendered labels are readable at 10.5px or larger",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 1440px: one baseline legend",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 1440px: labels and right-edge preview stay within SVG",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "reduced-motion preference is active before load",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion interactions keep the real run immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion presentation does not run a long frame sequence",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls: 1"
+        },
+        {
+          "name": "reduced-motion chromium: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion chromium: no console errors",
+          "status": "pass",
+          "detail": ""
+        }
+      ],
+      "failures": [],
+      "pending": [],
+      "errors": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": [
+        "reports\\final-redesign-motion\\chromium_320x568.png",
+        "reports\\final-redesign-motion\\chromium_390x844.png",
+        "reports\\final-redesign-motion\\chromium_768x1024.png",
+        "reports\\final-redesign-motion\\chromium_1440x900.png"
+      ],
+      "durationSeconds": 16.237
+    },
+    {
+      "engine": "firefox",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "layout 320x568: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 320, \"documentWidth\": 320, \"innerWidth\": 320, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 116}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 320x568: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 320x568: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "layout 390x844: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 390, \"documentWidth\": 390, \"innerWidth\": 390, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 144}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 390x844: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 390x844: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "layout 768x1024: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 768, \"documentWidth\": 768, \"innerWidth\": 768, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 57.366668701171875}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 768x1024: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 768x1024: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "layout 1440x900: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 1440, \"documentWidth\": 1440, \"innerWidth\": 1440, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 57.36665344238281}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 1440x900: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 1440x900: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "initial real run is paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial real run has samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay does not keep rendering",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls while paused: 0"
+        },
+        {
+          "name": "camera presentation motion keeps run identity and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera control remains available during presentation motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera motion schedules bounded presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks in probe window: 42"
+        },
+        {
+          "name": "rapid camera choices leave the final side view selected",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera choices do not alter replay state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced motion completes active presentation transitions",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during camera animation preserves run state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during animation cancels presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks after reduction: 1"
+        },
+        {
+          "name": "mechanism presentation motion keeps run ID, time, and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "mechanism controls remain visible after interrupted motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Play starts replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Pause stops replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay stops its frame loop after finite button feedback",
+          "status": "pass",
+          "detail": "calls: 0"
+        },
+        {
+          "name": "event seek pauses replay and synchronizes the transport name",
+          "status": "pass",
+          "detail": "{\"started\": true, \"enabled\": true, \"playing\": false, \"text\": \"Play\", \"aria\": \"Play playback\"}"
+        },
+        {
+          "name": "previous-sample step pauses replay and synchronizes the transport name",
+          "status": "pass",
+          "detail": "{\"started\": true, \"enabled\": true, \"playing\": false, \"text\": \"Play\", \"aria\": \"Play playback\"}"
+        },
+        {
+          "name": "next-sample step pauses replay and synchronizes the transport name",
+          "status": "pass",
+          "detail": "{\"started\": true, \"enabled\": true, \"playing\": false, \"text\": \"Play\", \"aria\": \"Play playback\"}"
+        },
+        {
+          "name": "transport interruptions preserve the recorded run",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "hidden replay stops rendering frames",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls while hidden: 2"
+        },
+        {
+          "name": "visibility probe cleanup leaves replay paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes settle on the final real case",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes leave controls visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no console errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "native recorded recovery chart is integrated",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart keyboard seeks an actual final recorded sample",
+          "status": "pass",
+          "detail": "actual=1.2568962006898017, expected=1.2568962006898017"
+        },
+        {
+          "name": "chart Home seeks the first actual sample",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart hover is preview only",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart seeking preserves the recorded run",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart cursor and hover reuse static SVG nodes",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart 320px: rendered labels are readable at 10.5px or larger",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 11.100000143051147, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 320px: one baseline legend",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 11.100000143051147, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 320px: labels and right-edge preview stay within SVG",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 11.100000143051147, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 390px: rendered labels are readable at 10.5px or larger",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 390px: one baseline legend",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 390px: labels and right-edge preview stay within SVG",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 1440px: rendered labels are readable at 10.5px or larger",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 1440px: one baseline legend",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 1440px: labels and right-edge preview stay within SVG",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "reduced-motion preference is active before load",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion interactions keep the real run immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion presentation does not run a long frame sequence",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls: 1"
+        },
+        {
+          "name": "reduced-motion firefox: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion firefox: no console errors",
+          "status": "pass",
+          "detail": ""
+        }
+      ],
+      "failures": [],
+      "pending": [],
+      "errors": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": [
+        "reports\\final-redesign-motion\\firefox_320x568.png",
+        "reports\\final-redesign-motion\\firefox_390x844.png",
+        "reports\\final-redesign-motion\\firefox_768x1024.png",
+        "reports\\final-redesign-motion\\firefox_1440x900.png"
+      ],
+      "durationSeconds": 11.895
+    },
+    {
+      "engine": "webkit",
+      "status": "pass",
+      "assertions": [
+        {
+          "name": "layout 320x568: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 320, \"documentWidth\": 320, \"innerWidth\": 320, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 116}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 320x568: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 320x568: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "layout 390x844: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 390, \"documentWidth\": 390, \"innerWidth\": 390, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 144}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 390x844: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 390x844: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "layout 768x1024: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 768, \"documentWidth\": 768, \"innerWidth\": 768, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 57.375}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 768x1024: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 768x1024: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "layout 1440x900: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 1440, \"documentWidth\": 1440, \"innerWidth\": 1440, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 57.375}], \"timelineTicks\": [{\"height\": 15, \"lineHeight\": 15, \"text\": \"0 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.31 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.63 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"0.94 s\", \"withinAxis\": true}, {\"height\": 15, \"lineHeight\": 15, \"text\": \"1.26 s\", \"withinAxis\": true}]}"
+        },
+        {
+          "name": "layout 1440x900: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 1440x900: timeline ticks stay on one line inside the axis",
+          "status": "pass",
+          "detail": "[{\"text\": \"0 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.31 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.63 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"0.94 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}, {\"text\": \"1.26 s\", \"height\": 15, \"lineHeight\": 15, \"withinAxis\": true}]"
+        },
+        {
+          "name": "initial real run is paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial real run has samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay does not keep rendering",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls while paused: 0"
+        },
+        {
+          "name": "camera presentation motion keeps run identity and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera control remains available during presentation motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera motion schedules bounded presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks in probe window: 15"
+        },
+        {
+          "name": "rapid camera choices leave the final side view selected",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera choices do not alter replay state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced motion completes active presentation transitions",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during camera animation preserves run state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during animation cancels presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks after reduction: 1"
+        },
+        {
+          "name": "mechanism presentation motion keeps run ID, time, and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "mechanism controls remain visible after interrupted motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Play starts replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Pause stops replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay stops its frame loop after finite button feedback",
+          "status": "pass",
+          "detail": "calls: 0"
+        },
+        {
+          "name": "event seek pauses replay and synchronizes the transport name",
+          "status": "pass",
+          "detail": "{\"started\": true, \"enabled\": true, \"playing\": false, \"text\": \"Play\", \"aria\": \"Play playback\"}"
+        },
+        {
+          "name": "previous-sample step pauses replay and synchronizes the transport name",
+          "status": "pass",
+          "detail": "{\"started\": true, \"enabled\": true, \"playing\": false, \"text\": \"Play\", \"aria\": \"Play playback\"}"
+        },
+        {
+          "name": "next-sample step pauses replay and synchronizes the transport name",
+          "status": "pass",
+          "detail": "{\"started\": true, \"enabled\": true, \"playing\": false, \"text\": \"Play\", \"aria\": \"Play playback\"}"
+        },
+        {
+          "name": "transport interruptions preserve the recorded run",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "hidden replay stops rendering frames",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls while hidden: 0"
+        },
+        {
+          "name": "visibility probe cleanup leaves replay paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes settle on the final real case",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes leave controls visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no console errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "native recorded recovery chart is integrated",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart keyboard seeks an actual final recorded sample",
+          "status": "pass",
+          "detail": "actual=1.2568962006898026, expected=1.2568962006898026"
+        },
+        {
+          "name": "chart Home seeks the first actual sample",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart hover is preview only",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart seeking preserves the recorded run",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart cursor and hover reuse static SVG nodes",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart 320px: rendered labels are readable at 10.5px or larger",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 11.100000000000001, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 320px: one baseline legend",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 11.100000000000001, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 320px: labels and right-edge preview stay within SVG",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 11.100000000000001, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 390px: rendered labels are readable at 10.5px or larger",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 390px: one baseline legend",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 390px: labels and right-edge preview stay within SVG",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 1440px: rendered labels are readable at 10.5px or larger",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 1440px: one baseline legend",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "chart 1440px: labels and right-edge preview stay within SVG",
+          "status": "pass",
+          "detail": "{\"minimumTextSize\": 12, \"clipped\": [], \"baselineLegends\": 1}"
+        },
+        {
+          "name": "reduced-motion preference is active before load",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion interactions keep the real run immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion presentation does not run a long frame sequence",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls: 1"
+        },
+        {
+          "name": "reduced-motion webkit: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion webkit: no console errors",
+          "status": "pass",
+          "detail": ""
+        }
+      ],
+      "failures": [],
+      "pending": [],
+      "errors": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": [
+        "reports\\final-redesign-motion\\webkit_320x568.png",
+        "reports\\final-redesign-motion\\webkit_390x844.png",
+        "reports\\final-redesign-motion\\webkit_768x1024.png",
+        "reports\\final-redesign-motion\\webkit_1440x900.png"
+      ],
+      "durationSeconds": 12.497
+    }
+  ],
+  "limitations": [
+    "Motion probes use headless browser frames; they make no FPS claim.",
+    "The visibility probe uses a controlled visibilitychange override, not an OS tab switch.",
+    "The native chart integration probe exercises keyboard seeks, preview-only hover and persistent SVG nodes.",
+    "This is targeted visual/motion QA, not a full assistive-technology or hardware validation audit."
+  ]
+}

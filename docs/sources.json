@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.cs.cmu.edu/~cga/legs/Pratt_Goswami_Humanoids2006.pdf",
+      "title": "",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": 2,
+      "url": "https://arxiv.org/abs/1610.02377",
+      "title": "",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": 3,
+      "url": "https://arxiv.org/abs/1703.00477",
+      "title": "",
+      "accessed": "2026-12-01"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "task": "independent articulated two-link trajectory load screen",
+  "status": "implemented",
+  "scope": {
+    "owned_paths": [
+      "src/mechanics/two-link.mjs",
+      "tests/mechanics.test.mjs",
+      "docs/MECHANICS.md",
+      "reports/mechanics-development.json"
+    ],
+    "no_commit": true
+  },
+  "model": {
+    "name": "planar-2R-articulated-load-screen",
+    "fidelity": "independent prescribed-trajectory inverse-dynamics screen",
+    "coordinates": "world x-z, q1 from +x, q2 relative, SI units",
+    "synthetic_leg": {
+      "link_lengths_m": [0.47, 0.47],
+      "link_masses_kg": [1.8, 1.2],
+      "com_offsets_m": [0.235, 0.235],
+      "inertias_kg_m2": [0.033135, 0.02209],
+      "gravity_m_s2": 9.81,
+      "hip_height_m": 0.72,
+      "branch": "positive"
+    },
+    "synthetic_motor": {
+      "gear_ratio": 12,
+      "efficiency": 0.85,
+      "stall_torque_Nm": 2,
+      "no_load_speed_rad_s": 220,
+      "rotor_inertia_kg_m2": 0.00012
+    },
+    "features": [
+      "two-branch inverse kinematics with unreachable-target rejection",
+      "two-link forward kinematics",
+      "inverse dynamics with M, Coriolis/centrifugal, gravity, reflected rotor inertia, and moving-base acceleration terms",
+      "speed-dependent synthetic output torque envelope",
+      "audit of sampled CoM/base and actual sampled foot traces",
+      "event-aware finite differentiation, joint-angle unwrapping, and explicit unavailable samples",
+      "optional massless-link stance contact-load proxy when real contact data and geometry are supplied",
+      "core-versus-articulated-screen disagreement summary without altering core certificate",
+      "all-input evaluation with output capped at 101 sample rows"
+    ]
+  },
+  "verification": {
+    "mechanics_tests": {
+      "command": "node --test tests/mechanics.test.mjs",
+      "result": "13 passed, 0 failed",
+      "coverage": [
+        "FK/IK reachable branch round-trip and branch continuity",
+        "unreachable IK rejection",
+        "static gravity torque fixture",
+        "mass-matrix symmetry and positive definiteness",
+        "zero-gravity inertial loads",
+        "finite-difference kinetic-energy check for Coriolis terms",
+        "moving-base acceleration load",
+        "trajectory qd/qdd and base-acceleration differentiation",
+        "touchdown-aware stencils including event between samples",
+        "singular sample availability labeling",
+        "derivative refinement comparison and missing foot-height unavailable labeling",
+        "optional stance proxy disclosure",
+        "compact sample output cap"
+      ]
+    },
+    "project_tests": {
+      "command": "npm test",
+      "result": "68 passed, 0 failed"
+    },
+    "build": {
+      "command": "npm run build",
+      "result": "failed during final verification",
+      "error": "src/ui/app.mjs:322:18: Unexpected =",
+      "scope_note": "UI is outside mechanics ownership and was not changed. An earlier build passed before the latest shared-worktree UI state."
+    },
+    "direct_real_core_run_smoke": {
+      "result": "blocked",
+      "error": "ReferenceError: min is not defined at src/core/model.mjs:505 during solve()",
+      "scope_note": "Core source was not changed. Synthetic analytic run fixtures are used in mechanics tests as permitted; real reduced-order run audit could not be directly smoke-tested until the out-of-scope core error is resolved."
+    }
+  },
+  "claims_and_limitations": [
+    "This is a prescribed-trajectory two-link load screen, not a coupled full-body rigid-body/contact validation or proof of joint tracking.",
+    "The reduced-order CoM path is used as a declared proxy for hip/base motion because a separate hip trajectory is not present in the run contract.",
+    "Stance screening is optional and limited to the massless-link contact-load proxy; it does not invent contact-load allocation or claim massive-link stance feasibility.",
+    "No impact, compliance, swing reaction on the reduced-order CoM, thermal, gearbox, structural, hardware, or safety validation is modeled.",
+    "Synthetic geometry and actuator values are not commercial specifications."
+  ]
+}

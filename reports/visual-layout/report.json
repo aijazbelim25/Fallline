@@ -1,0 +1,1494 @@
+{
+  "scope": "served-build acceptance",
+  "cssSha256": null,
+  "engines": [
+    {
+      "engine": "chromium",
+      "assertions": [
+        {
+          "name": "stage time and orientation labels do not overlap at 1440px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 367.390625,
+              "y": 481.1092529296875,
+              "width": 96,
+              "height": 20,
+              "top": 481.1092529296875,
+              "right": 463.390625,
+              "bottom": 501.1092529296875,
+              "left": 367.390625
+            },
+            "coordinate": {
+              "x": 812.171875,
+              "y": 513.6092529296875,
+              "width": 88.40625,
+              "height": 14,
+              "top": 513.6092529296875,
+              "right": 900.578125,
+              "bottom": 527.6092529296875,
+              "left": 812.171875
+            },
+            "caption": {
+              "x": 43.1875,
+              "y": 873.15625,
+              "width": 876.390625,
+              "height": 47,
+              "top": 873.15625,
+              "right": 919.578125,
+              "bottom": 920.15625,
+              "left": 43.1875
+            },
+            "gutter": {
+              "x": 43.1875,
+              "y": 938.15625,
+              "width": 876.390625,
+              "height": 814.5,
+              "top": 938.15625,
+              "right": 919.578125,
+              "bottom": 1752.65625,
+              "left": 43.1875
+            },
+            "rows": "293.156px 0px 563px 832.5px 563.5px 9239px 771px"
+          }
+        },
+        {
+          "name": "baseline ledger labels and readouts stay separate at 1440px",
+          "passed": true,
+          "geometry": [
+            {
+              "lens": "balance",
+              "label": {
+                "x": 990.578125,
+                "y": 597.15625,
+                "width": 163.296875,
+                "height": 18,
+                "top": 597.15625,
+                "right": 1153.875,
+                "bottom": 615.15625,
+                "left": 990.578125
+              },
+              "value": {
+                "x": 1165.875,
+                "y": 589.15625,
+                "width": 220.9375,
+                "height": 34,
+                "top": 589.15625,
+                "right": 1386.8125,
+                "bottom": 623.15625,
+                "left": 1165.875
+              },
+              "labelText": {
+                "x": 990.578125,
+                "y": 598.15625,
+                "width": 86.765625,
+                "height": 16,
+                "top": 598.15625,
+                "right": 1077.34375,
+                "bottom": 614.15625,
+                "left": 990.578125
+              },
+              "valueText": {
+                "x": 1174.625,
+                "y": 589.15625,
+                "width": 212.1875,
+                "height": 34,
+                "top": 589.15625,
+                "right": 1386.8125,
+                "bottom": 623.15625,
+                "left": 1174.625
+              },
+              "row": {
+                "x": 990.578125,
+                "y": 578.15625,
+                "width": 406.234375,
+                "height": 91,
+                "top": 578.15625,
+                "right": 1396.8125,
+                "bottom": 669.15625,
+                "left": 990.578125
+              }
+            },
+            {
+              "lens": "torque",
+              "label": {
+                "x": 990.578125,
+                "y": 697.15625,
+                "width": 163.296875,
+                "height": 18,
+                "top": 697.15625,
+                "right": 1153.875,
+                "bottom": 715.15625,
+                "left": 990.578125
+              },
+              "value": {
+                "x": 1165.875,
+                "y": 680.15625,
+                "width": 220.9375,
+                "height": 52,
+                "top": 680.15625,
+                "right": 1386.8125,
+                "bottom": 732.15625,
+                "left": 1165.875
+              },
+              "labelText": {
+                "x": 990.578125,
+                "y": 698.15625,
+                "width": 140.296875,
+                "height": 16,
+                "top": 698.15625,
+                "right": 1130.875,
+                "bottom": 714.15625,
+                "left": 990.578125
+              },
+              "valueText": {
+                "x": 1165.875,
+                "y": 680.15625,
+                "width": 220.9375,
+                "height": 52,
+                "top": 680.15625,
+                "right": 1386.8125,
+                "bottom": 732.15625,
+                "left": 1165.875
+              },
+              "row": {
+                "x": 990.578125,
+                "y": 669.15625,
+                "width": 406.234375,
+                "height": 109,
+                "top": 669.15625,
+                "right": 1396.8125,
+                "bottom": 778.15625,
+                "left": 990.578125
+              }
+            },
+            {
+              "lens": "friction",
+              "label": {
+                "x": 990.578125,
+                "y": 797.15625,
+                "width": 163.296875,
+                "height": 18,
+                "top": 797.15625,
+                "right": 1153.875,
+                "bottom": 815.15625,
+                "left": 990.578125
+              },
+              "value": {
+                "x": 1165.875,
+                "y": 789.15625,
+                "width": 220.9375,
+                "height": 34,
+                "top": 789.15625,
+                "right": 1386.8125,
+                "bottom": 823.15625,
+                "left": 1165.875
+              },
+              "labelText": {
+                "x": 990.578125,
+                "y": 798.15625,
+                "width": 86.03125,
+                "height": 16,
+                "top": 798.15625,
+                "right": 1076.609375,
+                "bottom": 814.15625,
+                "left": 990.578125
+              },
+              "valueText": {
+                "x": 1176.859375,
+                "y": 789.15625,
+                "width": 209.953125,
+                "height": 34,
+                "top": 789.15625,
+                "right": 1386.8125,
+                "bottom": 823.15625,
+                "left": 1176.859375
+              },
+              "row": {
+                "x": 990.578125,
+                "y": 778.15625,
+                "width": 406.234375,
+                "height": 91,
+                "top": 778.15625,
+                "right": 1396.8125,
+                "bottom": 869.15625,
+                "left": 990.578125
+              }
+            },
+            {
+              "lens": "reach",
+              "label": {
+                "x": 990.578125,
+                "y": 888.15625,
+                "width": 163.296875,
+                "height": 18,
+                "top": 888.15625,
+                "right": 1153.875,
+                "bottom": 906.15625,
+                "left": 990.578125
+              },
+              "value": {
+                "x": 1165.875,
+                "y": 880.15625,
+                "width": 220.9375,
+                "height": 34,
+                "top": 880.15625,
+                "right": 1386.8125,
+                "bottom": 914.15625,
+                "left": 1165.875
+              },
+              "labelText": {
+                "x": 990.578125,
+                "y": 889.15625,
+                "width": 77.046875,
+                "height": 16,
+                "top": 889.15625,
+                "right": 1067.625,
+                "bottom": 905.15625,
+                "left": 990.578125
+              },
+              "valueText": {
+                "x": 1223,
+                "y": 880.15625,
+                "width": 163.8125,
+                "height": 34,
+                "top": 880.15625,
+                "right": 1386.8125,
+                "bottom": 914.15625,
+                "left": 1223
+              },
+              "row": {
+                "x": 990.578125,
+                "y": 869.15625,
+                "width": 406.234375,
+                "height": 91,
+                "top": 869.15625,
+                "right": 1396.8125,
+                "bottom": 960.15625,
+                "left": 990.578125
+              }
+            }
+          ]
+        },
+        {
+          "name": "desktop replay controls follow the specimen without an inflated grid gap",
+          "passed": true,
+          "gapPx": 18.0,
+          "gridRows": "293.156px 0px 563px 832.5px 563.5px 9239px 771px"
+        },
+        {
+          "name": "stage time and orientation labels do not overlap at 390px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 263,
+              "y": 778.671875,
+              "width": 96,
+              "height": 20,
+              "top": 778.671875,
+              "right": 359,
+              "bottom": 798.671875,
+              "left": 263
+            },
+            "coordinate": {
+              "x": 270.59375,
+              "y": 811.171875,
+              "width": 88.40625,
+              "height": 14,
+              "top": 811.171875,
+              "right": 359,
+              "bottom": 825.171875,
+              "left": 270.59375
+            },
+            "caption": {
+              "x": 12,
+              "y": 1168.171875,
+              "width": 366,
+              "height": 79,
+              "top": 1168.171875,
+              "right": 378,
+              "bottom": 1247.171875,
+              "left": 12
+            },
+            "gutter": {
+              "x": 12,
+              "y": 2663.171875,
+              "width": 366,
+              "height": 587,
+              "top": 2663.171875,
+              "right": 378,
+              "bottom": 3250.171875,
+              "left": 12
+            },
+            "rows": "auto auto minmax(0px, max-content) auto auto auto"
+          }
+        },
+        {
+          "name": "baseline ledger labels and readouts stay separate at 390px",
+          "passed": true,
+          "geometry": [
+            {
+              "lens": "balance",
+              "label": {
+                "x": 12,
+                "y": 1405.171875,
+                "width": 146.1875,
+                "height": 18,
+                "top": 1405.171875,
+                "right": 158.1875,
+                "bottom": 1423.171875,
+                "left": 12
+              },
+              "value": {
+                "x": 170.1875,
+                "y": 1389.171875,
+                "width": 197.8125,
+                "height": 50,
+                "top": 1389.171875,
+                "right": 368,
+                "bottom": 1439.171875,
+                "left": 170.1875
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1406.171875,
+                "width": 86.765625,
+                "height": 16,
+                "top": 1406.171875,
+                "right": 98.765625,
+                "bottom": 1422.171875,
+                "left": 12
+              },
+              "valueText": {
+                "x": 170.1875,
+                "y": 1389.171875,
+                "width": 197.8125,
+                "height": 50,
+                "top": 1389.171875,
+                "right": 368,
+                "bottom": 1439.171875,
+                "left": 170.1875
+              },
+              "row": {
+                "x": 12,
+                "y": 1378.171875,
+                "width": 366,
+                "height": 107,
+                "top": 1378.171875,
+                "right": 378,
+                "bottom": 1485.171875,
+                "left": 12
+              }
+            },
+            {
+              "lens": "torque",
+              "label": {
+                "x": 12,
+                "y": 1522.171875,
+                "width": 146.1875,
+                "height": 18,
+                "top": 1522.171875,
+                "right": 158.1875,
+                "bottom": 1540.171875,
+                "left": 12
+              },
+              "value": {
+                "x": 170.1875,
+                "y": 1496.171875,
+                "width": 197.8125,
+                "height": 70,
+                "top": 1496.171875,
+                "right": 368,
+                "bottom": 1566.171875,
+                "left": 170.1875
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1523.171875,
+                "width": 140.296875,
+                "height": 16,
+                "top": 1523.171875,
+                "right": 152.296875,
+                "bottom": 1539.171875,
+                "left": 12
+              },
+              "valueText": {
+                "x": 170.1875,
+                "y": 1496.171875,
+                "width": 197.8125,
+                "height": 70,
+                "top": 1496.171875,
+                "right": 368,
+                "bottom": 1566.171875,
+                "left": 170.1875
+              },
+              "row": {
+                "x": 12,
+                "y": 1485.171875,
+                "width": 366,
+                "height": 127,
+                "top": 1485.171875,
+                "right": 378,
+                "bottom": 1612.171875,
+                "left": 12
+              }
+            },
+            {
+              "lens": "friction",
+              "label": {
+                "x": 12,
+                "y": 1640.171875,
+                "width": 146.1875,
+                "height": 18,
+                "top": 1640.171875,
+                "right": 158.1875,
+                "bottom": 1658.171875,
+                "left": 12
+              },
+              "value": {
+                "x": 170.1875,
+                "y": 1623.171875,
+                "width": 197.8125,
+                "height": 52,
+                "top": 1623.171875,
+                "right": 368,
+                "bottom": 1675.171875,
+                "left": 170.1875
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1641.171875,
+                "width": 86.03125,
+                "height": 16,
+                "top": 1641.171875,
+                "right": 98.03125,
+                "bottom": 1657.171875,
+                "left": 12
+              },
+              "valueText": {
+                "x": 170.1875,
+                "y": 1623.171875,
+                "width": 197.8125,
+                "height": 52,
+                "top": 1623.171875,
+                "right": 368,
+                "bottom": 1675.171875,
+                "left": 170.1875
+              },
+              "row": {
+                "x": 12,
+                "y": 1612.171875,
+                "width": 366,
+                "height": 109,
+                "top": 1612.171875,
+                "right": 378,
+                "bottom": 1721.171875,
+                "left": 12
+              }
+            },
+            {
+              "lens": "reach",
+              "label": {
+                "x": 12,
+                "y": 1740.171875,
+                "width": 146.1875,
+                "height": 18,
+                "top": 1740.171875,
+                "right": 158.1875,
+                "bottom": 1758.171875,
+                "left": 12
+              },
+              "value": {
+                "x": 170.1875,
+                "y": 1732.171875,
+                "width": 197.8125,
+                "height": 34,
+                "top": 1732.171875,
+                "right": 368,
+                "bottom": 1766.171875,
+                "left": 170.1875
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1741.171875,
+                "width": 77.046875,
+                "height": 16,
+                "top": 1741.171875,
+                "right": 89.046875,
+                "bottom": 1757.171875,
+                "left": 12
+              },
+              "valueText": {
+                "x": 204.1875,
+                "y": 1732.171875,
+                "width": 163.8125,
+                "height": 34,
+                "top": 1732.171875,
+                "right": 368,
+                "bottom": 1766.171875,
+                "left": 204.1875
+              },
+              "row": {
+                "x": 12,
+                "y": 1721.171875,
+                "width": 366,
+                "height": 91,
+                "top": 1721.171875,
+                "right": 378,
+                "bottom": 1812.171875,
+                "left": 12
+              }
+            }
+          ]
+        },
+        {
+          "name": "stage time and orientation labels do not overlap at 320px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 193,
+              "y": 472.25,
+              "width": 96,
+              "height": 20,
+              "top": 472.25,
+              "right": 289,
+              "bottom": 492.25,
+              "left": 193
+            },
+            "coordinate": {
+              "x": 200.59375,
+              "y": 504.75,
+              "width": 88.40625,
+              "height": 14,
+              "top": 504.75,
+              "right": 289,
+              "bottom": 518.75,
+              "left": 200.59375
+            },
+            "caption": {
+              "x": 12,
+              "y": 803.90625,
+              "width": 296,
+              "height": 95,
+              "top": 803.90625,
+              "right": 308,
+              "bottom": 898.90625,
+              "left": 12
+            },
+            "gutter": {
+              "x": 12,
+              "y": 2411.90625,
+              "width": 296,
+              "height": 618,
+              "top": 2411.90625,
+              "right": 308,
+              "bottom": 3029.90625,
+              "left": 12
+            },
+            "rows": "auto auto minmax(0px, max-content) auto auto auto"
+          }
+        },
+        {
+          "name": "baseline ledger labels and readouts stay separate at 320px",
+          "passed": true,
+          "geometry": [
+            {
+              "lens": "balance",
+              "label": {
+                "x": 12,
+                "y": 1092.90625,
+                "width": 116.4375,
+                "height": 18,
+                "top": 1092.90625,
+                "right": 128.4375,
+                "bottom": 1110.90625,
+                "left": 12
+              },
+              "value": {
+                "x": 140.4375,
+                "y": 1067.90625,
+                "width": 157.5625,
+                "height": 68,
+                "top": 1067.90625,
+                "right": 298,
+                "bottom": 1135.90625,
+                "left": 140.4375
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1093.90625,
+                "width": 86.765625,
+                "height": 16,
+                "top": 1093.90625,
+                "right": 98.765625,
+                "bottom": 1109.90625,
+                "left": 12
+              },
+              "valueText": {
+                "x": 140.4375,
+                "y": 1067.90625,
+                "width": 157.5625,
+                "height": 68,
+                "top": 1067.90625,
+                "right": 298,
+                "bottom": 1135.90625,
+                "left": 140.4375
+              },
+              "row": {
+                "x": 12,
+                "y": 1056.90625,
+                "width": 296,
+                "height": 125,
+                "top": 1056.90625,
+                "right": 308,
+                "bottom": 1181.90625,
+                "left": 12
+              }
+            },
+            {
+              "lens": "torque",
+              "label": {
+                "x": 12,
+                "y": 1209.90625,
+                "width": 116.4375,
+                "height": 36,
+                "top": 1209.90625,
+                "right": 128.4375,
+                "bottom": 1245.90625,
+                "left": 12
+              },
+              "value": {
+                "x": 140.4375,
+                "y": 1192.90625,
+                "width": 157.5625,
+                "height": 70,
+                "top": 1192.90625,
+                "right": 298,
+                "bottom": 1262.90625,
+                "left": 140.4375
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1210.90625,
+                "width": 88.5,
+                "height": 34,
+                "top": 1210.90625,
+                "right": 100.5,
+                "bottom": 1244.90625,
+                "left": 12
+              },
+              "valueText": {
+                "x": 140.4375,
+                "y": 1192.90625,
+                "width": 157.5625,
+                "height": 70,
+                "top": 1192.90625,
+                "right": 298,
+                "bottom": 1262.90625,
+                "left": 140.4375
+              },
+              "row": {
+                "x": 12,
+                "y": 1181.90625,
+                "width": 296,
+                "height": 127,
+                "top": 1181.90625,
+                "right": 308,
+                "bottom": 1308.90625,
+                "left": 12
+              }
+            },
+            {
+              "lens": "friction",
+              "label": {
+                "x": 12,
+                "y": 1336.90625,
+                "width": 116.4375,
+                "height": 18,
+                "top": 1336.90625,
+                "right": 128.4375,
+                "bottom": 1354.90625,
+                "left": 12
+              },
+              "value": {
+                "x": 140.4375,
+                "y": 1319.90625,
+                "width": 157.5625,
+                "height": 52,
+                "top": 1319.90625,
+                "right": 298,
+                "bottom": 1371.90625,
+                "left": 140.4375
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1337.90625,
+                "width": 86.03125,
+                "height": 16,
+                "top": 1337.90625,
+                "right": 98.03125,
+                "bottom": 1353.90625,
+                "left": 12
+              },
+              "valueText": {
+                "x": 140.4375,
+                "y": 1319.90625,
+                "width": 157.5625,
+                "height": 52,
+                "top": 1319.90625,
+                "right": 298,
+                "bottom": 1371.90625,
+                "left": 140.4375
+              },
+              "row": {
+                "x": 12,
+                "y": 1308.90625,
+                "width": 296,
+                "height": 109,
+                "top": 1308.90625,
+                "right": 308,
+                "bottom": 1417.90625,
+                "left": 12
+              }
+            },
+            {
+              "lens": "reach",
+              "label": {
+                "x": 12,
+                "y": 1445.90625,
+                "width": 116.4375,
+                "height": 18,
+                "top": 1445.90625,
+                "right": 128.4375,
+                "bottom": 1463.90625,
+                "left": 12
+              },
+              "value": {
+                "x": 140.4375,
+                "y": 1428.90625,
+                "width": 157.5625,
+                "height": 52,
+                "top": 1428.90625,
+                "right": 298,
+                "bottom": 1480.90625,
+                "left": 140.4375
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1446.90625,
+                "width": 77.046875,
+                "height": 16,
+                "top": 1446.90625,
+                "right": 89.046875,
+                "bottom": 1462.90625,
+                "left": 12
+              },
+              "valueText": {
+                "x": 140.4375,
+                "y": 1428.90625,
+                "width": 157.5625,
+                "height": 52,
+                "top": 1428.90625,
+                "right": 298,
+                "bottom": 1480.90625,
+                "left": 140.4375
+              },
+              "row": {
+                "x": 12,
+                "y": 1417.90625,
+                "width": 296,
+                "height": 109,
+                "top": 1417.90625,
+                "right": 308,
+                "bottom": 1526.90625,
+                "left": 12
+              }
+            }
+          ]
+        },
+        {
+          "name": "desktop comparison keeps the time separate from the trial badge",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 396.1875,
+              "y": -790.34375,
+              "width": 67.203125,
+              "height": 20,
+              "top": -790.34375,
+              "right": 463.390625,
+              "bottom": -770.34375,
+              "left": 396.1875
+            },
+            "trial": {
+              "x": 826.609375,
+              "y": -792.84375,
+              "width": 73.96875,
+              "height": 25,
+              "top": -792.84375,
+              "right": 900.578125,
+              "bottom": -767.84375,
+              "left": 826.609375
+            }
+          }
+        },
+        {
+          "name": "comparison ledger labels and readouts stay separate at 1440px",
+          "passed": true,
+          "geometry": [
+            {
+              "lens": "balance",
+              "label": {
+                "x": 990.578125,
+                "y": 499.5,
+                "width": 163.296875,
+                "height": 18,
+                "top": 499.5,
+                "right": 1153.875,
+                "bottom": 517.5,
+                "left": 990.578125
+              },
+              "value": {
+                "x": 1165.875,
+                "y": 491.5,
+                "width": 220.9375,
+                "height": 34,
+                "top": 491.5,
+                "right": 1386.8125,
+                "bottom": 525.5,
+                "left": 1165.875
+              },
+              "labelText": {
+                "x": 990.578125,
+                "y": 500.5,
+                "width": 86.765625,
+                "height": 16,
+                "top": 500.5,
+                "right": 1077.34375,
+                "bottom": 516.5,
+                "left": 990.578125
+              },
+              "valueText": {
+                "x": 1174.625,
+                "y": 491.5,
+                "width": 212.1875,
+                "height": 34,
+                "top": 491.5,
+                "right": 1386.8125,
+                "bottom": 525.5,
+                "left": 1174.625
+              },
+              "row": {
+                "x": 990.578125,
+                "y": 480.5,
+                "width": 406.234375,
+                "height": 91,
+                "top": 480.5,
+                "right": 1396.8125,
+                "bottom": 571.5,
+                "left": 990.578125
+              }
+            },
+            {
+              "lens": "torque",
+              "label": {
+                "x": 990.578125,
+                "y": 599.5,
+                "width": 163.296875,
+                "height": 18,
+                "top": 599.5,
+                "right": 1153.875,
+                "bottom": 617.5,
+                "left": 990.578125
+              },
+              "value": {
+                "x": 1165.875,
+                "y": 582.5,
+                "width": 220.9375,
+                "height": 52,
+                "top": 582.5,
+                "right": 1386.8125,
+                "bottom": 634.5,
+                "left": 1165.875
+              },
+              "labelText": {
+                "x": 990.578125,
+                "y": 600.5,
+                "width": 140.296875,
+                "height": 16,
+                "top": 600.5,
+                "right": 1130.875,
+                "bottom": 616.5,
+                "left": 990.578125
+              },
+              "valueText": {
+                "x": 1165.875,
+                "y": 582.5,
+                "width": 220.9375,
+                "height": 52,
+                "top": 582.5,
+                "right": 1386.8125,
+                "bottom": 634.5,
+                "left": 1165.875
+              },
+              "row": {
+                "x": 990.578125,
+                "y": 571.5,
+                "width": 406.234375,
+                "height": 109,
+                "top": 571.5,
+                "right": 1396.8125,
+                "bottom": 680.5,
+                "left": 990.578125
+              }
+            },
+            {
+              "lens": "friction",
+              "label": {
+                "x": 990.578125,
+                "y": 699.5,
+                "width": 163.296875,
+                "height": 18,
+                "top": 699.5,
+                "right": 1153.875,
+                "bottom": 717.5,
+                "left": 990.578125
+              },
+              "value": {
+                "x": 1165.875,
+                "y": 691.5,
+                "width": 220.9375,
+                "height": 34,
+                "top": 691.5,
+                "right": 1386.8125,
+                "bottom": 725.5,
+                "left": 1165.875
+              },
+              "labelText": {
+                "x": 990.578125,
+                "y": 700.5,
+                "width": 86.03125,
+                "height": 16,
+                "top": 700.5,
+                "right": 1076.609375,
+                "bottom": 716.5,
+                "left": 990.578125
+              },
+              "valueText": {
+                "x": 1200.25,
+                "y": 691.5,
+                "width": 186.5625,
+                "height": 34,
+                "top": 691.5,
+                "right": 1386.8125,
+                "bottom": 725.5,
+                "left": 1200.25
+              },
+              "row": {
+                "x": 990.578125,
+                "y": 680.5,
+                "width": 406.234375,
+                "height": 91,
+                "top": 680.5,
+                "right": 1396.8125,
+                "bottom": 771.5,
+                "left": 990.578125
+              }
+            },
+            {
+              "lens": "reach",
+              "label": {
+                "x": 990.578125,
+                "y": 790.5,
+                "width": 163.296875,
+                "height": 18,
+                "top": 790.5,
+                "right": 1153.875,
+                "bottom": 808.5,
+                "left": 990.578125
+              },
+              "value": {
+                "x": 1165.875,
+                "y": 782.5,
+                "width": 220.9375,
+                "height": 34,
+                "top": 782.5,
+                "right": 1386.8125,
+                "bottom": 816.5,
+                "left": 1165.875
+              },
+              "labelText": {
+                "x": 990.578125,
+                "y": 791.5,
+                "width": 77.046875,
+                "height": 16,
+                "top": 791.5,
+                "right": 1067.625,
+                "bottom": 807.5,
+                "left": 990.578125
+              },
+              "valueText": {
+                "x": 1223,
+                "y": 782.5,
+                "width": 163.8125,
+                "height": 34,
+                "top": 782.5,
+                "right": 1386.8125,
+                "bottom": 816.5,
+                "left": 1223
+              },
+              "row": {
+                "x": 990.578125,
+                "y": 771.5,
+                "width": 406.234375,
+                "height": 91,
+                "top": 771.5,
+                "right": 1396.8125,
+                "bottom": 862.5,
+                "left": 990.578125
+              }
+            }
+          ]
+        },
+        {
+          "name": "comparison ledger labels and readouts stay separate at 390px",
+          "passed": true,
+          "geometry": [
+            {
+              "lens": "balance",
+              "label": {
+                "x": 12,
+                "y": 1323.171875,
+                "width": 146.1875,
+                "height": 18,
+                "top": 1323.171875,
+                "right": 158.1875,
+                "bottom": 1341.171875,
+                "left": 12
+              },
+              "value": {
+                "x": 170.1875,
+                "y": 1307.171875,
+                "width": 197.8125,
+                "height": 50,
+                "top": 1307.171875,
+                "right": 368,
+                "bottom": 1357.171875,
+                "left": 170.1875
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1324.171875,
+                "width": 86.765625,
+                "height": 16,
+                "top": 1324.171875,
+                "right": 98.765625,
+                "bottom": 1340.171875,
+                "left": 12
+              },
+              "valueText": {
+                "x": 170.1875,
+                "y": 1307.171875,
+                "width": 197.8125,
+                "height": 50,
+                "top": 1307.171875,
+                "right": 368,
+                "bottom": 1357.171875,
+                "left": 170.1875
+              },
+              "row": {
+                "x": 12,
+                "y": 1296.171875,
+                "width": 366,
+                "height": 107,
+                "top": 1296.171875,
+                "right": 378,
+                "bottom": 1403.171875,
+                "left": 12
+              }
+            },
+            {
+              "lens": "torque",
+              "label": {
+                "x": 12,
+                "y": 1440.171875,
+                "width": 146.1875,
+                "height": 18,
+                "top": 1440.171875,
+                "right": 158.1875,
+                "bottom": 1458.171875,
+                "left": 12
+              },
+              "value": {
+                "x": 170.1875,
+                "y": 1414.171875,
+                "width": 197.8125,
+                "height": 70,
+                "top": 1414.171875,
+                "right": 368,
+                "bottom": 1484.171875,
+                "left": 170.1875
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1441.171875,
+                "width": 140.296875,
+                "height": 16,
+                "top": 1441.171875,
+                "right": 152.296875,
+                "bottom": 1457.171875,
+                "left": 12
+              },
+              "valueText": {
+                "x": 170.1875,
+                "y": 1414.171875,
+                "width": 197.8125,
+                "height": 70,
+                "top": 1414.171875,
+                "right": 368,
+                "bottom": 1484.171875,
+                "left": 170.1875
+              },
+              "row": {
+                "x": 12,
+                "y": 1403.171875,
+                "width": 366,
+                "height": 127,
+                "top": 1403.171875,
+                "right": 378,
+                "bottom": 1530.171875,
+                "left": 12
+              }
+            },
+            {
+              "lens": "friction",
+              "label": {
+                "x": 12,
+                "y": 1549.171875,
+                "width": 146.1875,
+                "height": 18,
+                "top": 1549.171875,
+                "right": 158.1875,
+                "bottom": 1567.171875,
+                "left": 12
+              },
+              "value": {
+                "x": 170.1875,
+                "y": 1541.171875,
+                "width": 197.8125,
+                "height": 34,
+                "top": 1541.171875,
+                "right": 368,
+                "bottom": 1575.171875,
+                "left": 170.1875
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1550.171875,
+                "width": 86.03125,
+                "height": 16,
+                "top": 1550.171875,
+                "right": 98.03125,
+                "bottom": 1566.171875,
+                "left": 12
+              },
+              "valueText": {
+                "x": 181.4375,
+                "y": 1541.171875,
+                "width": 186.5625,
+                "height": 34,
+                "top": 1541.171875,
+                "right": 368,
+                "bottom": 1575.171875,
+                "left": 181.4375
+              },
+              "row": {
+                "x": 12,
+                "y": 1530.171875,
+                "width": 366,
+                "height": 91,
+                "top": 1530.171875,
+                "right": 378,
+                "bottom": 1621.171875,
+                "left": 12
+              }
+            },
+            {
+              "lens": "reach",
+              "label": {
+                "x": 12,
+                "y": 1640.171875,
+                "width": 146.1875,
+                "height": 18,
+                "top": 1640.171875,
+                "right": 158.1875,
+                "bottom": 1658.171875,
+                "left": 12
+              },
+              "value": {
+                "x": 170.1875,
+                "y": 1632.171875,
+                "width": 197.8125,
+                "height": 34,
+                "top": 1632.171875,
+                "right": 368,
+                "bottom": 1666.171875,
+                "left": 170.1875
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1641.171875,
+                "width": 77.046875,
+                "height": 16,
+                "top": 1641.171875,
+                "right": 89.046875,
+                "bottom": 1657.171875,
+                "left": 12
+              },
+              "valueText": {
+                "x": 204.1875,
+                "y": 1632.171875,
+                "width": 163.8125,
+                "height": 34,
+                "top": 1632.171875,
+                "right": 368,
+                "bottom": 1666.171875,
+                "left": 204.1875
+              },
+              "row": {
+                "x": 12,
+                "y": 1621.171875,
+                "width": 366,
+                "height": 91,
+                "top": 1621.171875,
+                "right": 378,
+                "bottom": 1712.171875,
+                "left": 12
+              }
+            }
+          ]
+        },
+        {
+          "name": "comparison ledger labels and readouts stay separate at 320px",
+          "passed": true,
+          "geometry": [
+            {
+              "lens": "balance",
+              "label": {
+                "x": 12,
+                "y": 1348.90625,
+                "width": 116.4375,
+                "height": 18,
+                "top": 1348.90625,
+                "right": 128.4375,
+                "bottom": 1366.90625,
+                "left": 12
+              },
+              "value": {
+                "x": 140.4375,
+                "y": 1323.90625,
+                "width": 157.5625,
+                "height": 68,
+                "top": 1323.90625,
+                "right": 298,
+                "bottom": 1391.90625,
+                "left": 140.4375
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1349.90625,
+                "width": 86.765625,
+                "height": 16,
+                "top": 1349.90625,
+                "right": 98.765625,
+                "bottom": 1365.90625,
+                "left": 12
+              },
+              "valueText": {
+                "x": 140.4375,
+                "y": 1323.90625,
+                "width": 157.5625,
+                "height": 68,
+                "top": 1323.90625,
+                "right": 298,
+                "bottom": 1391.90625,
+                "left": 140.4375
+              },
+              "row": {
+                "x": 12,
+                "y": 1312.90625,
+                "width": 296,
+                "height": 125,
+                "top": 1312.90625,
+                "right": 308,
+                "bottom": 1437.90625,
+                "left": 12
+              }
+            },
+            {
+              "lens": "torque",
+              "label": {
+                "x": 12,
+                "y": 1465.90625,
+                "width": 116.4375,
+                "height": 36,
+                "top": 1465.90625,
+                "right": 128.4375,
+                "bottom": 1501.90625,
+                "left": 12
+              },
+              "value": {
+                "x": 140.4375,
+                "y": 1448.90625,
+                "width": 157.5625,
+                "height": 70,
+                "top": 1448.90625,
+                "right": 298,
+                "bottom": 1518.90625,
+                "left": 140.4375
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1466.90625,
+                "width": 88.5,
+                "height": 34,
+                "top": 1466.90625,
+                "right": 100.5,
+                "bottom": 1500.90625,
+                "left": 12
+              },
+              "valueText": {
+                "x": 140.4375,
+                "y": 1448.90625,
+                "width": 157.5625,
+                "height": 70,
+                "top": 1448.90625,
+                "right": 298,
+                "bottom": 1518.90625,
+                "left": 140.4375
+              },
+              "row": {
+                "x": 12,
+                "y": 1437.90625,
+                "width": 296,
+                "height": 127,
+                "top": 1437.90625,
+                "right": 308,
+                "bottom": 1564.90625,
+                "left": 12
+              }
+            },
+            {
+              "lens": "friction",
+              "label": {
+                "x": 12,
+                "y": 1592.90625,
+                "width": 116.4375,
+                "height": 18,
+                "top": 1592.90625,
+                "right": 128.4375,
+                "bottom": 1610.90625,
+                "left": 12
+              },
+              "value": {
+                "x": 140.4375,
+                "y": 1575.90625,
+                "width": 157.5625,
+                "height": 52,
+                "top": 1575.90625,
+                "right": 298,
+                "bottom": 1627.90625,
+                "left": 140.4375
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1593.90625,
+                "width": 86.03125,
+                "height": 16,
+                "top": 1593.90625,
+                "right": 98.03125,
+                "bottom": 1609.90625,
+                "left": 12
+              },
+              "valueText": {
+                "x": 140.4375,
+                "y": 1575.90625,
+                "width": 157.5625,
+                "height": 52,
+                "top": 1575.90625,
+                "right": 298,
+                "bottom": 1627.90625,
+                "left": 140.4375
+              },
+              "row": {
+                "x": 12,
+                "y": 1564.90625,
+                "width": 296,
+                "height": 109,
+                "top": 1564.90625,
+                "right": 308,
+                "bottom": 1673.90625,
+                "left": 12
+              }
+            },
+            {
+              "lens": "reach",
+              "label": {
+                "x": 12,
+                "y": 1701.90625,
+                "width": 116.4375,
+                "height": 18,
+                "top": 1701.90625,
+                "right": 128.4375,
+                "bottom": 1719.90625,
+                "left": 12
+              },
+              "value": {
+                "x": 140.4375,
+                "y": 1684.90625,
+                "width": 157.5625,
+                "height": 52,
+                "top": 1684.90625,
+                "right": 298,
+                "bottom": 1736.90625,
+                "left": 140.4375
+              },
+              "labelText": {
+                "x": 12,
+                "y": 1702.90625,
+                "width": 77.046875,
+                "height": 16,
+                "top": 1702.90625,
+                "right": 89.046875,
+                "bottom": 1718.90625,
+                "left": 12
+              },
+              "valueText": {
+                "x": 140.4375,
+                "y": 1684.90625,
+                "width": 157.5625,
+                "height": 52,
+                "top": 1684.90625,
+                "right": 298,
+                "bottom": 1736.90625,
+                "left": 140.4375
+              },
+              "row": {
+                "x": 12,
+                "y": 1673.90625,
+                "width": 296,
+                "height": 109,
+                "top": 1673.90625,
+                "right": 308,
+                "bottom": 1782.90625,
+                "left": 12
+              }
+            }
+          ]
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "status": "pass"
+}

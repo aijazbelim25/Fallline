@@ -1,0 +1,544 @@
+{
+  "scope": "served-build acceptance",
+  "cssSha256": null,
+  "engines": [
+    {
+      "engine": "chromium",
+      "assertions": [
+        {
+          "name": "stage time and orientation labels do not overlap at 1440px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 804.578125,
+              "y": 371.578125,
+              "width": 96,
+              "height": 20,
+              "top": 371.578125,
+              "right": 900.578125,
+              "bottom": 391.578125,
+              "left": 804.578125
+            },
+            "coordinate": {
+              "x": 812.171875,
+              "y": 404.078125,
+              "width": 88.40625,
+              "height": 14,
+              "top": 404.078125,
+              "right": 900.578125,
+              "bottom": 418.078125,
+              "left": 812.171875
+            },
+            "caption": {
+              "x": 43.1875,
+              "y": 763.078125,
+              "width": 876.390625,
+              "height": 47,
+              "top": 763.078125,
+              "right": 919.578125,
+              "bottom": 810.078125,
+              "left": 43.1875
+            },
+            "gutter": {
+              "x": 43.1875,
+              "y": 828.078125,
+              "width": 876.390625,
+              "height": 787.703125,
+              "top": 828.078125,
+              "right": 919.578125,
+              "bottom": 1615.78125,
+              "left": 43.1875
+            },
+            "rows": "183.078px 0px 563px 805.703px 568.703px 9239px"
+          }
+        },
+        {
+          "name": "desktop replay controls follow the specimen without an inflated grid gap",
+          "passed": true,
+          "gapPx": 18.0,
+          "gridRows": "183.078px 0px 563px 805.703px 568.703px 9239px"
+        },
+        {
+          "name": "stage time and orientation labels do not overlap at 390px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 263,
+              "y": 572.890625,
+              "width": 96,
+              "height": 20,
+              "top": 572.890625,
+              "right": 359,
+              "bottom": 592.890625,
+              "left": 263
+            },
+            "coordinate": {
+              "x": 270.59375,
+              "y": 605.390625,
+              "width": 88.40625,
+              "height": 14,
+              "top": 605.390625,
+              "right": 359,
+              "bottom": 619.390625,
+              "left": 270.59375
+            },
+            "caption": {
+              "x": 12,
+              "y": 962.390625,
+              "width": 366,
+              "height": 65,
+              "top": 962.390625,
+              "right": 378,
+              "bottom": 1027.390625,
+              "left": 12
+            },
+            "gutter": {
+              "x": 12,
+              "y": 2390.390625,
+              "width": 366,
+              "height": 555,
+              "top": 2390.390625,
+              "right": 378,
+              "bottom": 2945.390625,
+              "left": 12
+            },
+            "rows": "auto auto minmax(0px, max-content) auto auto auto"
+          }
+        },
+        {
+          "name": "stage time and orientation labels do not overlap at 320px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 193,
+              "y": 467.75,
+              "width": 96,
+              "height": 20,
+              "top": 467.75,
+              "right": 289,
+              "bottom": 487.75,
+              "left": 193
+            },
+            "coordinate": {
+              "x": 200.59375,
+              "y": 500.25,
+              "width": 88.40625,
+              "height": 14,
+              "top": 500.25,
+              "right": 289,
+              "bottom": 514.25,
+              "left": 200.59375
+            },
+            "caption": {
+              "x": 12,
+              "y": 799.40625,
+              "width": 296,
+              "height": 79,
+              "top": 799.40625,
+              "right": 308,
+              "bottom": 878.40625,
+              "left": 12
+            },
+            "gutter": {
+              "x": 12,
+              "y": 2306.40625,
+              "width": 296,
+              "height": 586,
+              "top": 2306.40625,
+              "right": 308,
+              "bottom": 2892.40625,
+              "left": 12
+            },
+            "rows": "auto auto minmax(0px, max-content) auto auto auto"
+          }
+        },
+        {
+          "name": "desktop comparison keeps the time separate from the trial badge",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 396.1875,
+              "y": -799.421875,
+              "width": 67.203125,
+              "height": 20,
+              "top": -799.421875,
+              "right": 463.390625,
+              "bottom": -779.421875,
+              "left": 396.1875
+            },
+            "trial": {
+              "x": 826.609375,
+              "y": -801.921875,
+              "width": 73.96875,
+              "height": 25,
+              "top": -801.921875,
+              "right": 900.578125,
+              "bottom": -776.921875,
+              "left": 826.609375
+            }
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "assertions": [
+        {
+          "name": "stage time and orientation labels do not overlap at 1440px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 804.5833129882812,
+              "y": 363.58331298828125,
+              "width": 96,
+              "height": 20,
+              "top": 363.58331298828125,
+              "right": 900.5833129882812,
+              "bottom": 383.58331298828125,
+              "left": 804.5833129882812
+            },
+            "coordinate": {
+              "x": 812.183349609375,
+              "y": 396.08331298828125,
+              "width": 88.39999389648438,
+              "height": 14,
+              "top": 396.08331298828125,
+              "right": 900.5833435058594,
+              "bottom": 410.08331298828125,
+              "left": 812.183349609375
+            },
+            "caption": {
+              "x": 43.19999694824219,
+              "y": 763.0833129882812,
+              "width": 876.38330078125,
+              "height": 47,
+              "top": 763.0833129882812,
+              "right": 919.5832977294922,
+              "bottom": 810.0833129882812,
+              "left": 43.19999694824219
+            },
+            "gutter": {
+              "x": 43.19999694824219,
+              "y": 828.0833129882812,
+              "width": 876.38330078125,
+              "height": 787.7333374023438,
+              "top": 828.0833129882812,
+              "right": 919.5832977294922,
+              "bottom": 1615.816650390625,
+              "left": 43.19999694824219
+            },
+            "rows": "183.083px 0px 563px 805.733px 568.717px 9239px"
+          }
+        },
+        {
+          "name": "desktop replay controls follow the specimen without an inflated grid gap",
+          "passed": true,
+          "gapPx": 18.0,
+          "gridRows": "183.083px 0px 563px 805.733px 568.717px 9239px"
+        },
+        {
+          "name": "stage time and orientation labels do not overlap at 390px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 263,
+              "y": 572.9000244140625,
+              "width": 96,
+              "height": 20,
+              "top": 572.9000244140625,
+              "right": 359,
+              "bottom": 592.9000244140625,
+              "left": 263
+            },
+            "coordinate": {
+              "x": 270.6000061035156,
+              "y": 605.4000244140625,
+              "width": 88.39999389648438,
+              "height": 14,
+              "top": 605.4000244140625,
+              "right": 359,
+              "bottom": 619.4000244140625,
+              "left": 270.6000061035156
+            },
+            "caption": {
+              "x": 12,
+              "y": 962.4000244140625,
+              "width": 366,
+              "height": 65,
+              "top": 962.4000244140625,
+              "right": 378,
+              "bottom": 1027.4000244140625,
+              "left": 12
+            },
+            "gutter": {
+              "x": 12,
+              "y": 2390.39990234375,
+              "width": 366,
+              "height": 505,
+              "top": 2390.39990234375,
+              "right": 378,
+              "bottom": 2895.39990234375,
+              "left": 12
+            },
+            "rows": "auto auto minmax(0px, max-content) auto auto auto"
+          }
+        },
+        {
+          "name": "stage time and orientation labels do not overlap at 320px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 193,
+              "y": 257.8999938964844,
+              "width": 96,
+              "height": 20,
+              "top": 257.8999938964844,
+              "right": 289,
+              "bottom": 277.8999938964844,
+              "left": 193
+            },
+            "coordinate": {
+              "x": 200.60000610351562,
+              "y": 290.3999938964844,
+              "width": 88.39999389648438,
+              "height": 14,
+              "top": 290.3999938964844,
+              "right": 289,
+              "bottom": 304.3999938964844,
+              "left": 200.60000610351562
+            },
+            "caption": {
+              "x": 12,
+              "y": 589.5499877929688,
+              "width": 296,
+              "height": 79,
+              "top": 589.5499877929688,
+              "right": 308,
+              "bottom": 668.5499877929688,
+              "left": 12
+            },
+            "gutter": {
+              "x": 12,
+              "y": 2096.550048828125,
+              "width": 296,
+              "height": 585.5,
+              "top": 2096.550048828125,
+              "right": 308,
+              "bottom": 2682.050048828125,
+              "left": 12
+            },
+            "rows": "auto auto minmax(0px, max-content) auto auto auto"
+          }
+        },
+        {
+          "name": "desktop comparison keeps the time separate from the trial badge",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 396.20001220703125,
+              "y": -800.2000122070312,
+              "width": 67.19999694824219,
+              "height": 20,
+              "top": -800.2000122070312,
+              "right": 463.40000915527344,
+              "bottom": -780.2000122070312,
+              "left": 396.20001220703125
+            },
+            "trial": {
+              "x": 826.6500244140625,
+              "y": -802.7000122070312,
+              "width": 73.93333435058594,
+              "height": 25,
+              "top": -802.7000122070312,
+              "right": 900.5833587646484,
+              "bottom": -777.7000122070312,
+              "left": 826.6500244140625
+            }
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "assertions": [
+        {
+          "name": "stage time and orientation labels do not overlap at 1440px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 804.578125,
+              "y": 366.0936279296875,
+              "width": 96,
+              "height": 20,
+              "top": 366.0936279296875,
+              "right": 900.578125,
+              "bottom": 386.0936279296875,
+              "left": 804.578125
+            },
+            "coordinate": {
+              "x": 812.171875,
+              "y": 398.5936279296875,
+              "width": 88.40625,
+              "height": 14,
+              "top": 398.5936279296875,
+              "right": 900.578125,
+              "bottom": 412.5936279296875,
+              "left": 812.171875
+            },
+            "caption": {
+              "x": 43.1875,
+              "y": 763.078125,
+              "width": 876.390625,
+              "height": 47,
+              "top": 763.078125,
+              "right": 919.578125,
+              "bottom": 810.078125,
+              "left": 43.1875
+            },
+            "gutter": {
+              "x": 43.1875,
+              "y": 828.078125,
+              "width": 876.390625,
+              "height": 779.703125,
+              "top": 828.078125,
+              "right": 919.578125,
+              "bottom": 1607.78125,
+              "left": 43.1875
+            },
+            "rows": "183.078125px 0px 563px 797.703125px 576.703125px 9239px"
+          }
+        },
+        {
+          "name": "desktop replay controls follow the specimen without an inflated grid gap",
+          "passed": true,
+          "gapPx": 18.0,
+          "gridRows": "183.078125px 0px 563px 797.703125px 576.703125px 9239px"
+        },
+        {
+          "name": "stage time and orientation labels do not overlap at 390px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 263,
+              "y": 575.890625,
+              "width": 96,
+              "height": 20,
+              "top": 575.890625,
+              "right": 359,
+              "bottom": 595.890625,
+              "left": 263
+            },
+            "coordinate": {
+              "x": 270.59375,
+              "y": 608.390625,
+              "width": 88.40625,
+              "height": 14,
+              "top": 608.390625,
+              "right": 359,
+              "bottom": 622.390625,
+              "left": 270.59375
+            },
+            "caption": {
+              "x": 12,
+              "y": 965.390625,
+              "width": 366,
+              "height": 65,
+              "top": 965.390625,
+              "right": 378,
+              "bottom": 1030.390625,
+              "left": 12
+            },
+            "gutter": {
+              "x": 12,
+              "y": 2393.390625,
+              "width": 366,
+              "height": 555,
+              "top": 2393.390625,
+              "right": 378,
+              "bottom": 2948.390625,
+              "left": 12
+            },
+            "rows": "auto auto minmax(0px, max-content) auto auto auto"
+          }
+        },
+        {
+          "name": "stage time and orientation labels do not overlap at 320px",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 193,
+              "y": 504.734375,
+              "width": 96,
+              "height": 20,
+              "top": 504.734375,
+              "right": 289,
+              "bottom": 524.734375,
+              "left": 193
+            },
+            "coordinate": {
+              "x": 200.59375,
+              "y": 537.234375,
+              "width": 88.40625,
+              "height": 14,
+              "top": 537.234375,
+              "right": 289,
+              "bottom": 551.234375,
+              "left": 200.59375
+            },
+            "caption": {
+              "x": 12,
+              "y": 836.390625,
+              "width": 296,
+              "height": 79,
+              "top": 836.390625,
+              "right": 308,
+              "bottom": 915.390625,
+              "left": 12
+            },
+            "gutter": {
+              "x": 12,
+              "y": 2343.390625,
+              "width": 296,
+              "height": 585.5,
+              "top": 2343.390625,
+              "right": 308,
+              "bottom": 2928.890625,
+              "left": 12
+            },
+            "rows": "auto auto minmax(0px, max-content) auto auto auto"
+          }
+        },
+        {
+          "name": "desktop comparison keeps the time separate from the trial badge",
+          "passed": true,
+          "geometry": {
+            "time": {
+              "x": 396.1875,
+              "y": -800.421875,
+              "width": 67.203125,
+              "height": 20,
+              "top": -800.421875,
+              "right": 463.390625,
+              "bottom": -780.421875,
+              "left": 396.1875
+            },
+            "trial": {
+              "x": 826.609375,
+              "y": -802.921875,
+              "width": 73.96875,
+              "height": 25,
+              "top": -802.921875,
+              "right": 900.578125,
+              "bottom": -777.921875,
+              "left": 826.609375
+            }
+          }
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "status": "pass"
+}

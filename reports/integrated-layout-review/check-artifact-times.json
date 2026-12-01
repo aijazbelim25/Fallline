@@ -1,0 +1,54 @@
+[
+  {
+    "path": "reports\\integrated-layout-review\\checks\\chromium_1440_stage.png",
+    "mtimeUtc": "2026-12-01T15:22:57.762011+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\chromium_320_stage.png",
+    "mtimeUtc": "2026-12-01T15:22:58.071765+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\chromium_390_stage.png",
+    "mtimeUtc": "2026-12-01T15:22:57.943389+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\chromium_comparison_stage.png",
+    "mtimeUtc": "2026-12-01T15:23:02.375821+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\firefox_1440_stage.png",
+    "mtimeUtc": "2026-12-01T15:23:06.721210+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\firefox_320_stage.png",
+    "mtimeUtc": "2026-12-01T15:23:07.124456+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\firefox_390_stage.png",
+    "mtimeUtc": "2026-12-01T15:23:07.006100+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\firefox_comparison_stage.png",
+    "mtimeUtc": "2026-12-01T15:23:08.634664+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\report.json",
+    "mtimeUtc": "2026-12-01T15:23:12.596530+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\webkit_1440_stage.png",
+    "mtimeUtc": "2026-12-01T15:23:10.691129+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\webkit_320_stage.png",
+    "mtimeUtc": "2026-12-01T15:23:11.239909+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\webkit_390_stage.png",
+    "mtimeUtc": "2026-12-01T15:23:11.010912+00:00"
+  },
+  {
+    "path": "reports\\integrated-layout-review\\checks\\webkit_comparison_stage.png",
+    "mtimeUtc": "2026-12-01T15:23:12.512314+00:00"
+  }
+]

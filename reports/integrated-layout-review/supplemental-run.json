@@ -1,0 +1,6 @@
+{
+  "output": "File \"<string>\", line 59\r\n    print(json.dumps({'started':report['utcStarted'],'finished':report['utcFinished'],'engines'\r\n                     ^\r\nSyntaxError: '{' was never closed",
+  "exit_code": 1,
+  "error": null,
+  "approval": "Command was flagged (script execution via -e/-c flag) and auto-approved by smart approval."
+}

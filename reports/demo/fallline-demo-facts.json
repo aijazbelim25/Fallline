@@ -1,0 +1,72 @@
+{
+  "url": "http://127.0.0.1:4168/",
+  "artifact_label": "pre-redesign",
+  "artifact_note": "Historical pre-redesign recording; not evidence of the redesigned interface.",
+  "code_versions": {
+    "core": "fallline-rom-1.0.1"
+  },
+  "build_provenance": null,
+  "run_ids": {
+    "baseline": "fallline-286c33f1e2e74a4d",
+    "trial_b": "fallline-008994598ffc4eb6"
+  },
+  "model_versions": {
+    "baseline": "fallline-rom-1.0.1",
+    "trial_b": "fallline-rom-1.0.1"
+  },
+  "page_errors": [],
+  "console_errors": [],
+  "blocked_external_requests": [],
+  "browser_errors": [],
+  "export": {
+    "file": "fallline-demo-b.json",
+    "id_matches_trial": true,
+    "id": "fallline-008994598ffc4eb6",
+    "sample_count": 701
+  },
+  "recording": {
+    "file": "fallline-demo.webm",
+    "label": "pre-redesign",
+    "finalized": true,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "narrow_viewport": {
+      "width": 390,
+      "height": 844,
+      "active_view": "B"
+    },
+    "bytes": 2755811,
+    "duration_source": "Playwright Chromium recording"
+  },
+  "status": "pass",
+  "phase": "export-verified",
+  "baseline": {
+    "case": "challenge",
+    "sample_count": 253,
+    "terminal_time": 1.2568962006898017
+  },
+  "trial": {
+    "found": true,
+    "kind": "gear",
+    "changed": [
+      {
+        "field": "gearRatio",
+        "before": 12,
+        "after": 15
+      }
+    ],
+    "sample_count": 701,
+    "terminal_time": 3.5
+  },
+  "shared_replay": {
+    "time_seconds": 0.754,
+    "interval_end_seconds": 1.257,
+    "views_shown": [
+      "A",
+      "B"
+    ]
+  },
+  "finished_at_unix": 1796130768.582
+}

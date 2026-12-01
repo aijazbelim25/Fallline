@@ -1,0 +1,613 @@
+{
+  "status": "fail",
+  "engines": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ],
+  "executedEngineScenarios": 3,
+  "totalAssertions": 105,
+  "passedAssertions": 98,
+  "failedAssertions": 4,
+  "pendingAssertions": 3,
+  "records": [
+    {
+      "engine": "chromium",
+      "status": "fail",
+      "assertions": [
+        {
+          "name": "layout 320x568: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 320, \"documentWidth\": 320, \"innerWidth\": 320, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 44}]}"
+        },
+        {
+          "name": "layout 320x568: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 390x844: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 390, \"documentWidth\": 390, \"innerWidth\": 390, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 44}]}"
+        },
+        {
+          "name": "layout 390x844: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 768x1024: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 768, \"documentWidth\": 768, \"innerWidth\": 768, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 55.375}]}"
+        },
+        {
+          "name": "layout 768x1024: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 1440x900: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 1440, \"documentWidth\": 1440, \"innerWidth\": 1440, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 55.375}]}"
+        },
+        {
+          "name": "layout 1440x900: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial real run is paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial real run has samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay does not keep rendering",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls while paused: 0"
+        },
+        {
+          "name": "camera presentation motion keeps run identity and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera control remains available during presentation motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera motion schedules bounded presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks in probe window: 23"
+        },
+        {
+          "name": "rapid camera choices leave the final side view selected",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera choices do not alter replay state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during camera animation preserves run state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during animation cancels presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks after reduction: 7"
+        },
+        {
+          "name": "mechanism presentation motion keeps run ID, time, and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "mechanism controls remain visible after interrupted motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Play starts replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Pause stops replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay stops its frame loop",
+          "status": "pass",
+          "detail": "calls: 0"
+        },
+        {
+          "name": "hidden replay stops rendering frames",
+          "status": "fail",
+          "detail": "requestAnimationFrame calls while hidden: 15"
+        },
+        {
+          "name": "visibility probe cleanup leaves replay paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes settle on the final real case",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes leave controls visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no console errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart API integration marker",
+          "status": "pending",
+          "detail": "parent chart API is not exposed in the current served bundle"
+        },
+        {
+          "name": "reduced-motion preference is active before load",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion interactions keep the real run immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion presentation does not run a long frame sequence",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls: 1"
+        },
+        {
+          "name": "reduced-motion chromium: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion chromium: no console errors",
+          "status": "pass",
+          "detail": ""
+        }
+      ],
+      "failures": [
+        "hidden replay stops rendering frames: requestAnimationFrame calls while hidden: 15"
+      ],
+      "pending": [
+        "chart API integration marker: parent chart API is not exposed in the current served bundle"
+      ],
+      "errors": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": [
+        "reports\\motion-live-final\\chromium_320x568.png",
+        "reports\\motion-live-final\\chromium_390x844.png",
+        "reports\\motion-live-final\\chromium_768x1024.png",
+        "reports\\motion-live-final\\chromium_1440x900.png"
+      ],
+      "durationSeconds": 14.653
+    },
+    {
+      "engine": "firefox",
+      "status": "fail",
+      "assertions": [
+        {
+          "name": "layout 320x568: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 320, \"documentWidth\": 320, \"innerWidth\": 320, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 44}]}"
+        },
+        {
+          "name": "layout 320x568: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 390x844: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 390, \"documentWidth\": 390, \"innerWidth\": 390, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 44}]}"
+        },
+        {
+          "name": "layout 390x844: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 768x1024: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 768, \"documentWidth\": 768, \"innerWidth\": 768, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 55.366668701171875}]}"
+        },
+        {
+          "name": "layout 768x1024: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 1440x900: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 1440, \"documentWidth\": 1440, \"innerWidth\": 1440, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 55.366668701171875}]}"
+        },
+        {
+          "name": "layout 1440x900: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial real run is paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial real run has samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay does not keep rendering",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls while paused: 0"
+        },
+        {
+          "name": "camera presentation motion keeps run identity and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera control remains available during presentation motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera motion schedules bounded presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks in probe window: 50"
+        },
+        {
+          "name": "rapid camera choices leave the final side view selected",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera choices do not alter replay state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during camera animation preserves run state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during animation cancels presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks after reduction: 14"
+        },
+        {
+          "name": "mechanism presentation motion keeps run ID, time, and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "mechanism controls remain visible after interrupted motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Play starts replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Pause stops replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay stops its frame loop",
+          "status": "pass",
+          "detail": "calls: 0"
+        },
+        {
+          "name": "hidden replay stops rendering frames",
+          "status": "fail",
+          "detail": "requestAnimationFrame calls while hidden: 37"
+        },
+        {
+          "name": "visibility probe cleanup leaves replay paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes settle on the final real case",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes leave controls visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no console errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart API integration marker",
+          "status": "pending",
+          "detail": "parent chart API is not exposed in the current served bundle"
+        },
+        {
+          "name": "reduced-motion preference is active before load",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion interactions keep the real run immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion presentation does not run a long frame sequence",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls: 1"
+        },
+        {
+          "name": "reduced-motion firefox: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion firefox: no console errors",
+          "status": "pass",
+          "detail": ""
+        }
+      ],
+      "failures": [
+        "hidden replay stops rendering frames: requestAnimationFrame calls while hidden: 37"
+      ],
+      "pending": [
+        "chart API integration marker: parent chart API is not exposed in the current served bundle"
+      ],
+      "errors": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": [
+        "reports\\motion-live-final\\firefox_320x568.png",
+        "reports\\motion-live-final\\firefox_390x844.png",
+        "reports\\motion-live-final\\firefox_768x1024.png",
+        "reports\\motion-live-final\\firefox_1440x900.png"
+      ],
+      "durationSeconds": 13.754
+    },
+    {
+      "engine": "webkit",
+      "status": "fail",
+      "assertions": [
+        {
+          "name": "layout 320x568: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 320, \"documentWidth\": 320, \"innerWidth\": 320, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 44}]}"
+        },
+        {
+          "name": "layout 320x568: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 390x844: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 390, \"documentWidth\": 390, \"innerWidth\": 390, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 44}]}"
+        },
+        {
+          "name": "layout 390x844: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 768x1024: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 768, \"documentWidth\": 768, \"innerWidth\": 768, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 55.375}]}"
+        },
+        {
+          "name": "layout 768x1024: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "layout 1440x900: no horizontal overflow",
+          "status": "pass",
+          "detail": "{\"bodyWidth\": 1440, \"documentWidth\": 1440, \"innerWidth\": 1440, \"primary\": [{\"height\": 44, \"id\": \"play\", \"width\": 55.375}]}"
+        },
+        {
+          "name": "layout 1440x900: visible primary targets at least 44px",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial real run is paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "initial real run has samples",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay does not keep rendering",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls while paused: 0"
+        },
+        {
+          "name": "camera presentation motion keeps run identity and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera control remains available during presentation motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera motion schedules bounded presentation work",
+          "status": "pass",
+          "detail": "raw requestAnimationFrame callbacks in probe window: 40"
+        },
+        {
+          "name": "rapid camera choices leave the final side view selected",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "camera choices do not alter replay state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during camera animation preserves run state",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "enabling reduced motion during animation cancels presentation work",
+          "status": "fail",
+          "detail": "raw requestAnimationFrame callbacks after reduction: 29"
+        },
+        {
+          "name": "mechanism presentation motion keeps run ID, time, and samples immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "mechanism controls remain visible after interrupted motion",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Play starts replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "explicit Pause stops replay",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "paused replay stops its frame loop",
+          "status": "pass",
+          "detail": "calls: 0"
+        },
+        {
+          "name": "hidden replay stops rendering frames",
+          "status": "fail",
+          "detail": "requestAnimationFrame calls while hidden: 17"
+        },
+        {
+          "name": "visibility probe cleanup leaves replay paused",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes settle on the final real case",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "rapid case changes leave controls visible",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "normal flow: no console errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "chart API integration marker",
+          "status": "pending",
+          "detail": "parent chart API is not exposed in the current served bundle"
+        },
+        {
+          "name": "reduced-motion preference is active before load",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion interactions keep the real run immutable",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion presentation does not run a long frame sequence",
+          "status": "pass",
+          "detail": "requestAnimationFrame calls: 1"
+        },
+        {
+          "name": "reduced-motion webkit: no page errors",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "reduced-motion webkit: no console errors",
+          "status": "pass",
+          "detail": ""
+        }
+      ],
+      "failures": [
+        "enabling reduced motion during animation cancels presentation work: raw requestAnimationFrame callbacks after reduction: 29",
+        "hidden replay stops rendering frames: requestAnimationFrame calls while hidden: 17"
+      ],
+      "pending": [
+        "chart API integration marker: parent chart API is not exposed in the current served bundle"
+      ],
+      "errors": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshots": [
+        "reports\\motion-live-final\\webkit_320x568.png",
+        "reports\\motion-live-final\\webkit_390x844.png",
+        "reports\\motion-live-final\\webkit_768x1024.png",
+        "reports\\motion-live-final\\webkit_1440x900.png"
+      ],
+      "durationSeconds": 11.663
+    }
+  ],
+  "limitations": [
+    "Motion probes use headless browser frames; they make no FPS claim.",
+    "The visibility probe uses a controlled visibilitychange override, not an OS tab switch.",
+    "The chart API probe is pending until the parent integration exposes a stable contract.",
+    "This is targeted visual/motion QA, not a full assistive-technology or hardware validation audit."
+  ]
+}
